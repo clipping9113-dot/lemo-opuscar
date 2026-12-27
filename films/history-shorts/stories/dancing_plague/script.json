@@ -1,0 +1,26 @@
+{
+  "title": "The Dancing Plague of 1518",
+  "output": "dancing_plague",
+  "hook": {"text": ["She couldn't", "stop dancing"], "until": 2.0},
+  "voice": {"name": "af_heart", "speed": 1.06},
+  "target_seconds": [65, 85],
+  "tail": 0.9,
+  "say": {"1518": "fifteen eighteen"},
+  "phonemes": {"Troffea": "tɹoʊfˈeɪə"},
+  "dictionary": {"troffea": "T R OW F EY AH", "strasbourg": "S T R AE S B ER G", "ergot": "ER G AH T", "vitus": "V AY T AH S", "frau": "F R AW"},
+  "lines": [
+    {"id": "start",     "pause": 0.35, "text": "In July 1518, a woman stepped into a street in Strasbourg and started dancing. She didn't stop for days."},
+    {"id": "troffea",   "pause": 0.35, "text": "Her name was Frau Troffea. There was no music. No celebration. And nobody could explain it."},
+    {"id": "spread",    "pause": 0.40, "text": "Within a week, dozens of people had joined her. Within a month, some accounts say as many as four hundred."},
+    {"id": "pain",      "pause": 0.40, "text": "They weren't having fun. Accounts describe people who were exhausted, in pain, and unable to stop."},
+    {"id": "doctors",   "pause": 0.35, "text": "So the city called in its doctors. Their diagnosis? Hot blood. And their cure? More dancing."},
+    {"id": "stage",     "pause": 0.45, "text": "Officials cleared out halls, built a stage, and even hired musicians to keep everyone moving."},
+    {"id": "backfired", "pause": 0.40, "text": "It backfired. The crowd only grew."},
+    {"id": "death",     "pause": 0.40, "text": "Some later accounts claim people danced themselves to death, though historians still argue over how many, or whether anyone did."},
+    {"id": "shrine",    "pause": 0.50, "text": "Finally, the city banned the music and sent the dancers to a shrine of Saint Vitus, the saint people believed had cursed them. By September, it was over."},
+    {"id": "causes",    "pause": 0.40, "text": "So what caused it? One theory blames ergot, a toxic mold that grows on rye. But many historians point to mass hysteria, in a city worn down by famine and disease."},
+    {"id": "today",     "pause": 0.35, "text": "Five hundred years later, we still don't know for sure."},
+    {"id": "question",  "pause": 0.0,  "text": "So what do you think: poison, panic, or a curse?"}
+  ],
+  "music_out": [{"line": "backfired", "from": "It", "seconds": 1.7}]
+}
