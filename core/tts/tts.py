@@ -1,6 +1,6 @@
 """Kokoro offline voice: python core/tts/tts.py lines.json out_dir
 lines.json = [{"id":..., "text":..., "voice":"bm_george", "speed":0.92, "lang":"en-us"}, ...]
-  Defaults: voice=af_bella, speed=0.92, lang=en-us. For Chinese use "lang":"cmn" with a zf_*/zm_* voice (works offline, plain timbre).
+  Defaults: voice=af_heart at speed 1.15 (the channel's narrator), lang=en-us; a line that names its own voice defaults to speed 0.92. For Chinese use "lang":"cmn" with a zf_*/zm_* voice (works offline, plain timbre).
 Writes out_dir/<id>.wav (24 kHz, leading/trailing silence trimmed) and out_dir/dur.json.
 Model: kokoro-v1.0.onnx / voices-v1.0.bin in this folder; download with sh tools/fetch.sh voice (about 350 MB).
 Path limit: the data folder of espeak-ng (which Kokoro uses to turn text into phonemes) must have a real path, after symlinks, shorter than
@@ -59,7 +59,7 @@ for L in lines:
 os.makedirs(out, exist_ok=True); dur = {}
 for L in lines:
     lang = L.get('lang', 'en-us')
-    a, sr = k.create(L['text'], voice=L.get('voice') or DEFAULT_VOICE.get(lang, 'af_bella'), speed=L.get('speed', .92), lang=lang)
+    a, sr = k.create(L['text'], voice=L.get('voice') or DEFAULT_VOICE.get(lang, 'af_heart'), speed=L.get('speed', .92 if L.get('voice') or lang in DEFAULT_VOICE else 1.15), lang=lang)
     nz = np.where(np.abs(a) > (np.abs(a).max() if len(a) else 0) * .02)[0]
     if len(nz): a = a[max(0, nz[0] - int(.03 * sr)): nz[-1] + int(.08 * sr)]   # trim leading/trailing silence; if the whole clip is nearly silent, keep it as is
     else: print('warning: line', L['id'], 'is silent', file=sys.stderr)
