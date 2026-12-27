@@ -1,0 +1,76 @@
+{
+ "title": "I Erased One Border",
+ "voice": {"name": "af_heart", "speed": 1.05},
+ "lead": 0.12, "sentence_pause": 0.2, "tail": 0.9, "music_below_voice_db": 17, "sfx_under_voice": 0.06,
+ "say": {"730": "seven hundred and thirty", "2022": "twenty twenty two", "9,000": "nine thousand", "Baarle": "barluh"},
+ "phonemes": {"barluh": "bˈɑːɹlə", "Mila": "mˈiːlə", "Guiana": "ɡiˈɑːnə"},
+ "dictionary": {"barluh": "B AA R L AH", "mila": "M IY L AH", "mila's": "M IY L AH Z", "guiana": "G IY AA N AH", "unraveled": "AH N R AE V AH L D", "unraveling": "AH N R AE V AH L IH NG", "hans": "HH AA N Z", "cookbooks": "K UH K B UH K S", "darien": "D EH R IY EH N", "snipped": "S N IH P T", "undone": "AH N D AH N"},
+ "keep_together": ["magic map", "French Guiana", "Hans Island", "South America", "Costa Rica"],
+ "parts": [
+  {"id": "p1", "card": "The Loose Stitch", "title": "I Erased One Border and Two Countries Vanished", "hook": ["I erased", "one border"], "lines": [
+   {"id": "hook", "text": "I erased one tiny border. By morning, two countries were missing.", "pause": 0.5},
+   {"id": "map", "text": "I own a magic map. Whatever I change on it happens in the real world. So I have one rule. Never touch the borders."},
+   {"id": "letter", "text": "Then I got a letter from Mila.", "pause": 0.3},
+   {"id": "town", "text": "Mila lives in Baarle, a real town where the border between Belgium and the Netherlands cuts straight through people's houses. One front door even has two house numbers."},
+   {"id": "cat", "text": "The line runs through my kitchen, she wrote. My cat is in Belgium. His dinner is in the Netherlands. Please help.", "pause": 0.35},
+   {"id": "no", "text": "How do you say no to a hungry cat?", "pause": 0.4},
+   {"id": "stitch", "text": "I found the line on my map. It wasn't ink. It was thread. One tiny stitch, right across Mila's kitchen. So I snipped it.", "pause": 0.7},
+   {"id": "worked", "text": "And it worked! The line on her floor disappeared. The cat got his dinner. I went to bed a hero.", "pause": 0.5},
+   {"id": "forgot", "text": "But I forgot one thing about thread. When you cut it, it comes loose."},
+   {"id": "night", "text": "All night long, the border unraveled. By morning, there was no Belgium. No Netherlands. Just one blank country with no name, and two very confused kings.", "pause": 0.4},
+   {"id": "end", "text": "And the thread was still moving. It was heading for Germany.", "pause": 0}
+  ]},
+  {"id": "p2", "card": "Europe Comes Undone", "title": "Europe's Borders Are Unraveling", "hook": ["Europe is", "coming undone"], "lines": [
+   {"id": "hook", "text": "The borders of Europe are coming undone, and it's my fault.", "pause": 0.35},
+   {"id": "recap", "only": "short", "text": "I cut one stitch on my magic map. Now the thread won't stop."},
+   {"id": "germany", "text": "Germany came loose at breakfast. Then Poland. Then the Alps popped open like a jacket.", "pause": 0.4},
+   {"id": "wake", "text": "People woke up in countries that didn't have names. A man in Paris asked a policeman the way to France. The policeman said, I was going to ask you.", "pause": 0.4},
+   {"id": "football", "text": "The World Cup was over in one minute. There was only one team.", "pause": 0.4},
+   {"id": "east", "text": "Then the thread split in two. One end shot east, across Russia, through China, and down into Africa. I could never catch that one."},
+   {"id": "other", "text": "But the other end was running through France, toward Spain. And after Spain and Portugal, there's nothing but ocean. Thread can't cross an ocean."},
+   {"id": "sat", "text": "So I sat down on the last beach in Portugal, needle ready, and waited.", "pause": 0.9},
+   {"id": "never", "text": "It never came.", "pause": 0.5},
+   {"id": "turned", "text": "I looked down at the map. The thread had turned around. It had found another French border. The longest one France has."},
+   {"id": "brazil", "text": "It isn't with Spain. It isn't with Germany. It's with Brazil.", "pause": 0}
+  ]},
+  {"id": "p3", "card": "The Wrong Side of the Ocean", "title": "France Touches Brazil. That's a Problem.", "hook": ["France touches", "Brazil?!"], "lines": [
+   {"id": "hook", "text": "France has a border with Brazil. That's real, and it's about to ruin South America.", "pause": 0.35},
+   {"id": "recap", "only": "short", "text": "I cut one stitch on my magic map, and now every border is unraveling."},
+   {"id": "guiana", "text": "See this little patch by the Amazon? That's French Guiana. It's part of France, just on the other side of the ocean. So its edge with Brazil is a French border, 730 kilometers long.", "pause": 0.35},
+   {"id": "through", "text": "And my thread had just come out of the jungle.", "pause": 0.5},
+   {"id": "touches", "text": "Here's the problem with Brazil. It touches every country in South America except two. One good tug, and the whole continent came undone.", "pause": 0.5},
+   {"id": "gap", "text": "I needed a gap. A place the thread couldn't cross. And I knew just the one. Between Colombia and Panama, there's a jungle so wild that no road goes through it. The longest highway in the Americas just stops.", "pause": 0.35},
+   {"id": "wait", "text": "If a road can't cross it, a thread can't either. So I stood in the mud, and I waited.", "pause": 0.7},
+   {"id": "slow", "text": "The thread didn't even slow down. A road needs ground. A border only needs a line.", "pause": 0.4},
+   {"id": "climb", "text": "It ran up through Panama. Costa Rica. Mexico.", "pause": 0.3},
+   {"id": "longest", "text": "Then I looked up, and I saw where it was going next. The longest border in the world.", "pause": 0}
+  ]},
+  {"id": "p4", "card": "The Library on the Line", "title": "The Library Inside Two Countries", "hook": ["One library,", "two countries"], "lines": [
+   {"id": "hook", "text": "The longest border in the world is about to come undone, and there's a library sitting on top of it.", "pause": 0.35},
+   {"id": "recap", "only": "short", "text": "I cut one stitch on my magic map, and the thread has eaten almost every border on Earth."},
+   {"id": "library", "text": "The library is real. Half of it is in America, and half is in Canada. The border runs right across the reading room floor, marked with a strip of black tape.", "pause": 0.35},
+   {"id": "grab", "text": "I got there first. I grabbed the thread with both paws, and I pulled. It pulled harder.", "pause": 0.3},
+   {"id": "drag", "text": "It dragged me past the cookbooks, out the front door, and all the way to the Pacific Ocean.", "pause": 0.5},
+   {"id": "quiet", "text": "Then, everything went quiet. There was nothing left to unravel. Only the islands were safe. Iceland. Japan. Madagascar. They don't touch anyone, so there was nothing to pull.", "pause": 0.4},
+   {"id": "over", "text": "I thought it was over.", "pause": 0.6},
+   {"id": "tug", "text": "Then I felt a tug. Far up north, on a frozen rock where nobody lives. Hans Island. In 2022, Canada and Denmark agreed to split it in half."},
+   {"id": "touch", "text": "So Canada touches Denmark. Denmark touches Germany. And Germany touches the Netherlands.", "pause": 0.5},
+   {"id": "round", "text": "The thread wasn't running away. It was going all the way around the world. And it was coming back to Mila's kitchen.", "pause": 0}
+  ]},
+  {"id": "p5", "card": "The Knot", "title": "How I Sewed the World Back Together", "hook": ["I need one", "needle and a cat"], "lines": [
+   {"id": "hook", "text": "Every border on Earth is gone. I have one needle, and I need a cat.", "pause": 0.35},
+   {"id": "recap", "only": "short", "text": "I cut one stitch on my magic map, in Mila's kitchen. It unraveled the whole world."},
+   {"id": "ends", "text": "Now both loose ends were racing back to where they started. If I could tie them together, the knot would hold. If I missed, the lines were gone forever.", "pause": 0.35},
+   {"id": "ready", "text": "Mila held the door. I held the needle. One end came in from Belgium. The other came in from the Netherlands. I jumped.", "pause": 0.35},
+   {"id": "missed", "text": "And I missed.", "pause": 0.5},
+   {"id": "flew", "text": "The two ends flew right past each other, straight at the cat. And the cat did what cats do with string.", "pause": 1.5},
+   {"id": "knot", "text": "He had them both. I tied the knot. I closed my eyes. And I pulled.", "pause": 0.6},
+   {"id": "back", "text": "All around the world, the lines came back. Canada. Mexico. Brazil. France. Two kings got their countries back, and one policeman finally knew where he was.", "pause": 0.4},
+   {"id": "floor", "text": "And on Mila's floor, the line came back too. I offered to move it. She looked at the cat, fast asleep, half in each country. Leave it, she said.", "pause": 0.4},
+   {"id": "moral", "text": "I used to think a border only pushes two places apart. But it's a stitch. It's also the thing that holds them together.", "pause": 0.8},
+   {"id": "count", "text": "That night, I counted every stitch on my map. And I found one too many.", "pause": 0.4},
+   {"id": "twist", "text": "Out in the middle of the ocean, someone had sewn a brand new country. In red thread.", "pause": 0.5},
+   {"id": "red", "text": "I don't own any red thread.", "pause": 0}
+  ]}
+ ]
+}

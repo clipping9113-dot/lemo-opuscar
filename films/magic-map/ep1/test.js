@@ -1,0 +1,4 @@
+import * as K from '../engine/kit.js'; import { fable, needle, scissors } from '../engine/fable.js'; import * as M from '../engine/map.js';
+export default t => { M.view({ x: 1200, y: 480, lon: 8, lat: 49, span: 34, box: 1000 }); const f = t * 700; window.MS = performance.now(); M.map({ e: f, w: f }, { t }); M.loose('germany', Math.min(970, f), t); window.MS = performance.now() - window.MS; M.face(10.3, 51, 40, { t });
+  const m = ['happy', 'worry', 'shock', 'sly', 'sad', 'firm'][Math.floor(t)]; fable({ x: 330, y: 1130, s: 1.15, mood: m, turn: Math.sin(t) * .8, l: [-150, 60], r: [190, -60], holdR: t < 3 ? needle(.3) : scissors(.3 + .2 * Math.sin(t * 8), .5) });
+  fable({ x: 900, y: 1000, s: .5, mood: 'happy', legs: 'run', flip: 1 }); fable({ x: 1200, y: 1040, s: .5, legs: 'sit', mood: 'sleep' }); };

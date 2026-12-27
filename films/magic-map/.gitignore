@@ -1,0 +1,6 @@
+build/
+output/parts/
+output/*.mp4
+__pycache__/
+cards/.hyperframes/
+cards/assets/gsap.min.js

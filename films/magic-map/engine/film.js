@@ -1,0 +1,20 @@
+// Plays one part. ?part=p1&cut=short|long&fmt=tall|wide   (test sheet: ?test=1)
+import * as K from './kit.js'; import { tick } from './fable.js';
+const q = new URLSearchParams(location.search), part = q.get('part') || 'p1', cut = q.get('cut') || 'short', here = new URL('.', import.meta.url), { W, H, TALL, C } = K;
+const cv = document.getElementById('c'), G = cv.getContext('2d', { alpha: false }); cv.width = W; cv.height = H; K.setCtx(G); K.initPats(); const grain = K.makeGrain(); await Promise.all(['800 40px Bri', '600 40px Bri'].map(f => document.fonts.load(f, 'Aa?0')));
+const get = p => fetch(new URL(`../build/${part}-${cut}/${p}`, here)).then(r => r.json());
+let D, S, draw, chunks = [];
+if (q.get('test')) { const m = await import('../ep1/test.js'); D = 6; draw = t => { tick(t, { open: Math.abs(Math.sin(t * 9)) * .9, shape: 'aeoam'[Math.floor(t * 6) % 5] }); m.default(t); }; }
+else {
+  const [cfg, T, M] = await Promise.all(['cfg.json', 'timing.json', 'mouth.json'].map(get)); D = T.duration; window.NOW = T; const bare = w => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+  const when = (id, w, n = 0, end = false) => { const L = T.lines.find(l => l.id === id); if (!L) return null; if (!w) return end ? L.e : L.t; const m = L.words.filter(x => bare(x.w) === bare(w)); if (!m[n]) throw Error(`"${w}" #${n} is not in line "${id}"`); return end ? m[n].e : m[n].t; };
+  const { default: shots } = await import(`../ep1/${part}.js`); S = shots(when, D, cut).filter(s => s.at !== null).sort((a, b) => a.at - b.at); S[0].at = 0;
+  if (TALL) { const keep = cfg.keep_together.map(s => s.toLowerCase().split(' ')); let c = []; const push = () => { if (c.length) chunks.push(c); c = []; }; G.font = '800 84px Bri'; for (const l of T.lines) { l.words.forEach((w, i) => { const nx = l.words[i + 1], wide = G.measureText([...c, w].map(x => x.w).join(' ')).width; if (c.length && (wide > 830 || c.length > 3)) push(); c.push(w); const glue = nx && keep.some(k => k.some((x, j) => j && k[j - 1] === bare(w.w) && x === bare(nx.w))); if (/[.,?!:]$/.test(w.w) || (c.length > 2 && !glue && !/^(a|an|the|of|to|in|on|and|my|no|by|it's|that's|is)$/i.test(w.w))) push(); }); push(); }
+    chunks = chunks.map((ws, i, a) => ({ ws, t: Math.max(0, ws[0].t - .04), e: Math.min(ws.at(-1).e + .4, a[i + 1] ? a[i + 1][0].t - .04 : D) })); }
+  const caption = t => { const c = chunks.find(c => t >= c.t && t < c.e); if (!c) return; G.font = '800 84px Bri'; const sp = 24, ww = c.ws.map(w => G.measureText(w.w).width), full = ww.reduce((a, b) => a + b, 0) + sp * (ww.length - 1); let act = 0; c.ws.forEach((w, i) => { if (t >= w.t - .03) act = i; }); K.at(500, 1490, Math.min(1, 850 / full) * (.92 + .08 * K.pop((t - c.t) / .14)), 0, () => { let x = -full / 2; c.ws.forEach((w, i) => { K.text(w.w, x + ww[i] / 2, 0, 84, i === act ? C.yel : '#fffaf0', { st: 22 }); x += ww[i] + sp; }); }); };
+  const hook = t => { const u = 2.1; if (!TALL || t > u) return; const k = 1 - K.sm(t, u - .16, u); G.save(); G.globalAlpha = k; cfg.hook.forEach((s, i) => { G.font = '800 128px Bri'; const z = Math.min(1, 900 / G.measureText(s).width); K.at(520, 210 + i * 132, z, -.02, () => K.text(s, 0, 0, 128, i ? C.yel : '#fffaf0', { st: 34 })); }); G.restore(); };
+  draw = t => { const i = Math.max(0, S.findLastIndex(s => t >= s.at)), s = S[i], end = S[i + 1]?.at ?? D, m = Math.min(M.o.length - 1, Math.round(t * 60)); tick(t, { open: M.o[m], shape: M.s[m] }); s.draw({ t, k: t - s.at, u: (t - s.at) / (end - s.at), len: end - s.at, when }); hook(t); caption(t); };
+}
+window.DUR = D; window.SHOTS = (S || []).map((s, i) => ({ name: s.name, at: s.at, end: S[i + 1]?.at ?? D })); window.CHUNKS = chunks.map(c => ({ t: c.t, e: c.e, w: c.ws.map(w => w.w).join(' ') }));
+window.render = t => { t = Math.min(t, D - 1e-3); K.setCtx(G); G.setTransform(1, 0, 0, 1, 0, 0); G.save(); draw(t); G.restore(); G.setTransform(1, 0, 0, 1, 0, 0); const f = Math.floor(t * 8) % 3; G.globalAlpha = .55; G.fillStyle = grain[f]; G.fillRect(0, 0, W, H); G.globalAlpha = 1; };
+window.render(0); window.READY = true;
