@@ -87,4 +87,4 @@ Change one thing per video and write the result here. Keep a rule only if our ow
 
 ## Sources and setup
 Map data: us-atlas and world-atlas (US Census, Natural Earth) and Natural Earth lakes, all public domain data. Drawing: d3-geo and topojson-client. Font: Lilita One (license in `assets`).
-Voices need Chatterbox Turbo and faster-whisper installed; the chosen voice takes are in `takes/`, so finished lines never need to be made again. Voice guides and the music composer come from `films/magic-map-blox` and `films/magic-map` on this branch.
+`sh engine/setup.sh` installs the voice and checking tools on a new machine; the chosen voice takes are in `takes/`, so finished lines never need to be made again. Voice guides and the music composer come from `films/magic-map-blox` and `films/magic-map` on this branch.

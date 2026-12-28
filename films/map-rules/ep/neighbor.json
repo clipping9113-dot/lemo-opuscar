@@ -1,0 +1,232 @@
+{
+ "id": "neighbor",
+ "title": "I Let Every US State Pick a New Neighbor",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE PICKS",
+  "A NEW NEIGHBOR"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "neighbor"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "HI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 3
+  },
+  "ME": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "NH": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.15,
+   "semi": 5
+  },
+  "FL": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "TN": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "ND": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.08,
+   "semi": -1
+  },
+  "SD": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 4
+  },
+  "MI": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -4
+  },
+  "KS": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -3
+  },
+  "RI": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.14,
+   "semi": 5
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just let every US state pick a new neighbor. And they all picked Hawaii!",
+   "pause": 0.1
+  },
+  {
+   "id": "hi",
+   "who": "HI",
+   "text": "I moved out here for a reason!",
+   "pause": 0.12
+  },
+  {
+   "id": "me",
+   "who": "F",
+   "text": "Maine went first. It only touches one other state. It's true!",
+   "pause": 0.06
+  },
+  {
+   "id": "me2",
+   "who": "ME",
+   "text": "I've been staring at New Hampshire my whole life!",
+   "pause": 0.08
+  },
+  {
+   "id": "nh",
+   "who": "NH",
+   "text": "I can hear you!",
+   "pause": 0.12
+  },
+  {
+   "id": "fl",
+   "who": "F",
+   "text": "So Maine moved in next to Florida.",
+   "pause": 0.06
+  },
+  {
+   "id": "fl2",
+   "who": "FL",
+   "text": "Why did you bring so many lobsters?",
+   "pause": 0.12
+  },
+  {
+   "id": "tn",
+   "who": "F",
+   "text": "Tennessee already has eight neighbors. That's tied for the most.",
+   "pause": 0.06
+  },
+  {
+   "id": "tn2",
+   "who": "TN",
+   "text": "Do you know how many birthday parties that is?",
+   "pause": 0.1
+  },
+  {
+   "id": "sea",
+   "who": "F",
+   "text": "So Tennessee picked nobody, and floated out to sea.",
+   "pause": 0.12
+  },
+  {
+   "id": "nd",
+   "who": "F",
+   "text": "Then North Dakota broke up with South Dakota.",
+   "pause": 0.06
+  },
+  {
+   "id": "nd2",
+   "who": "ND",
+   "text": "It's not you. It's the name.",
+   "pause": 0.08
+  },
+  {
+   "id": "sd",
+   "who": "SD",
+   "text": "But we have matching shirts!",
+   "pause": 0.12
+  },
+  {
+   "id": "ak",
+   "who": "F",
+   "text": "Alaska tried to squeeze in right beside tiny little Rhode Island.",
+   "pause": 0.06
+  },
+  {
+   "id": "ri",
+   "who": "RI",
+   "text": "Ow! You're sitting on all of me!",
+   "pause": 0.12
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like a school bus, where everybody wants the back seat.",
+   "pause": 0.12
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "And neighbors really have fought like this. In eighteen thirty-five, Ohio and Michigan both sent troops to claim Toledo.",
+   "pause": 0.08
+  },
+  {
+   "id": "knife",
+   "who": "F",
+   "text": "Only one person got hurt, by a tiny pocketknife.",
+   "pause": 0.1
+  },
+  {
+   "id": "deal",
+   "who": "F",
+   "text": "Ohio got Toledo. Michigan got a giant piece of land up north instead.",
+   "pause": 0.06
+  },
+  {
+   "id": "mi",
+   "who": "MI",
+   "text": "I'd like to thank Toledo!",
+   "pause": 0.14
+  },
+  {
+   "id": "done",
+   "who": "F",
+   "text": "Finally, every state loves its neighbor!",
+   "pause": 0.14
+  },
+  {
+   "id": "ks",
+   "who": "KS",
+   "text": "Hello? Where did everybody go?",
+   "pause": 0.2
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Oh no. Kansas is all alone. Okay, new plan.",
+   "pause": 0.0
+  }
+ ],
+ "question": "Which state would your state pick as a neighbor?",
+ "facts": [
+  {
+   "claim": "Maine is the only state that borders exactly one other state",
+   "source": "https://www.maine.gov/sos/maineatlas/explore-the-atlas/maine-only-state-bordering-just-one-state"
+  },
+  {
+   "claim": "Tennessee and Missouri tie for the most neighbors, eight each",
+   "source": "https://www.worldatlas.com/articles/u-s-states-bordering-the-most-other-states.html"
+  },
+  {
+   "claim": "Toledo War, 1835: Ohio and Michigan militias; one casualty, a Michigan sheriff stabbed with a penknife; Ohio kept the strip and Michigan got about 9,000 square miles of the Upper Peninsula with statehood",
+   "source": "https://www.history.com/articles/the-toledo-war-when-michigan-and-ohio-nearly-came-to-blows"
+  }
+ ]
+}

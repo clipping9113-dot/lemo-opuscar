@@ -3,12 +3,15 @@ import sys,json,re,hashlib,subprocess,os,glob
 from pathlib import Path
 import numpy as np,soundfile as sf
 from scipy.signal import resample_poly
-R=Path(__file__).resolve().parent.parent; SR=48000; cfg=json.loads(Path(sys.argv[1]).resolve().read_text()); V='/tmp/claude-0/s/642733002272/scratchpad/voices'; C=R/'build/voice'; out=R/'build'/cfg['id']; out.mkdir(exist_ok=True)
-sys.path[:0]=[V,str(R.parent/'magic-map/engine')]; pk=out/'picks.json'; picks=json.loads(pk.read_text()) if pk.exists() else {}
+R=Path(__file__).resolve().parent.parent; SR=48000; cfg=json.loads(Path(sys.argv[1]).resolve().read_text()); V=os.environ.get('VOICES',str(R/'build/models')); C=R/'build/voice'; out=R/'build'/cfg['id']; out.mkdir(exist_ok=True)
+sys.path[:0]=[V,str(R.parent/'magic-map/engine')];  pk=out/'picks.json'; picks=json.loads(pk.read_text()) if pk.exists() else {}
 norm=lambda s:re.sub(r"[^a-z0-9 ]",'',re.sub(r'\[.*?\]','',s).lower().replace('-',' ')).split(); NUM={'345':'three hundred and forty five','18':'eighteen','3000':'three thousand','1792':'seventeen ninety two','150000':'a hundred and fifty thousand dollars','26':'twenty six','27':'twenty seven','13':'thirteen','465':'four hundred and sixty five','3':'three'}
 key=lambda l:f"{cfg['id']}_{l['id']}_{hashlib.sha1((l['who']+l['text']).encode()).hexdigest()[:8]}"
 if 'pick' in sys.argv:
-    os.chdir(V); from faster_whisper import WhisperModel; from score import mos; W=WhisperModel('fw',device='cpu',compute_type='int8',cpu_threads=4//(int(sys.argv[4]) if len(sys.argv)>4 else 1))
+    os.chdir(V); from faster_whisper import WhisperModel; 
+    try: from score import mos; mos(np.random.randn(48000).astype('float32'),24000)
+    except Exception: mos=lambda a,sr:0   # no quality model here: choose by the words heard and the pace
+    W=WhisperModel('fw',device='cpu',compute_type='int8',cpu_threads=4//(int(sys.argv[4]) if len(sys.argv)>4 else 1))
     me,of=map(int,sys.argv[3:5]) if len(sys.argv)>4 else (0,1)
     for l in cfg['lines'][me::of]:
         f0=out/f"pick_{l['id']}"
