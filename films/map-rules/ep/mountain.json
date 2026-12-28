@@ -57,6 +57,11 @@
    "guide": "r_am_fenrir.wav",
    "speed": 1.05,
    "semi": -5
+  },
+  "OK": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 4
   }
  },
  "lines": [
@@ -130,6 +135,18 @@
    "id": "de2",
    "who": "DE",
    "text": "Hello? Is anybody up there?",
+   "pause": 0.12
+  },
+  {
+   "id": "tx",
+   "who": "F",
+   "text": "Then Texas wanted a bigger mountain. I said no. So Texas took Oklahoma's!",
+   "pause": 0.08
+  },
+  {
+   "id": "ok",
+   "who": "OK",
+   "text": "Hey! I was using that!",
    "pause": 0.12
   },
   {
