@@ -28,4 +28,4 @@ User picked voice A (Chatterbox Turbo, guide r4_low.wav, temp 0.8, seed 1; see v
 - User's script is final in ep2/make_script.py (three accuracy tweaks; recaps only in Shorts). Look test: out/ep2_look_test.mp4 (opening line). 
 - Render speed at 1920x1080: about 0.95 frames a second with 4 workers. Look for a speed-up before the full render.
 - User approved the look, the full build, and saving to the public GitHub (branch claude/magic-map-ep2, with save.sh).
-- YouTube: prepare the posts, show them, publish only after the user says yes to the drafts. TikTok: captions only, the user posts.
+- YouTube visibility: PUBLIC (user, confirmed). Prepare the posts, show them, publish only after the user says yes to the drafts. TikTok: captions only, the user posts.

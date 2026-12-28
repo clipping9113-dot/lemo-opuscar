@@ -22,7 +22,7 @@ for p in cfg['parts']:
         if sys.argv[1:] and not any(key.startswith(a) for a in sys.argv[1:]): continue
         best=None
         for f in sorted(glob.glob(str(R/'build/voice'/f'{key}_*.wav'))):
-            if '.tmp' in f: continue
+            if '.tmp' in f or '_x11' in f: continue
             a,sr=sf.read(f,dtype='float32'); b=resample_poly(a,2,3).astype(np.float32); b/=np.abs(b).max()/.8; g,_=W.transcribe(b,language='en',beam_size=3,initial_prompt=re.sub(r'\[.*?\]','',l['text'])); h=norm(' '.join(x.text for x in g)); r=norm(l['text']); miss=[w for w in r if w not in h]; ex=[w for w in h if w not in r]; pt,lv=lively(b); m=mos(a,sr); sc=m+min(lv,5.5)*.18-len(miss)*.5-len(ex)*.25-abs(np.log2(max(pt,1)/180))*1.2; print(Path(f).name,round(len(a)/sr,1),'mos %.2f pitch %.0f moves %.1f'%(m,pt,lv),miss,ex,'-> %.2f'%sc,flush=True)
             if best is None or sc>best[0]: best=(sc,Path(f).name,miss,ex)
         if best: picks[key]=best; P.write_text(json.dumps(picks,indent=1))

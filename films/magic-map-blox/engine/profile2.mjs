@@ -1,0 +1,11 @@
+import { openDemo, closeServer } from '../../../core/render/page.mjs';
+const { browser, page } = await openDemo('films/magic-map-blox', { w: 1280, h: 720, q: 'part=p1&cut=long' }); const ts = [2.2, 8.7, 45];
+const go = async n => { const r = []; for (const t of ts) { r.push(await page.evaluate(t => { const g = document.getElementById('gl').getContext('webgl2'), px = new Uint8Array(4), f = t => { window.render(t); g.readPixels(0, 0, 1, 1, 6408, 5121, px); }; f(t); const s = performance.now(); f(t + .03); return Math.round(performance.now() - s); }, t)); } console.log(n.padEnd(22), r.join('  ')); };
+await go('base'); 
+await page.evaluate(() => { const S = window.STG; S.post.dof._ao = S.post.dof.ao; S.post.dof.ao = null; }); await go('no AO'); await page.evaluate(() => { const S = window.STG; S.post.dof.ao = S.post.dof._ao; });
+await page.evaluate(() => { window.STG.post.bloom.enabled = false; }); await go('no bloom'); await page.evaluate(() => { window.STG.post.bloom.enabled = true; });
+await page.evaluate(() => { const S = window.STG; S.renderer.shadowMap.autoUpdate = false; }); await go('no shadow pass'); await page.evaluate(() => { const S = window.STG; S.renderer.shadowMap.autoUpdate = true; });
+await page.evaluate(() => { const S = window.STG; S.post.dof.rt.samples = 0; S.post.dof.rt.dispose(); }); await go('no MSAA');
+await page.evaluate(() => { const S = window.STG; S.post.dof.rt.samples = 4; S.post.dof.rt.dispose(); S.renderer.shadowMap.type = 1; S.scene.traverse(o => { if (o.material) o.material.needsUpdate = true; }); }); await go('PCF not soft');
+await page.evaluate(() => { const r = window.render; const S = window.STG; S.post.composer.render = () => {}; }); await go('no draw at all (JS)');
+await browser.close(); closeServer?.(); process.exit(0);

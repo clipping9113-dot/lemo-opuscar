@@ -3,7 +3,7 @@ import { W, H, TALL, qs, frame } from './stage.js'; import { cl } from '../kit.j
 const part = qs.get('part') || 'p1', cut = qs.get('cut') || (TALL ? 'short' : 'long'), base = `../build/${part}-${cut}/`, J = f => fetch(new URL(base + f, import.meta.url)).then(r => r.json());
 const [T, Mo] = await Promise.all([J('timing.json'), J('mouth.json')]); await Promise.all(["40px 'Lilita One'"].map(f => document.fonts.load(f, 'Aa')));
 const bare = s => s.toLowerCase().replace(/[^a-z0-9']/g, ''), ln = id => T.lines.find(l => l.id === id);
-export const at = (id, w, n = 0) => w == null ? ln(id).t : ln(id).words.filter(x => bare(x.w) === w)[n].t, has = id => !!ln(id), endOf = id => ln(id).e, DUR = T.duration;
+export const at = (id, w, n = 0) => w == null ? ln(id).t : (ln(id).words.filter(x => bare(x.w) === bare(w))[n] ?? (() => { throw Error(`no word ${w} #${n} in ${id}`); })()).t, has = id => !!ln(id), endOf = id => ln(id).e, DUR = T.duration;
 export const voice = t => { const i = Math.max(0, Math.min(Mo.o.length - 1, Math.floor(t * 60))); return { open: Mo.o[i] || 0, shape: Mo.s[i] || 'a' }; };
 const film = await (await import(`../ep2/${part}.js`)).default({ at, has, endOf, DUR, voice });
 const ui = document.getElementById('ui'), g = ui.getContext('2d'); ui.width = W; ui.height = H; const Sx = TALL ? W / 1080 : H / 1080;
@@ -13,4 +13,4 @@ function captions(t) {
   g.save(); g.translate(W / 2, H * (TALL ? .745 : .905)); g.scale(sc * Sx, sc * Sx); g.font = `${fs}px 'Lilita One'`; g.textBaseline = 'middle'; g.lineJoin = 'round'; const sp = fs * .26, ww = tx.map(o => g.measureText(o.s).width), tot = ww.reduce((a, b) => a + b, 0) + sp * (tx.length - 1), f = Math.min(1, (TALL ? 940 : 1640) / tot); g.scale(f, f);
   for (const pass of [0, 1]) { let x = -tot / 2; tx.forEach((o, j) => { if (!pass) { g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 16; g.shadowOffsetY = 7; g.strokeStyle = '#1b1420'; g.lineWidth = fs * .23; g.strokeText(o.s, x, 0); } else { g.shadowColor = 'transparent'; const q = g.createLinearGradient(0, -fs * .43, 0, fs * .43); q.addColorStop(0, o.k ? '#fff07a' : '#fff'); q.addColorStop(1, o.k ? '#ffb81f' : '#e9eefc'); g.fillStyle = q; g.fillText(o.s, x, 0); } x += ww[j] + sp; }); } g.restore();
 }
-window.DUR = DUR; window.render = t => { t = Math.min(t, DUR - 1e-3); film(t); captions(t); frame(); }; window.render(0); window.READY = true;
+window.STG = await import("./stage.js"); window.WLD = await import("./world.js"); window.DUR = DUR; window.render = t => { t = Math.min(t, DUR - 1e-3); film(t); captions(t); frame(); }; window.render(0); window.READY = true;

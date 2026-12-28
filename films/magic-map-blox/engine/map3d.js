@@ -16,13 +16,13 @@ export function makeMap() {
   const n = cells.length, body = new THREE.InstancedMesh(rbox(CELL * .97, .12, CELL * .97, .007, 1), new THREE.MeshStandardMaterial({ roughness: .45 }), n), stud = new THREE.InstancedMesh(new THREE.CylinderGeometry(CELL * .28, CELL * .28, .014, 10), new THREE.MeshStandardMaterial({ roughness: .45 }), n);
   for (const m of [body, stud]) { m.castShadow = m.receiveShadow = true; m.frustumCulled = false; g.add(m); }
   const o = new THREE.Object3D(), k = new THREE.Color();
-  /* st: spill {lon, lat, r (map units), h}, green 0..1, brown 0..1 (Amazon), glowS 0..1, t */
+  /* dried 0..1.6: sand returns from the edges inwards. st: spill {lon, lat, r (map units), h}, green 0..1, brown 0..1 (Amazon), glowS 0..1, t */
   g.userData.set = (st = {}) => {
     const t = st.t || 0, sp = st.spill, [sx, , sz] = sp ? ll(sp.lon, sp.lat) : [0, 0, 0], am = ll(-60, -4);
     cells.forEach((q, i) => {
       let y = q.c === 'n' ? .012 : q.c === 'S' ? .004 + q.r * .012 : q.c === 'A' ? .02 + q.r * .03 : .006 + q.r * .01; k.copy(COL[q.c][q.v]); const dry = q.c === 'S' || q.c === 's' && q.r > .35;
       if (sp && dry) { const d = Math.hypot(q.x - sx, (q.z - sz) * 1.25) - (q.r - .5) * .16 - .05 * Math.sin(Math.atan2(q.z - sz, q.x - sx) * 5), u = sp.r - d; if (u > 0) { const e = Math.min(1, u / .05), crest = Math.exp(-u * 9); k.lerp(WATER[(q.v + Math.floor(t * 5 + q.r * 7)) % 3], e); if (crest > .55) k.lerp(C('#e9f8ff'), (crest - .55) * 1.6); y += .012 * e + crest * .085 + Math.sin(t * 9 - d * 26 + q.r * 2) * .009 * e; } }
-      if (st.green && dry) { const lake = Math.sin(q.x * 9 + 1) * Math.cos(q.z * 11 + .6) > .55, e = cl(st.green * 1.6 - q.r * .6); k.lerp(lake ? LAKE : GREEN[q.v], e); y += lake ? -.012 * e : .018 * q.r * e; }
+      if (st.green && dry && !(st.dried > (Math.hypot(q.x - ll(8, 23)[0], q.z - ll(8, 23)[2]) * .62 + q.r * .12 - 1.35) * -1)) { const lake = Math.sin(q.x * 9 + 1) * Math.cos(q.z * 11 + .6) > .55, e = cl(st.green * 1.6 - q.r * .6); k.lerp(lake ? LAKE : GREEN[q.v], e); y += lake ? -.012 * e : .018 * q.r * e; }
       if (st.brown && q.c === 'A') { const d = Math.hypot(q.x - am[0], q.z - am[2]) + q.r * .08, e = cl((st.brown * .75 - d) * 14); k.lerp(BROWN[q.v], e); y -= .022 * e; }
       o.position.set(q.x, TOP + .06 + y, q.z); o.updateMatrix(); body.setMatrixAt(i, o.matrix); body.setColorAt(i, k); o.position.y += .066; o.updateMatrix(); stud.setMatrixAt(i, o.matrix); stud.setColorAt(i, k);
     }); for (const m of [body, stud]) { m.instanceMatrix.needsUpdate = true; m.instanceColor.needsUpdate = true; }
