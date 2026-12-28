@@ -1,0 +1,327 @@
+{
+ "title": "I Spilled Water on the Sahara",
+ "lead": 0.12,
+ "tail": 0.9,
+ "parts": [
+  {
+   "id": "p1",
+   "card": "The Spill",
+   "title": "I Spilled Water on the Sahara",
+   "lines": [
+    {
+     "id": "hook",
+     "text": "I just flooded the biggest hot desert on Earth. With a glass of water. [gasp] And it wasn't even a big glass!",
+     "pause": 0.45
+    },
+    {
+     "id": "rules",
+     "text": "I'm Fable. I'm an otter, and this is my magic map. Whatever happens on the map happens in the real world.",
+     "pause": 0.35
+    },
+    {
+     "id": "snacks",
+     "text": "So there are rules. No snacks near the map. No sneezing near the map. And absolutely no drinks near the map.",
+     "pause": 0.3
+    },
+    {
+     "id": "thirsty",
+     "text": "[sigh] I was thirsty.",
+     "pause": 0.45
+    },
+    {
+     "id": "elbow",
+     "text": "One elbow. One wobble. One very slow, very terrible splash, right across the Sahara.",
+     "pause": 0.4
+    },
+    {
+     "id": "napkin",
+     "text": "I grabbed a napkin. Then I froze. If I wipe the map, does a giant napkin come out of the sky?",
+     "pause": 0.2
+    },
+    {
+     "id": "find",
+     "text": "[whispering] I did not want to find out.",
+     "pause": 0.4
+    },
+    {
+     "id": "bed",
+     "text": "So I went to bed, which is what heroes do when they panic.",
+     "pause": 0.5
+    },
+    {
+     "id": "morning",
+     "text": "By morning, the sand was gone. There was grass. There were lakes so wide you couldn't see the other side.",
+     "pause": 0.35
+    },
+    {
+     "id": "fixed",
+     "text": "[chuckle] I'd fixed the desert! I was practicing my award speech when something moved in the biggest lake.",
+     "pause": 0.45
+    },
+    {
+     "id": "eyes",
+     "text": "Two ears. Two eyes. Then a mouth the size of a bathtub.",
+     "pause": 0.4
+    },
+    {
+     "id": "end",
+     "text": "And it was swimming straight at me.",
+     "pause": 0
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "card": "The Swimmers",
+   "title": "There Are 40 Hippos in the Sahara and It’s My Fault",
+   "lines": [
+    {
+     "id": "hook",
+     "text": "There's a hippo in the Sahara Desert, and it's my fault. [gasp] Correction. There are forty hippos.",
+     "pause": 0.4
+    },
+    {
+     "id": "recap",
+     "text": "I'm Fable, the otter who spilled water on a magic map and turned a desert green. So I went down there to say, you're welcome.",
+     "pause": 0.35,
+     "only": "short"
+    },
+    {
+     "id": "went",
+     "text": "I went down there to say, you're welcome.",
+     "pause": 0.35,
+     "only": "long"
+    },
+    {
+     "id": "happy",
+     "text": "The hippos were delighted. The crocodiles were delighted too, but in a way that made me stand further back.",
+     "pause": 0.35
+    },
+    {
+     "id": "invent",
+     "text": "I invented this, I told them. A green Sahara! Never been done!",
+     "pause": 0.45
+    },
+    {
+     "id": "cave",
+     "text": "Then I found a cave. On the wall were ancient paintings of tiny people, arms out, legs kicking.",
+     "pause": 0.3
+    },
+    {
+     "id": "swim",
+     "text": "[whispering] They looked like they were swimming. In the desert.",
+     "pause": 0.45
+    },
+    {
+     "id": "real",
+     "text": "That cave is real. It's in Egypt. And the green Sahara was real too. From roughly eleven thousand to five thousand years ago, there were lakes here. And hippos. And crocodiles.",
+     "pause": 0.4
+    },
+    {
+     "id": "late",
+     "text": "[sigh] So I didn't invent it. I was five thousand years late.",
+     "pause": 0.4
+    },
+    {
+     "id": "upset",
+     "text": "But still, who could be upset about a lake?",
+     "pause": 0.5
+    },
+    {
+     "id": "check",
+     "text": "Then I checked the map. The Sahara was glowing green. But across the ocean, in the Amazon rainforest, there was one small brown spot.",
+     "pause": 0.5
+    },
+    {
+     "id": "end",
+     "text": "And it was growing.",
+     "pause": 0
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "card": "The Secret Delivery",
+   "title": "The Sahara Has a Secret Job",
+   "lines": [
+    {
+     "id": "hook",
+     "text": "I saved a desert, and now I'm starving a rainforest. [gasp] They're not even on the same continent!",
+     "pause": 0.4
+    },
+    {
+     "id": "recap",
+     "text": "I'm Fable. I spilled water on my magic map, and the Sahara turned green. Now the Amazon is turning brown.",
+     "pause": 0.35,
+     "only": "short"
+    },
+    {
+     "id": "looked",
+     "text": "So I did what I should have done first. I looked it up.",
+     "pause": 0.4
+    },
+    {
+     "id": "job",
+     "text": "It turns out the desert has a secret job. Wind picks up Saharan dust and carries it all the way across the Atlantic Ocean. Some of it lands on the Amazon.",
+     "pause": 0.35
+    },
+    {
+     "id": "food",
+     "text": "Inside that dust is phosphorus, a natural plant food. In twenty fifteen, NASA estimated that the dust delivers about twenty-two thousand tons of it every year.",
+     "pause": 0.4
+    },
+    {
+     "id": "feeding",
+     "text": "[whispering] The desert has been helping to feed the rainforest.",
+     "pause": 0.5
+    },
+    {
+     "id": "grass",
+     "text": "And do you know what wet grass doesn't make? [sigh] Dust.",
+     "pause": 0.45
+    },
+    {
+     "id": "nodust",
+     "text": "No desert, no dust. No dust, no delivery. The forest wouldn't vanish overnight. It would just get a little hungrier, year after year. And on my map, the years were flying by.",
+     "pause": 0.4
+    },
+    {
+     "id": "dryer",
+     "text": "The lakes had to go. I plugged in my hair dryer. I took aim.",
+     "pause": 0.5
+    },
+    {
+     "id": "end",
+     "text": "And forty hippos slowly turned around.",
+     "pause": 0
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "card": "The Hippo Problem",
+   "title": "How Do You Move 40 Hippos? With a Teaspoon",
+   "lines": [
+    {
+     "id": "hook",
+     "text": "How do you tell forty hippos you're about to delete their lake? [sigh] Badly. You do it badly.",
+     "pause": 0.4
+    },
+    {
+     "id": "recap",
+     "text": "I'm Fable. I turned the Sahara green by accident, and if I don't dry it out, the Amazon loses its plant food.",
+     "pause": 0.35,
+     "only": "short"
+    },
+    {
+     "id": "chart",
+     "text": "I gave a speech. I made a chart. They ate the chart.",
+     "pause": 0.45
+    },
+    {
+     "id": "notyou",
+     "text": "It's not you, I said. It's the phosphorus.",
+     "pause": 0.4
+    },
+    {
+     "id": "foot",
+     "text": "The biggest hippo stared at me. Then she sat on my foot.",
+     "pause": 0.45
+    },
+    {
+     "id": "idea",
+     "text": "But I had an idea. I couldn't save the lake, but I could move the hippos! I took a teaspoon and scooped them gently off the map.",
+     "pause": 0.3
+    },
+    {
+     "id": "spoon",
+     "text": "[laugh] In the real world, forty hippos rose into the sky on an enormous spoon!",
+     "pause": 0.4
+    },
+    {
+     "id": "river",
+     "text": "I set them down in a lovely river, further south. Three of them asked to go again.",
+     "pause": 0.4
+    },
+    {
+     "id": "dry",
+     "text": "Then I switched on the hair dryer. Lowest setting. A hot wind rolled in. The lakes shrank. The grass turned to gold, and the gold turned to sand. It was working!",
+     "pause": 0.4
+    },
+    {
+     "id": "bones",
+     "text": "Until the sand slid away from something enormous. A bone. Then a hundred bones. A giant sea creature, in the middle of the desert.",
+     "pause": 0.5
+    },
+    {
+     "id": "end",
+     "text": "[gasp] And it had legs.",
+     "pause": 0
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "card": "The Whale With Legs",
+   "title": "I Found a Whale With Legs in the Sahara",
+   "lines": [
+    {
+     "id": "hook",
+     "text": "I found a sea monster in the Sahara, and it has legs! [gasp] Tiny ones!",
+     "pause": 0.4
+    },
+    {
+     "id": "recap",
+     "text": "I'm Fable. I flooded the desert by accident, and I was drying it out when this turned up.",
+     "pause": 0.35,
+     "only": "short"
+    },
+    {
+     "id": "whale",
+     "text": "But it's not a monster. It's a whale. A real one! Fossils like this lie in Egypt, at a place called Wadi Al-Hitan. Their ancestors walked on land, and those little back legs were left over.",
+     "pause": 0.4
+    },
+    {
+     "id": "sea",
+     "text": "[whispering] Long before the sand, this was a sea.",
+     "pause": 0.45
+    },
+    {
+     "id": "outfits",
+     "text": "So this one spot has been a sea, a grassland, and a desert. It was never broken. It just keeps changing outfits.",
+     "pause": 0.45
+    },
+    {
+     "id": "dried",
+     "text": "I dried the last puddle. The wind picked up. One golden ribbon of dust drifted out over the Atlantic. And on my map, the brown spot turned green.",
+     "pause": 0.5
+    },
+    {
+     "id": "busy",
+     "text": "[sigh] I thought the desert was empty. It was just busy.",
+     "pause": 0.5
+    },
+    {
+     "id": "kept",
+     "text": "The hippos love their river. They kept the spoon.",
+     "pause": 0.45
+    },
+    {
+     "id": "lesson",
+     "text": "And I've learned my lesson. No drinks near the map, ever again. So I had a sandwich instead. [chuckle] What could go wrong with a sandwich?",
+     "pause": 0.45
+    },
+    {
+     "id": "crumb",
+     "text": "One crumb. Right in the Pacific Ocean.",
+     "pause": 0.5
+    },
+    {
+     "id": "end",
+     "text": "[whispering] Why is that island made of toast?",
+     "pause": 0
+    }
+   ]
+  }
+ ]
+}
