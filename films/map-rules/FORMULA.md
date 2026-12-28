@@ -50,7 +50,7 @@ Limits: breakouts only show what winners share, not what failures did too. YouTu
 - Same map style, same Fable, same voice in every video.
 
 ## Sound
-- Fable: voice A, 1.1x. Each place: its own voice. No real person's voice, no accents used as the joke.
+- **Fable: always the voice from the Sahara video (episode 2)**: voice A, 1.1x, same polish. `timing.py` refuses anything else. Each place: its own voice. No real person's voice, no accents used as the joke.
 - Bouncy original music from the first instant. A soft sound for each action. Nothing louder than the voice, no clicks or bangs.
 
 ## Title and ending

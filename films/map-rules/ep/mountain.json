@@ -1,0 +1,217 @@
+{
+ "id": "mountain",
+ "title": "I Gave Every US State a Mountain",
+ "look": "3d",
+ "hook": [
+  "I GAVE EVERY STATE",
+  "A MOUNTAIN"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "mountain"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "CO": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.12,
+   "semi": 2
+  },
+  "FL": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "KS": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -3
+  },
+  "LA": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.12,
+   "semi": -2
+  },
+  "DE": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 5
+  },
+  "VA": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": 2
+  },
+  "AK": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.05,
+   "semi": -5
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just gave every US state a mountain. And Colorado is furious!",
+   "pause": 0.1
+  },
+  {
+   "id": "co",
+   "who": "CO",
+   "text": "Excuse me? Mountains are my whole personality!",
+   "pause": 0.12
+  },
+  {
+   "id": "fl",
+   "who": "F",
+   "text": "But look at Florida. Its highest point is only three hundred and forty-five feet.",
+   "pause": 0.06
+  },
+  {
+   "id": "fl2",
+   "who": "FL",
+   "text": "I have hotels taller than that!",
+   "pause": 0.12
+  },
+  {
+   "id": "push",
+   "who": "F",
+   "text": "So I pushed up from below. Now Florida has a mountain. And snow!",
+   "pause": 0.06
+  },
+  {
+   "id": "fl3",
+   "who": "FL",
+   "text": "What is this white stuff? Make it stop!",
+   "pause": 0.12
+  },
+  {
+   "id": "ks",
+   "who": "F",
+   "text": "The highest spot in Kansas is called Mount Sunflower. It's a field.",
+   "pause": 0.08
+  },
+  {
+   "id": "ks2",
+   "who": "KS",
+   "text": "It's a very tall field!",
+   "pause": 0.12
+  },
+  {
+   "id": "more",
+   "who": "F",
+   "text": "So Kansas got a mountain. And Iowa. And Illinois. And Louisiana!",
+   "pause": 0.08
+  },
+  {
+   "id": "la",
+   "who": "LA",
+   "text": "My swamp is sliding downhill!",
+   "pause": 0.12
+  },
+  {
+   "id": "de",
+   "who": "F",
+   "text": "Delaware's mountain was so wide, it covered all of Delaware.",
+   "pause": 0.08
+  },
+  {
+   "id": "de2",
+   "who": "DE",
+   "text": "Hello? Is anybody up there?",
+   "pause": 0.12
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "The whole country looked like a giant egg carton.",
+   "pause": 0.12
+  },
+  {
+   "id": "low",
+   "who": "F",
+   "text": "But Colorado wasn't worried. Its lowest point is higher than the highest point in eighteen states. It's true!",
+   "pause": 0.08
+  },
+  {
+   "id": "co2",
+   "who": "CO",
+   "text": "My basement beats your roof!",
+   "pause": 0.14
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "And flat places really have tried this. Virginia Beach took a huge pile of trash, covered it with dirt, and named it Mount Trashmore.",
+   "pause": 0.08
+  },
+  {
+   "id": "va",
+   "who": "VA",
+   "text": "It's a lovely park now!",
+   "pause": 0.14
+  },
+  {
+   "id": "done",
+   "who": "F",
+   "text": "Finally, every state has a mountain!",
+   "pause": 0.12
+  },
+  {
+   "id": "ak",
+   "who": "AK",
+   "text": "Mine is still the biggest.",
+   "pause": 0.16
+  },
+  {
+   "id": "dirt",
+   "who": "CO",
+   "text": "Wait. Where did you get all that dirt?",
+   "pause": 0.22
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Um. Nobody look at Ohio.",
+   "pause": 0.0
+  }
+ ],
+ "question": "What would your state name its mountain?",
+ "facts": [
+  {
+   "claim": "Britton Hill, 345 ft, is Florida's highest natural point and the lowest state high point",
+   "source": "https://en.wikipedia.org/wiki/Britton_Hill"
+  },
+  {
+   "claim": "Four Seasons Hotel Miami is 781 ft tall",
+   "source": "https://en.wikipedia.org/wiki/Four_Seasons_Hotel_Miami"
+  },
+  {
+   "claim": "Mount Sunflower, 4,039 ft, is the highest point in Kansas and looks like the land around it",
+   "source": "https://en.wikipedia.org/wiki/Mount_Sunflower"
+  },
+  {
+   "claim": "Colorado's lowest point (about 3,317 ft) is higher than the highest point of 18 states",
+   "source": "https://denvergazette.com/2025/07/01/the-lowest-point-in-colorado-is-higher-than-the-highest-point-in-18-other-states-b136d4df-9069-435b-b0a2-29e1fc64c81e"
+  },
+  {
+   "claim": "Mount Trashmore Park, Virginia Beach, is a landfill covered with soil",
+   "source": "https://en.wikipedia.org/wiki/Mount_Trashmore_Park"
+  },
+  {
+   "claim": "Denali is 20,310 ft",
+   "source": "https://www.usgs.gov/news/national-news-release/new-elevation-nations-highest-peak"
+  }
+ ]
+}

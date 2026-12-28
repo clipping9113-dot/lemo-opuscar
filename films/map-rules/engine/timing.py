@@ -5,7 +5,7 @@ import numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 R=Path(__file__).resolve().parent.parent; SR=48000; cfg=json.loads(Path(sys.argv[1]).resolve().read_text()); V='/tmp/claude-0/s/642733002272/scratchpad/voices'; C=R/'build/voice'; out=R/'build'/cfg['id']; out.mkdir(exist_ok=True)
 sys.path[:0]=[V,str(R.parent/'magic-map/engine')]; pk=out/'picks.json'; picks=json.loads(pk.read_text()) if pk.exists() else {}
-norm=lambda s:re.sub(r"[^a-z0-9 ]",'',re.sub(r'\[.*?\]','',s).lower().replace('-',' ')).split(); NUM={'3000':'three thousand','1792':'seventeen ninety two','150000':'a hundred and fifty thousand dollars','26':'twenty six','27':'twenty seven','13':'thirteen','465':'four hundred and sixty five','3':'three'}
+norm=lambda s:re.sub(r"[^a-z0-9 ]",'',re.sub(r'\[.*?\]','',s).lower().replace('-',' ')).split(); NUM={'345':'three hundred and forty five','18':'eighteen','3000':'three thousand','1792':'seventeen ninety two','150000':'a hundred and fifty thousand dollars','26':'twenty six','27':'twenty seven','13':'thirteen','465':'four hundred and sixty five','3':'three'}
 key=lambda l:f"{cfg['id']}_{l['id']}_{hashlib.sha1((l['who']+l['text']).encode()).hexdigest()[:8]}"
 if 'pick' in sys.argv:
     os.chdir(V); from faster_whisper import WhisperModel; from score import mos; W=WhisperModel('fw',device='cpu',compute_type='int8',cpu_threads=4//(int(sys.argv[4]) if len(sys.argv)>4 else 1))
@@ -24,11 +24,11 @@ if 'pick' in sys.argv:
 for f in out.glob('pick_*'): picks[f.name[5:]]=f.read_text()
 pk.write_text(json.dumps(picks,indent=1))
 import voice as A
-DIC={'nebraska':'N AH B R AE S K AH','yard':'Y AA R D'}
+DIC={'trashmore':'T R AE SH M AO R','nebraska':'N AH B R AE S K AH','yard':'Y AA R D'}
 def line(l):
-    c=cfg['cast'][l['who']]; tag=f"{c['speed']}_{c['semi']}"; o=C/(Path(picks[l['id']]).stem+f'_{tag}.wav')
-    if not o.exists(): subprocess.run(['ffmpeg','-y','-loglevel','error','-i',picks[l['id']],'-af',f"silenceremove=start_periods=1:start_threshold=-46dB,areverse,silenceremove=start_periods=1:start_threshold=-46dB,areverse,rubberband=tempo={c['speed']}:pitch={2**(c['semi']/12):.4f},aresample=48000,equalizer=f=3500:t=q:w=1.2:g=1.2,deesser=i=0.25,acompressor=threshold=-20dB:ratio=2:attack=12:release=160",'-ac','1',str(o)],check=True)
-    a,_=sf.read(o); a=a/np.sqrt(np.mean(a[np.abs(a)>.02]**2))*.12; n=300; a[:n]*=np.linspace(0,1,n); a[-n:]*=np.linspace(1,0,n); return a,A.align({'dictionary':DIC,'say':{'Twenty-seven':'Twenty seven','sixty-five':'sixty five','twenty-six':'twenty six','ninety-two':'ninety two'}},a,SR,l['text'])
+    c=cfg['cast'][l['who']]; fable=l['who']=='F'; assert not fable or (c['guide'],c['speed'],c['semi'])==('r4_low.wav',1.1,0),'Fable keeps the Sahara video voice'; tag='fable' if fable else f"{c['speed']}_{c['semi']}"; low='equalizer=f=180:t=q:w=1:g=1.5,' if fable else ''; fit='tempo=1.1:formant=preserved' if fable else f"tempo={c['speed']}:pitch={2**(c['semi']/12):.4f}"; o=C/(Path(picks[l['id']]).stem+f'_{tag}.wav')
+    if not o.exists(): subprocess.run(['ffmpeg','-y','-loglevel','error','-i',picks[l['id']],'-af',f"silenceremove=start_periods=1:start_threshold={-48 if fable else -46}dB,areverse,silenceremove=start_periods=1:start_threshold={-48 if fable else -46}dB,areverse,rubberband={fit},aresample=48000,{low}equalizer=f=3500:t=q:w=1.2:g=1.2,deesser=i=0.25,acompressor=threshold=-20dB:ratio=2:attack=12:release=160",'-ac','1',str(o)],check=True)
+    a,_=sf.read(o); a=a/np.sqrt(np.mean(a[np.abs(a)>.02]**2))*.12; n=300; a[:n]*=np.linspace(0,1,n); a[-n:]*=np.linspace(1,0,n); return a,A.align({'dictionary':DIC,'say':{w:w.replace('-',' ') for w in re.findall(r"[A-Za-z]+-[A-Za-z]+",l['text'])}},a,SR,l['text'])
 t=cfg['lead']; L=[]; buf=[]
 for l in cfg['lines']:
     a,w=line(l); 
