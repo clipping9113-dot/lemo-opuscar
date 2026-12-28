@@ -1,0 +1,230 @@
+{
+ "id": "beach",
+ "title": "I Gave Every US State a Beach",
+ "hook": [
+  "I GAVE EVERY STATE",
+  "A BEACH"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.35,
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "NE": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.12,
+   "semi": 3
+  },
+  "TX": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.08,
+   "semi": -3
+  },
+  "CA": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "NH": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.15,
+   "semi": 5
+  },
+  "ID": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "PA": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "MI": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -4
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just gave every US state a beach. And now they're all fighting!",
+   "pause": 0.12
+  },
+  {
+   "id": "count",
+   "who": "F",
+   "text": "Twenty-seven states don't touch the ocean. Nebraska has it the worst.",
+   "pause": 0.06
+  },
+  {
+   "id": "ne",
+   "who": "NE",
+   "text": "I have to cross three states to see a wave!",
+   "pause": 0.24
+  },
+  {
+   "id": "pull",
+   "who": "F",
+   "text": "So I grabbed Nebraska, and pulled. Straight through Kansas, Oklahoma, and Texas.",
+   "pause": 0.05
+  },
+  {
+   "id": "tx",
+   "who": "TX",
+   "text": "Hey! Get out of my yard!",
+   "pause": 0.1
+  },
+  {
+   "id": "more",
+   "who": "F",
+   "text": "Then Kansas wanted one. And Oklahoma. And Colorado. And both Dakotas!",
+   "pause": 0.1
+  },
+  {
+   "id": "nv",
+   "who": "F",
+   "text": "Nevada went right through California.",
+   "pause": 0.04
+  },
+  {
+   "id": "ca",
+   "who": "CA",
+   "text": "Um, do you have a parking permit?",
+   "pause": 0.1
+  },
+  {
+   "id": "vt",
+   "who": "F",
+   "text": "And Vermont cut through New Hampshire.",
+   "pause": 0.04
+  },
+  {
+   "id": "nh",
+   "who": "NH",
+   "text": "No! I only have thirteen miles of beach!",
+   "pause": 0.1
+  },
+  {
+   "id": "mi0",
+   "who": "F",
+   "text": "Michigan said it was already fine.",
+   "pause": 0.06
+  },
+  {
+   "id": "mi",
+   "who": "MI",
+   "text": "I have three thousand miles of shoreline!",
+   "pause": 0.12
+  },
+  {
+   "id": "mi2",
+   "who": "F",
+   "text": "Those are lakes, Michigan.",
+   "pause": 0.14
+  },
+  {
+   "id": "arms",
+   "who": "F",
+   "text": "Pretty soon there were twenty-six arms on one map, and nowhere left to put a towel.",
+   "pause": 0.08
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like a full airplane, fighting over one armrest.",
+   "pause": 0.12
+  },
+  {
+   "id": "idq",
+   "who": "F",
+   "text": "Idaho didn't even need my help.",
+   "pause": 0.05
+  },
+  {
+   "id": "id",
+   "who": "ID",
+   "text": "I already have a seaport. Look it up.",
+   "pause": 0.24
+  },
+  {
+   "id": "idfact",
+   "who": "F",
+   "text": "It's true! Boats go four hundred and sixty-five miles up a river to get there.",
+   "pause": 0.15
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "You see, real states have done this too.",
+   "pause": 0.06
+  },
+  {
+   "id": "penn",
+   "who": "F",
+   "text": "Pennsylvania barely touched Lake Erie. So in seventeen ninety-two, it bought a whole triangle of land, just to get a port.",
+   "pause": 0.08
+  },
+  {
+   "id": "pa",
+   "who": "PA",
+   "text": "Best hundred and fifty thousand dollars I ever spent!",
+   "pause": 0.15
+  },
+  {
+   "id": "done",
+   "who": "F",
+   "text": "Finally, every state has a beach!",
+   "pause": 0.3
+  },
+  {
+   "id": "where",
+   "who": "TX",
+   "text": "Where's my beach?",
+   "pause": 0.3
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Uh oh. Don't worry, Texas. I can fix this.",
+   "pause": 0.0
+  }
+ ],
+ "question": "Where would your state put its beach?",
+ "facts": [
+  {
+   "claim": "27 states have no ocean coastline",
+   "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_coastline"
+  },
+  {
+   "claim": "Nebraska is triply landlocked: at least three states or provinces between it and the sea",
+   "source": "https://worldatlas.com/articles/which-is-the-only-triply-landlocked-state-of-the-us.html"
+  },
+  {
+   "claim": "New Hampshire: about 13 miles of ocean coast, the shortest of any ocean state",
+   "source": "https://www.nhpr.org/nh-news/2016-09-02/thirteen-miles-photographing-n-h-s-seacoast"
+  },
+  {
+   "claim": "Port of Lewiston, Idaho: about 465 river miles from the Pacific",
+   "source": "https://portoflewiston.com/?p=559"
+  },
+  {
+   "claim": "Pennsylvania bought the Erie Triangle in 1792 for $151,640.25; it gave the state its only lake port",
+   "source": "https://en.wikipedia.org/wiki/Erie_Triangle"
+  },
+  {
+   "claim": "Michigan has 3,288 miles of Great Lakes shoreline",
+   "source": "https://www.michigan.gov/egle/public/learn/great-lakes"
+  }
+ ],
+ "explain": "why"
+}
