@@ -9,7 +9,11 @@ Fable the Otter owns a magic map. Whatever happens on the map happens in the rea
 
 He was thirsty.
 
-(chapters)
+0:00 The Spill
+0:55 The Swimmers
+1:52 The Secret Delivery
+2:45 The Hippo Problem
+3:41 The Whale With Legs
 
 The story is made up, but these parts are real:
 • The Sahara really was green, with lakes, hippos and crocodiles, from roughly 11,000 to 5,000 years ago.
