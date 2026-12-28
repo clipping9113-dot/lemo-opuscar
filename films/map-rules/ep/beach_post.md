@@ -6,7 +6,7 @@
 Every US state gets a beach. It goes badly for Texas.
 Where would your state put its beach?
 
-True parts: 27 states don't touch the ocean. New Hampshire has about 13 miles of coast. Lewiston, Idaho is a seaport 465 river miles from the Pacific. Pennsylvania bought the Erie Triangle in 1792 to reach Lake Erie.
+True parts: 27 states don't touch the ocean. New Hampshire has about 13 miles of coast. Michigan has 3,288 miles of Great Lakes shoreline. Lewiston, Idaho is a seaport 465 river miles from the Pacific. Pennsylvania bought the Erie Triangle in 1792 to reach Lake Erie.
 
 #geography #maps #shorts
 

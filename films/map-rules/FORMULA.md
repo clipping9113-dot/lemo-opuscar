@@ -1,4 +1,4 @@
-# Fable's formula, version 3 (28 Dec 2026)
+# Fable's formula, version 3.1 (28 Dec 2026)
 
 **This is the default style for every new Fable Short** (approved 28 Dec 2026). "In this town" videos keep their own look and voice.
 
@@ -33,6 +33,10 @@ Limits: breakouts only show what winners share, not what failures did too. YouTu
 11. 61 to 72 seconds, almost no pauses. Longer than a minute because TikTok's main pay program needs it. Complete alone. No "part 2".
 12. **Never the same story twice.** New question, new fight, new ending each time. YouTube can refuse pay for repetitive videos.
 
+13. **The two-second picture test**: if a viewer can't picture the idea in two seconds, pick another idea.
+14. **Use the words people search** (state names, "US state", the topic) in the title, the description and the voice. Set them as `search` in the script file.
+15. Jokes and opinions are ours, not generic. That human touch is what YouTube's reviewers look for.
+
 ## Pictures
 - Full-screen real map. The places are the stars, with big eyes and mouths. Fable stands in front, about a third of the height.
 - Action already happening on frame 1. The rule in huge letters for 2 seconds.
@@ -53,12 +57,28 @@ Limits: breakouts only show what winners share, not what failures did too. YouTu
 - "I [did one thing] to Every [State / Country]" or "What If Every [...]". 60 letters at most.
 - The question goes on the post, not in the voice: "Where would your state put its beach?"
 
+## Posting
+- One lane: maps and geography only, so YouTube learns who to show it to.
+- Quality over daily posting. The time of day matters little for this kind of video.
+- **Never delete a slow Short and upload it again.** One creator warns YouTube treats that as spam.
+- Judge a video by "stayed to watch" against "swiped away", not by likes or the first hour.
+- Change the opening, the kind of rule and the ending from video to video. Two of the creators we studied warn that look-alike videos can lose their pay.
+
+## Before applying to earn on YouTube
+- Look at the channel as a stranger would: main theme, most viewed, newest, most watch time, titles and pictures, About page.
+- If refused for "reused content", one creator won within hours by appealing with an unlisted video under 5 minutes showing how the videos are made. They say the limit is 21 days. Check YouTube's own page first.
+- So for each video keep: the script, the code, voice takes, fact links and a screen recording or two of the work.
+
 ## Making one
 1. `ep/x.json` (script, voices, facts), then `python3 engine/lint.py ep/x.json` until it says READY.
 2. `engine/voice.py`, `engine/timing.py ep/x.json pick`, `engine/timing.py ep/x.json`, `engine/mixdown.py x`
 3. `ep/x.js` (what happens on the map), `node films/map-rules/engine/look.mjs x sheet.jpg 24`
 4. `engine/render.sh x`, then `engine/check.py output/x.mp4 build/x/report.jpg build/x/shots.json` (every frame) and `engine/hear.py ep/x.json output/x.mp4` (every word)
 5. Keep the script, code, voice takes and fact links. They prove the work is original if YouTube asks.
+
+## Watching other videos
+`python3 engine/watch.py <video id> build/watch/name.md` reads any public YouTube video with Gemini's free plan. Learn the structure; never "change it a little" and reuse someone's video.
+Watched so far: [Mr omi](https://youtu.be/OtbLL6OBNE4), [nicheless](https://youtu.be/Pwj3miGekyw), [Zinho Automates](https://youtu.be/thvBhKFX1YU), [mr miro](https://youtu.be/xKDHbRca_gk). Their advice is opinion, not proof: test it against our own numbers.
 
 ## Changing the formula
 Change one thing per video and write the result here. Keep a rule only if our own numbers agree.
