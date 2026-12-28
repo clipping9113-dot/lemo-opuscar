@@ -29,3 +29,9 @@ User picked voice A (Chatterbox Turbo, guide r4_low.wav, temp 0.8, seed 1; see v
 - Render speed at 1920x1080: about 0.95 frames a second with 4 workers. Look for a speed-up before the full render.
 - User approved the look, the full build, and saving to the public GitHub (branch claude/magic-map-ep2, with save.sh).
 - YouTube visibility: PUBLIC (user, confirmed). Prepare the posts, show them, publish only after the user says yes to the drafts. TikTok: captions only, the user posts.
+
+## Finishing order (28 Dec)
+1. `sh engine/render.sh <jobs>` (skips finished ones) -> output/parts; ~2 frames/s
+2. `history-shorts/.venv/bin/python engine/join.py` (cards sound, .srt files, chapters) then `npx ffmpeg-skill edit $(cat build/order.txt) -o output/magic_map_ep2_full.mp4 --crf 23`
+3. `engine/check.py p1-long-wide ...`; `python3 ep2/post.py` again (fills chapters into the description)
+4. Upload to vidIQ, PUBLIC drafts, show them, publish only after the user's yes. TikTok: user posts.
