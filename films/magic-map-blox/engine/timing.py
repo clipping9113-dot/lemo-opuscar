@@ -2,7 +2,7 @@
 import sys,json,re,hashlib,subprocess
 from pathlib import Path
 import numpy as np,soundfile as sf
-R=Path(__file__).resolve().parent.parent; SR=48000; cfg=json.loads((R/'ep2/script.json').read_text()); picks=json.loads((R/'build/picks.json').read_text())
+R=Path(__file__).resolve().parent.parent; SR=48000; cfg=json.loads((R/__import__('os').environ.get('SCRIPT','ep2/script.json')).read_text()); picks=json.loads((R/'build/picks.json').read_text())
 sys.path.insert(0,str(R.parent/'magic-map/engine')); import voice as V
 SAY={'twenty-two':'twenty two'}; DIC={'hippos':'HH IH P OW Z','hippo':'HH IH P OW','sahara':'S AH HH AE R AH','phosphorus':'F AA S F ER AH S','al':'AE L','hitan':'HH IH T AA N','wadi':'W AA D IY','crumb':'K R AH M','bathtub':'B AE TH T AH B','teaspoon':'T IY S P UW N','dryer':'D R AY ER','saharan':'S AH HH AE R AH N','napkin':'N AE P K IH N'}
 args=[a for a in sys.argv[1:] if a[0]!='-']; only=next((a.split('=')[1].split(',') for a in sys.argv if a.startswith('--only=')),None)

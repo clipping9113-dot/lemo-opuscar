@@ -1,0 +1,81 @@
+{
+ "parts": [
+  {
+   "id": "o1",
+   "of": "p1",
+   "n": "PART 2",
+   "card": "The Swimmers",
+   "sub": "Coming up next!",
+   "pose": "shock",
+   "lines": [
+    {
+     "id": "t",
+     "text": "Was it friendly? Was it hungry? [gasp] You'll have to find out in part two. And please, bring a towel!",
+     "pause": 0.1
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "of": "p2",
+   "n": "PART 3",
+   "card": "The Secret Delivery",
+   "sub": "Coming up next!",
+   "pose": "worry",
+   "lines": [
+    {
+     "id": "t",
+     "text": "So I fixed one place, and broke another one. Part three is next. Please don't tell anyone!",
+     "pause": 0.1
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "of": "p3",
+   "n": "PART 4",
+   "card": "The Hippo Problem",
+   "sub": "Coming up next!",
+   "pose": "sly",
+   "lines": [
+    {
+     "id": "t",
+     "text": "Forty hippos, and one hair dryer. This will go perfectly. Come and see, in part four!",
+     "pause": 0.1
+    }
+   ]
+  },
+  {
+   "id": "o4",
+   "of": "p4",
+   "n": "PART 5",
+   "card": "The Bones With Legs",
+   "sub": "Coming up next!",
+   "pose": "shock",
+   "lines": [
+    {
+     "id": "t",
+     "text": "A giant skeleton, with legs, in a desert! I need answers. And they're in part five!",
+     "pause": 0.1
+    }
+   ]
+  },
+  {
+   "id": "o5",
+   "of": "p5",
+   "n": "YOUR TURN",
+   "card": "Fix It or Eat It?",
+   "sub": "Tell me in the comments!",
+   "pose": "sly",
+   "lines": [
+    {
+     "id": "t",
+     "text": "Now, should I fix the toast island, or eat it? Tell me in the comments. I'm quite hungry!",
+     "pause": 0.1
+    }
+   ]
+  }
+ ],
+ "lead": 0.62,
+ "tail": 0.95
+}

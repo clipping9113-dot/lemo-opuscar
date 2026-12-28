@@ -149,3 +149,15 @@ desert.
 38
 00:00:58,432 --> 00:00:59,352
 And it had legs.
+
+39
+00:01:00,797 --> 00:01:03,127
+A giant skeleton, with legs, in a desert!
+
+40
+00:01:03,477 --> 00:01:04,357
+I need answers.
+
+41
+00:01:04,447 --> 00:01:05,737
+And they're in part five!

@@ -35,3 +35,6 @@ User picked voice A (Chatterbox Turbo, guide r4_low.wav, temp 0.8, seed 1; see v
 2. `history-shorts/.venv/bin/python engine/join.py` (cards sound, .srt files, chapters) then `npx ffmpeg-skill edit $(cat build/order.txt) -o output/magic_map_ep2_full.mp4 --crf 23`
 3. `engine/check.py p1-long-wide ...`; `python3 ep2/post.py` again (fills chapters into the description)
 4. Upload to vidIQ, PUBLIC drafts, show them, publish only after the user's yes. TikTok: user posts.
+
+## Shorts longer than 60 s
+Each Short ends with a vertical end card: `ep2/outro.json` (Fable's teaser lines), `cards/mouths.mjs` (mouth poses), `engine/outro.py cards|join oN`. Voice: `SCRIPT=ep2/outro.json` with voice.py, assemble.py, timing.py. Final files: `output/fable_ep2_part1..5.mp4` (63.3, 65.8, 63.9, 66.6, 65.8 s).

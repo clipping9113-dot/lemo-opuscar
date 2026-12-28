@@ -133,3 +133,19 @@ Then a mouth the size of a bathtub.
 34
 00:00:53,506 --> 00:00:55,046
 And it was swimming straight at me.
+
+35
+00:00:56,487 --> 00:00:57,347
+Was it friendly?
+
+36
+00:00:57,417 --> 00:00:58,267
+Was it hungry?
+
+37
+00:00:58,747 --> 00:01:00,627
+You'll have to find out in part two.
+
+38
+00:01:00,777 --> 00:01:02,477
+And please, bring a towel!

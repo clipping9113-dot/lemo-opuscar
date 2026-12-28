@@ -6,7 +6,7 @@ from scipy.signal import resample_poly
 V=Path('/tmp/claude-0/s/642733002272/scratchpad/voices'); os.chdir(V); sys.path.insert(0,str(V))
 from faster_whisper import WhisperModel
 from score import mos
-R=Path('/home/user/lemo-opuscar/films/magic-map-blox'); cfg=json.loads((R/'ep2/script.json').read_text()); W=WhisperModel('fw',device='cpu',compute_type='int8',cpu_threads=2); P=R/'build/picks.json'; picks=json.loads(P.read_text()) if P.exists() else {}
+R=Path('/home/user/lemo-opuscar/films/magic-map-blox'); cfg=json.loads((R/__import__('os').environ.get('SCRIPT','ep2/script.json')).read_text()); W=WhisperModel('fw',device='cpu',compute_type='int8',cpu_threads=2); P=R/'build/picks.json'; picks=json.loads(P.read_text()) if P.exists() else {}
 norm=lambda s:re.sub(r"[^a-z0-9 ]",'',re.sub(r'\[.*?\]','',s).lower().replace('-',' ')).split()
 def lively(b):
     f=[]
