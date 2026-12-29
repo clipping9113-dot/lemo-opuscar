@@ -82,7 +82,7 @@
   {
    "id": "dot",
    "who": "F",
-   "text": "That dot is Kentucky too. It's cut off from the rest, and at last count, nine people lived there.",
+   "text": "See that dot? That's Kentucky too. It's cut off from the rest, and at last count, nine people lived there.",
    "pause": 0.06,
    "show": "Close on the dot. Number pop-up: 9."
   },
@@ -96,7 +96,7 @@
   {
    "id": "mn",
    "who": "F",
-   "text": "Minnesota's lost piece is across a giant lake. To drive there, you go through Canada!",
+   "text": "Minnesota had it even worse. Its lost piece is across a giant lake. To drive there, you go through Canada!",
    "pause": 0.06,
    "show": "A long arm reaches up through Canada."
   },
@@ -117,7 +117,7 @@
   {
    "id": "ia",
    "who": "F",
-   "text": "Iowa has a town stuck on Nebraska's side of the river. In eighteen seventy-seven, a flood moved the river!",
+   "text": "Iowa's lost piece is a town on Nebraska's side of the river. But the town never moved. In eighteen seventy-seven, a flood moved the river!",
    "pause": 0.06,
    "show": "The river whips to a new path like a garden hose."
   },
@@ -138,7 +138,7 @@
   {
    "id": "mi",
    "who": "F",
-   "text": "Michigan pulled its two halves together, like a jacket.",
+   "text": "Michigan had it easier. It just pulled its two halves together, like a jacket.",
    "pause": 0.06,
    "show": "Zip."
   },
@@ -152,7 +152,7 @@
   {
    "id": "ak",
    "who": "F",
-   "text": "And Alaska just stood up, and started walking home.",
+   "text": "And that gave Alaska an idea. It stood up, and started walking home.",
    "pause": 0.06,
    "show": "Alaska wades across Canada in big steps."
   },
@@ -166,14 +166,14 @@
   {
    "id": "like",
    "who": "F",
-   "text": "It was like fifty people pulling on one blanket.",
+   "text": "By now, it was like fifty people pulling on one blanket.",
    "pause": 0.12,
    "show": "Wide shot. The whole map stretches tight."
   },
   {
    "id": "why",
    "who": "F",
-   "text": "So why does Kentucky have a lost piece at all? Because somebody guessed!",
+   "text": "But why does Kentucky have a lost piece at all? Because somebody guessed!",
    "pause": 0.08,
    "show": "Golden light. Two surveyors with a very long string."
   },

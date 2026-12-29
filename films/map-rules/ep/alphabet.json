@@ -119,7 +119,7 @@
   {
    "id": "hi",
    "who": "F",
-   "text": "Hawaii ended up beside Idaho.",
+   "text": "Then Hawaii landed next to Idaho.",
    "pause": 0.06,
    "show": "Hawaii drops in with a splash next to a potato field."
   },
@@ -140,7 +140,7 @@
   {
    "id": "fg",
    "who": "F",
-   "text": "Florida and Georgia were already neighbors. They didn't even have to move.",
+   "text": "Florida and Georgia had it easy. They were already neighbors, so they didn't even move.",
    "pause": 0.06,
    "show": "Two states still side by side while everything flies past."
   },
@@ -161,7 +161,7 @@
   {
    "id": "m",
    "who": "F",
-   "text": "Eight states start with M. Eight! They keep answering for each other.",
+   "text": "But then I got to M. Eight states start with M. Eight! And they keep answering for each other.",
    "pause": 0.06,
    "show": "Number pop-up: 8. Fable with a clipboard calls the M's."
   },
@@ -182,7 +182,7 @@
   {
    "id": "n",
    "who": "F",
-   "text": "Four states start with New. New Hampshire, New Jersey, New Mexico, New York.",
+   "text": "The next row was worse. Four states start with New. New Hampshire, New Jersey, New Mexico, New York.",
    "pause": 0.06,
    "show": "Four states with price tags still on."
   },
@@ -196,14 +196,14 @@
   {
    "id": "q",
    "who": "F",
-   "text": "And there's no Q. It's the only letter that isn't in any state's name. Check!",
+   "text": "Then I looked for Q, and there isn't one. It's the only letter that isn't in any state's name. Check!",
    "pause": 0.12,
    "show": "A lonely letter Q sits on the curb."
   },
   {
    "id": "like",
    "who": "F",
-   "text": "It was like roll call, on the first day of school. And nobody would sit down.",
+   "text": "By now, it was like roll call on the first day of school. And nobody would sit down.",
    "pause": 0.12,
    "show": "Wide shot of the long line, states poking each other."
   },
@@ -224,7 +224,7 @@
   {
    "id": "know",
    "who": "F",
-   "text": "To this day, nobody knows which one was first.",
+   "text": "And it worked. To this day, nobody knows which was first.",
    "pause": 0.06,
    "show": "Both papers flip over: a question mark on each."
   },
@@ -304,5 +304,8 @@
    "source": "https://www.nd.gov/state-facts/origin-name"
   }
  ],
- "note": "New idea, replaces nothing in next-videos.md."
+ "note": "New idea, replaces nothing in next-videos.md.",
+ "dictionary": {
+  "aaaaa": "AA"
+ }
 }

@@ -94,14 +94,14 @@
   {
    "id": "card",
    "who": "F",
-   "text": "Seven states share the cardinal. That's the most of any bird!",
+   "text": "Seven states share the cardinal. That's the most of any bird, and only one nest!",
    "pause": 0.1,
    "show": "Number pop-up: 7. The cardinal holds up a tiny NO VACANCY sign."
   },
   {
    "id": "ri",
    "who": "F",
-   "text": "Delaware and Rhode Island both picked a chicken. So they moved into a coop.",
+   "text": "Delaware and Rhode Island were luckier. They both picked a chicken, so they got a coop.",
    "pause": 0.06,
    "show": "A coop door swings open on two tiny states."
   },
@@ -122,7 +122,7 @@
   {
    "id": "nm",
    "who": "F",
-   "text": "New Mexico got the roadrunner.",
+   "text": "New Mexico wanted more space, and got the roadrunner.",
    "pause": 0.06,
    "show": "A cloud of dust crosses the map."
   },
@@ -136,7 +136,7 @@
   {
    "id": "la",
    "who": "F",
-   "text": "Louisiana moved in with a pelican.",
+   "text": "Louisiana wanted something calmer, and moved in with a pelican.",
    "pause": 0.06,
    "show": "A pelican with a very full beak."
   },
@@ -150,7 +150,7 @@
   {
    "id": "fl",
    "who": "F",
-   "text": "Florida has a mockingbird. But some lawmakers there want to trade it for a flamingo. It's true!",
+   "text": "But Florida wasn't sure about its mockingbird. Some lawmakers want to trade it for a flamingo. It's true!",
    "pause": 0.06,
    "show": "The mockingbird reads a newspaper with a flamingo on it."
   },
@@ -164,21 +164,21 @@
   {
    "id": "like",
    "who": "F",
-   "text": "It was like a family reunion, in one tiny tent.",
+   "text": "By lunchtime, it was like a family reunion, in one tiny tent.",
    "pause": 0.12,
    "show": "Wide shot of the whole crowded map."
   },
   {
    "id": "why",
    "who": "F",
-   "text": "But the strangest one is Utah. Its bird is a gull, and Utah doesn't touch any ocean!",
+   "text": "The strangest roommate was Utah's. Its bird is a gull, and Utah doesn't touch any ocean!",
    "pause": 0.08,
    "show": "Golden light. A gull looks around for the sea."
   },
   {
    "id": "ut1",
    "who": "F",
-   "text": "The story goes that in eighteen forty-eight, crickets were eating the settlers' crops. Then a huge flock of gulls came, and ate the crickets.",
+   "text": "So why a gull? The story goes that in eighteen forty-eight, crickets were eating the settlers' crops. Then a huge flock of gulls came, and ate the crickets.",
    "pause": 0.08,
    "show": "Dark specks over a field. White wings arrive."
   },
@@ -199,7 +199,7 @@
   {
    "id": "cold",
    "who": "F",
-   "text": "So everybody was happy. And then it got cold.",
+   "text": "So every state loved its bird. And then it got cold.",
    "pause": 0.14,
    "show": "Leaves blow across. One snowflake. Every bird looks south."
   },
@@ -213,7 +213,7 @@
   {
    "id": "loon",
    "who": "F",
-   "text": "Minnesota's loons really do fly to the coast for winter. As far as Florida!",
+   "text": "Minnesota's bird is the loon, and loons fly to the coast for winter. As far as Florida!",
    "pause": 0.08,
    "show": "Loon, Minnesota, and a line of other birds with states dangling."
   },

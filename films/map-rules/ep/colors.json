@@ -99,7 +99,7 @@
   {
    "id": "co",
    "who": "F",
-   "text": "Colorado and Wyoming both picked orange. Nobody even noticed.",
+   "text": "And right away, Colorado and Wyoming both picked orange. Nobody even noticed.",
    "pause": 0.06,
    "show": "Two rectangles become one taller rectangle."
   },
@@ -120,7 +120,7 @@
   {
    "id": "ny",
    "who": "F",
-   "text": "New York picked black.",
+   "text": "So New York played it safe, and picked black.",
    "pause": 0.06,
    "show": "New York in sunglasses."
   },
@@ -148,7 +148,7 @@
   {
    "id": "hi",
    "who": "F",
-   "text": "Hawaii doesn't touch anybody. So it picked every color at once.",
+   "text": "Hawaii doesn't touch anybody, so it picked every color at once.",
    "pause": 0.06,
    "show": "Hawaii turns rainbow, ukulele sting."
   },
@@ -162,7 +162,7 @@
   {
    "id": "ak",
    "who": "F",
-   "text": "Alaska handed its crayon back.",
+   "text": "But Alaska just handed its crayon back.",
    "pause": 0.06,
    "show": "Alaska, completely white."
   },
@@ -176,7 +176,7 @@
   {
    "id": "tx",
    "who": "F",
-   "text": "And Texas tried to use three colors. That's cheating!",
+   "text": "Then Texas tried to use three colors. That's cheating!",
    "pause": 0.06,
    "show": "Red, white and blue, all at once."
   },
@@ -190,7 +190,7 @@
   {
    "id": "like",
    "who": "F",
-   "text": "It was like fifty people, trying to agree on one pizza.",
+   "text": "By now, it was like fifty people, trying to agree on one pizza.",
    "pause": 0.12,
    "show": "Wide shot, crayons flying like toppings."
   },
@@ -218,7 +218,7 @@
   {
    "id": "nv",
    "who": "F",
-   "text": "Three won't work, because of Nevada. It's stuck inside a ring of five states.",
+   "text": "But three won't work, because of Nevada. It's stuck inside a ring of five states.",
    "pause": 0.06,
    "show": "Five states light up in a circle around Nevada, taking three colors."
   },
@@ -232,7 +232,7 @@
   {
    "id": "math",
    "who": "F",
-   "text": "A man noticed it in eighteen fifty-two, coloring a map of England. Proving it took until nineteen seventy-six, and a computer!",
+   "text": "Nothing! A man noticed the four color rule in eighteen fifty-two, coloring a map of England. Proving it took until nineteen seventy-six, and a computer!",
    "pause": 0.12,
    "show": "Number pop-up: 124 YEARS. A room-sized computer beeps."
   },
@@ -260,7 +260,7 @@
   {
    "id": "tn2",
    "who": "F",
-   "text": "No! Virginia, Georgia, Mississippi, and Missouri are green!",
+   "text": "No! You touch Virginia, Georgia, Mississippi, and Missouri, and they're all green!",
    "pause": 0.06,
    "show": "Pop. Pop. Pop. Pop. They join into one huge state."
   },
