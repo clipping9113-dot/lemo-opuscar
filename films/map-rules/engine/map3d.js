@@ -1,7 +1,7 @@
 // Raised 3D version of the map: same episode code, same faces. States are thick painted blocks with real shadows, seen from a tilted camera.
 import * as T from 'three';
 export function make(M) {
-  const { W, H } = M, TILT = .56, FOV = 28, BASE = 7, UP = 9, TW = 1536, TH = 2176;
+  const { W, H } = M, TILT = .56, FOV = 28, BASE = 7, UP = 9, TW = globalThis.ART ? 4096 : 1536, TH = globalThis.ART ? 3072 : 2176;
   const r = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setPixelRatio(1); r.setSize(W, H, false); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; r.toneMapping = T.NoToneMapping;
   const S = new T.Scene(); S.background = new T.Color('#2b8fd6'); const cam = new T.PerspectiveCamera(FOV, W / H, 1, 9000), sun = new T.DirectionalLight('#fff1d2', 2.15), amb = new T.HemisphereLight('#ffffff', '#8c7bd0', 1.75);
   sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -.0006; sun.shadow.normalBias = .4; S.add(sun, sun.target, amb);
@@ -20,7 +20,7 @@ export function make(M) {
   let overs = [], busy = false, arms = [], todo = false, time = 0, spec = {}; const ups = {};
   const look = () => { const z = M.cam.z, d = H / 2 / Math.tan(FOV * Math.PI / 360) / z, x = M.cam.x, y = -M.cam.y, a = TILT, ro = M.cam.r; cam.position.set(x + Math.sin(ro) * -Math.sin(a) * d, y - Math.sin(a) * Math.cos(ro) * d, Math.cos(a) * d); cam.up.set(Math.sin(ro), Math.cos(ro), 0); cam.lookAt(x, y, 0); cam.near = d * .2; cam.far = d * 4; cam.setViewOffset(W, H, 0, H * .07, W, H); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); };
   const v = new T.Vector3(), project = (x, y, h = BASE) => { v.set(x, -y, h).project(cam); return [(v.x + 1) * W / 2, (1 - v.y) * H / 2]; };
-  const paint = (k, f) => { const c = M.cam, g = M.G; M.setG(k.g); k.g.setTransform(1, 0, 0, 1, 0, 0); k.g.translate(TW / 2 - W / 2 * K, TH * .62 - H * .43 * K); k.g.scale(K, K); M.setRaw({ ...c, r: 0 }); f(); M.setRaw(c); M.setG(g); k.t.needsUpdate = true; }; const K = .62;
+  const paint = (k, f) => { const c = M.cam, g = M.G; M.setG(k.g); k.g.setTransform(1, 0, 0, 1, 0, 0); k.g.translate(TW / 2 - W / 2 * K, TH * .62 - H * .43 * K); k.g.scale(K, K); M.setRaw({ ...c, r: 0 }); f(); M.setRaw(c); M.setG(g); k.t.needsUpdate = true; }; const K = globalThis.ART ? .8 : .62;
   const curve = (id, pts, k, w) => { const R = M.route(id, pts), e = M.along(R, k), p = []; for (let i = 0; i < e.i; i += 3) p.push([...R.o[i], R.L[i]]); p.push([...e.p, R.len * k]); const L = R.len * k, h = Math.min(26, 6 + L * .16); return { p: p.map(([x, y, s]) => new T.Vector3(x, -y, BASE + w * .5 + Math.sin(Math.min(1, s / Math.max(L, 1e-3)) * Math.PI) * h)), e }; };
   return { project, painting: () => busy, overlay: f => { overs.push(f); }, top: id => ups[id] ?? BASE,
     mount: (id, k, { at, r = 1.5, h = 2.5, snow = .36, col } = {}) => { const s = M.ST[id], q = hills[id + (at || '')] ||= hill(), c = at ? M.P(...at) : s.c, R = (at ? 1 : s.r) * r, z = ups[id] ?? BASE, o = spec[id] || {}, u = 1 / M.cam.z; if (k <= .02 || !M.shown(s)) return [c, z]; tint(q, col || s.col[0], snow); const x = c[0] + (o.dx || 0) * u, y = -c[1] - (o.dy || 0) * u, e = 1 + 7 * u / R; q.m.visible = q.ink.visible = true; q.m.position.set(x, y, z - .2); q.m.scale.set(R * Math.min(1, .55 + k * .45), R * Math.min(1, .55 + k * .45), R * h * k); q.ink.position.set(x, y, z - .3); q.ink.scale.set(q.m.scale.x * e, q.m.scale.y * e, q.m.scale.z * (1 + (e - 1) * .9)); return [[c[0], c[1] + R * .8], z + R * h * k * .1, .8]; },

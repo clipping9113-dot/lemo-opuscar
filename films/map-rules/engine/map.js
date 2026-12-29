@@ -1,5 +1,5 @@
 // Living map: states as chunky pieces with faces, stretchy arms, camera. Everything is a pure function of time.
-export const W = 1080, H = 1920; export let G; export const setG = g => { G = g; };
+export const W = globalThis.ART?.w || 1080, H = globalThis.ART?.h || 1920; export let G; export const setG = g => { G = g; };
 export const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), sm = x => { x = cl(x); return x * x * (3 - 2 * x); }, mix = (a, b, k) => a + (b - a) * k;
 export const pop = x => { x = cl(x); return x >= 1 ? 1 : 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2; }, wob = (t, f = 1, p = 0) => Math.sin(t * f * 6.2832 + p);
 const PAL = [['#f6c445', '#b9831a'], ['#7ccf5f', '#418a35'], ['#ff9358', '#bd5426'], ['#59c9b5', '#25877a'], ['#f27f9b', '#ad4460'], ['#b79af0', '#7458b5']];
