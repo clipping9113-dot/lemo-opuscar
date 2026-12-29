@@ -10,11 +10,11 @@ export const shown = s => cam.z < 1.6 || dir.inset || (s.id !== 'AK' && s.id !==
 export let ST = {}, proj, land, lakes, pat, cloud; const INK = '#241726';
 export async function load() {
   const b = new URL('../', import.meta.url), [us, wd, gl] = await Promise.all(['data/states-10m.json', 'data/countries-50m.json', 'data/great-lakes.json'].map(f => fetch(new URL(f, b)).then(r => r.json())));
-  proj = d3.geoAlbersUsa().scale(1300).translate([487.5, 305]); const flat = d3.geoAlbers().scale(1300).translate([487.5, 305]), pth = d3.geoPath(proj), geo = us.objects.states.geometries, fs = topojson.feature(us, us.objects.states).features, nb = topojson.neighbors(geo), col = [];
+  proj = d3.geoAlbersUsa().scale(1300).translate([487.5, 305]); flatP = d3.geoAlbers().scale(1300).translate([487.5, 305]); const pth = d3.geoPath(proj), geo = us.objects.states.geometries, fs = topojson.feature(us, us.objects.states).features, nb = topojson.neighbors(geo), col = [];
   fs.forEach((f, i) => { const used = new Set(nb[i].map(j => col[j])); let c = (i * 5) % 6; while (used.has(c)) c = (c + 1) % 6; col[i] = c; });
   fs.forEach((f, i) => { const id = FIPS[f.id]; if (!id || id === 'DC') return; const d = pth(f); if (!d) return; const F = FACE[id], c = F ? proj([F[0], F[1]]) : pth.centroid(f), a = pth.area(f); ST[id] = { id, geo: f, name: f.properties.name.toUpperCase(), path: new Path2D(d), c, r: Math.min(26, Math.sqrt(a) * .27) * (F ? F[2] : .85), a, col: PAL[col[i]] }; });
-  land = new Path2D(d3.geoPath(flat)(topojson.feature(wd, { type: 'GeometryCollection', geometries: wd.objects.countries.geometries.filter(g => ['Canada', 'Mexico', 'Cuba', 'Bahamas', 'Guatemala', 'Belize'].includes(g.properties.name)) })));
-  lakes = new Path2D(d3.geoPath(flat)(gl));
+  land = new Path2D(d3.geoPath(flatP)(topojson.feature(wd, { type: 'GeometryCollection', geometries: wd.objects.countries.geometries.filter(g => ['Canada', 'Mexico', 'Cuba', 'Bahamas', 'Guatemala', 'Belize'].includes(g.properties.name)) })));
+  lakes = new Path2D(d3.geoPath(flatP)(gl));
   ST.shape = new Path2D(d3.geoPath(proj)(topojson.merge(us, geo.filter(g => g.id !== '02' && g.id !== '15'))));
   const n = document.createElement('canvas'); n.width = n.height = 256; const x = n.getContext('2d'); let s = 7; const R = () => (s = (s * 16807) % 2147483647) / 2147483647;
   x.lineCap = 'round'; for (let i = 0; i < 260; i++) { x.strokeStyle = R() > .5 ? 'rgba(255,250,225,.075)' : 'rgba(60,20,90,.05)'; x.lineWidth = 3 + R() * 9; const a = R() * 256, c = R() * 256, l = 18 + R() * 46, q = -.45 + (R() - .5) * .35; for (const dx of [-256, 0, 256]) for (const dy of [-256, 0, 256]) { x.beginPath(); x.moveTo(a + dx, c + dy); x.quadraticCurveTo(a + dx + l * .5, c + dy + q * l * .5 - 4, a + dx + l, c + dy + q * l); x.stroke(); } }
@@ -22,14 +22,14 @@ export async function load() {
 }
 // ---- camera: [lon, lat, zoom] keyframes, screen <-> map
 export let cam = { x: 0, y: 0, z: 1, r: 0 };
-export const P = (lon, lat) => proj([lon, lat]); export const ss = x => { x = cl(x); return x * x * x * (x * (x * 6 - 15) + 10); };
+let flatP; export const P = (lon, lat) => proj([lon, lat]), far = (lon, lat) => proj([lon, lat]) || flatP([lon, lat]); export const ss = x => { x = cl(x); return x * x * x * (x * (x * 6 - 15) + 10); };
 export let D3 = null; export const use3d = d => { D3 = d; }; export const flush = () => D3?.flush();
 export const scr = ([x, y], up = 0) => { if (D3) return D3.project(x, y, up); const a = (x - cam.x) * cam.z, b = (y - cam.y) * cam.z, c = Math.cos(cam.r), s = Math.sin(cam.r); return [W / 2 + a * c - b * s, H * .43 + a * s + b * c]; };
 // director: film.js sets these. from = camera we glide out of, kick = [x, y, roll] impact shake, probe = only ask a shot for its camera
 export const dir = { from: null, k: 1, kick: [0, 0, 0], creep: 0, probe: false, inset: false, sea: 0 };
 export const near = (a, b) => { const z = Math.sqrt(a.z * b.z); return Math.hypot(a.x - b.x, a.y - b.y) * z < 900 && Math.max(a.z / b.z, b.z / a.z) < 2.3; };
 const settle = () => { if (dir.creep) cam = { ...cam, z: cam.z * (1 + dir.creep) }; if (dir.probe) return; if (dir.from && dir.k < 1) { const a = dir.from, k = ss(dir.k); cam = { x: mix(a.x, cam.x, k), y: mix(a.y, cam.y, k), z: a.z * (cam.z / a.z) ** k, r: mix(a.r, cam.r, k) }; } const q = dir.kick; if (q[0] || q[1]) cam = { x: cam.x + q[0] / cam.z, y: cam.y + q[1] / cam.z, z: cam.z, r: cam.r + q[2] }; };
-export function setCam(lon, lat, z, r = 0) { const p = P(lon, lat); cam = { x: p[0], y: p[1], z, r }; settle(); }
+export function setCam(lon, lat, z, r = 0) { const p = far(lon, lat); cam = { x: p[0], y: p[1], z, r }; settle(); }
 export function lerpCam(a, b, k) { const p = P(a[0], a[1]), q = P(b[0], b[1]); cam = { x: mix(p[0], q[0], k), y: mix(p[1], q[1], k), z: a[2] * (b[2] / a[2]) ** k, r: mix(a[3] || 0, b[3] || 0, k) }; settle(); }
 export const PROBE = { probe: 1 };
 export const setRaw = c => { cam = c; };

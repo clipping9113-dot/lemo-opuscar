@@ -88,7 +88,7 @@
    "id": "wv",
    "who": "WV",
    "text": "Who ate my worm?",
-   "pause": 0.12,
+   "pause": 0.09,
    "show": "West Virginia's head pops up between two others."
   },
   {
@@ -116,7 +116,7 @@
    "id": "de",
    "who": "DE",
    "text": "There's an egg on my head.",
-   "pause": 0.12,
+   "pause": 0.09,
    "show": "Delaware, not moving."
   },
   {
@@ -130,7 +130,7 @@
    "id": "nm2",
    "who": "NM",
    "text": "How do you stop this thing?",
-   "pause": 0.12,
+   "pause": 0.09,
    "show": "New Mexico holding on by one corner."
   },
   {
@@ -144,7 +144,7 @@
    "id": "la2",
    "who": "LA",
    "text": "It's roomy! It smells like fish, but it's roomy!",
-   "pause": 0.12,
+   "pause": 0.09,
    "show": "A voice and two eyes inside the beak."
   },
   {
@@ -158,14 +158,14 @@
    "id": "fl2",
    "who": "FL",
    "text": "I already bought the pink shoes.",
-   "pause": 0.12,
+   "pause": 0.09,
    "show": "Florida standing on one leg."
   },
   {
    "id": "like",
    "who": "F",
    "text": "By lunchtime, it was like a family reunion, in one tiny tent.",
-   "pause": 0.12,
+   "pause": 0.09,
    "show": "Wide shot of the whole crowded map."
   },
   {
@@ -193,14 +193,14 @@
    "id": "ut",
    "who": "UT",
    "text": "Best dinner guests ever!",
-   "pause": 0.14,
+   "pause": 0.09,
    "show": "Utah holds up a tiny plate."
   },
   {
    "id": "cold",
    "who": "F",
    "text": "So every state loved its bird. And then it got cold.",
-   "pause": 0.14,
+   "pause": 0.11,
    "show": "Leaves blow across. One snowflake. Every bird looks south."
   },
   {
@@ -221,7 +221,7 @@
    "id": "fl3",
    "who": "FL",
    "text": "Why is Minnesota on my beach?",
-   "pause": 0.12,
+   "pause": 0.09,
    "show": "Florida, buried under states in winter coats."
   },
   {
