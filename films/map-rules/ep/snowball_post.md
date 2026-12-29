@@ -1,4 +1,4 @@
-# Post text: I Let Every US State Join One Snowball Fight (script only, no video yet)
+# Post text: I Let Every US State Join One Snowball Fight (video: fable_snowball_v1.mp4)
 
 ## YouTube Shorts
 **Title:** I Let Every US State Join One Snowball Fight
@@ -13,7 +13,7 @@ True parts: Milton, Florida got 9.8 inches of snow in January 2025, the state re
 **Audience:** not made for kids. **AI label:** Yes (computer-made voices).
 
 ## TikTok
-**Caption:** Every state got one snowball fight. Hawaii brought shaved ice. Would your state win a snowball fight? #geography #maps #learnontiktok
+**Caption:** Every state joined one snowball fight. Hawaii brought shaved ice. Would your state win a snowball fight? #geography #maps #learnontiktok
 **AI label:** on
 
 ## First comment (both)

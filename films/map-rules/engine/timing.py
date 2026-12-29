@@ -34,7 +34,7 @@ pk.write_text(json.dumps(picks,indent=1))
 import voice as A
 def words(l,a,c):
     """Exact word times. A voice pitched far up or down can be unreadable to the aligner: then use the same take at its natural pitch, and only if that fails too, share the time out by word length."""
-    q={'dictionary':DIC,'say':{w:w.replace('-',' ') for w in re.findall(r"[A-Za-z]+-[A-Za-z]+",l['text'])}}
+    q={'dictionary':DIC,'say':{w:w.replace('-',' ') for w in re.findall(r"[A-Za-z]+(?:-[A-Za-z]+)+",l['text'])}}
     try: return A.align(q,a,SR,l['text'])
     except (TypeError,AssertionError): pass
     try:

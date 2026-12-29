@@ -16,6 +16,6 @@ def plan(k,at,end):
     [pof(at('like')+.2+i*.27,.045,(-1)**i*.5) for i in range(11)]; k.add(k.pop(200),at('like','walks')+.4,.07)
     k.add(k.pop(430),at('why','severance')-.05,.06); k.add(k.rumble(.5),at('why','banned')-.03,.08); k.add(k.pop(520),at('why','almost')-.05,.06); [P(at('kid','voted')-.55+i*.16,.06,-.4+.2*i,340+50*i) for i in range(5)]; k.add(k.chime(),at('kid','yes')-.03,.09)
     k.add(k.boing(),at('bro','target')-.05,.06); k.add(k.sad(),at('bro','little')+.1,.05); k.add(k.chime((76,81)),end('co')-.2,.05)
-    k.add(k.rise(1,160,620),at('all','threw')-.12,.07); k.add(k.whoosh(.4),end('all')-.1,.08); k.add(k.rumble(1.1),at('nv')-.05,.14); pof(at('nv'),.12); k.add(k.pop(520),at('nv2','snowy')-.05,.07)
+    k.add(k.rise(1,160,620),at('all','threw')-.12,.07); k.add(k.whoosh(.4),at('all','time')-.02,.08); k.add(k.rumble(1.1),at('nv')-.05,.14); pof(at('nv'),.12); k.add(k.pop(520),at('nv2','snowy')-.05,.07)
     k.add(k.rumble(1.3),at('nv3','then')-.1,.09); k.add(k.rise(1.2,120,520),at('nv3','then')-.05,.06); k.add(k.boing(),at('end')-.05,.05); k.add(k.whoosh(.8),at('end','no')-.05,.09)
 sfx=K.effects(plan)
