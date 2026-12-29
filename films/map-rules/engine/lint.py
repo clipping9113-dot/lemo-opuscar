@@ -4,7 +4,7 @@ from pathlib import Path
 c=json.loads(Path(sys.argv[1]).read_text()); L=c['lines']; W=lambda s:re.findall(r"[\w'-]+",s); bad=0
 def ck(n,ok,why=''):
     global bad; bad+=not ok; print(('ok    ' if ok else 'FIX   ')+n+(' - '+str(why) if why!='' else ''))
-f=re.split(r'(?<=[.!?]) ',L[0]['text'])[0]; words=sum(len(W(l['text'])) for l in L); est=words/3.25+sum(l['pause'] for l in L); lo,hi=c['target_seconds']; T=' '.join(l['text'] for l in L).lower()
+f=re.split(r'(?<=[.!?]) ',L[0]['text'])[0]; words=sum(len(W(l['text'])) for l in L); est=words/3.55+sum(l['pause'] for l in L); lo,hi=c['target_seconds']; T=' '.join(l['text'] for l in L).lower()
 ck('title has the rule and "every"',re.search(r'\bevery\b',c['title'],re.I),c['title']); ck('title 60 characters or fewer',len(c['title'])<=60,len(c['title']))
 ck('first sentence 12 words or fewer',len(W(f))<=12,f); ck('first sentence states the rule (every / all / no)',re.search(r'\b(every|all|no)\b',f,re.I))
 ck('on-screen hook 2 lines, 18 letters each at most',len(c['hook'])==2 and all(len(h)<=18 for h in c['hook']),c['hook'])
