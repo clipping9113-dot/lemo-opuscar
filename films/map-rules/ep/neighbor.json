@@ -72,6 +72,16 @@
    "guide": "r_af_bella.wav",
    "speed": 1.14,
    "semi": 5
+  },
+  "AZ": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": 2
+  },
+  "MN": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": -2
   }
  },
  "lines": [
@@ -133,6 +143,24 @@
    "id": "sea",
    "who": "F",
    "text": "So Tennessee picked nobody, and floated out to sea.",
+   "pause": 0.12
+  },
+  {
+   "id": "az",
+   "who": "F",
+   "text": "Arizona was tired of the heat, so it moved in on top of Minnesota.",
+   "pause": 0.06
+  },
+  {
+   "id": "az2",
+   "who": "AZ",
+   "text": "Who left the freezer open?",
+   "pause": 0.1
+  },
+  {
+   "id": "mn",
+   "who": "MN",
+   "text": "Open? Honey, this is spring!",
    "pause": 0.12
   },
   {

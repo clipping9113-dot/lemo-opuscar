@@ -26,7 +26,7 @@ export const P = (lon, lat) => proj([lon, lat]); export const ss = x => { x = cl
 export let D3 = null; export const use3d = d => { D3 = d; }; export const flush = () => D3?.flush();
 export const scr = ([x, y], up = 0) => { if (D3) return D3.project(x, y, up); const a = (x - cam.x) * cam.z, b = (y - cam.y) * cam.z, c = Math.cos(cam.r), s = Math.sin(cam.r); return [W / 2 + a * c - b * s, H * .43 + a * s + b * c]; };
 // director: film.js sets these. from = camera we glide out of, kick = [x, y, roll] impact shake, probe = only ask a shot for its camera
-export const dir = { from: null, k: 1, kick: [0, 0, 0], creep: 0, probe: false, inset: false };
+export const dir = { from: null, k: 1, kick: [0, 0, 0], creep: 0, probe: false, inset: false, sea: 0 };
 export const near = (a, b) => { const z = Math.sqrt(a.z * b.z); return Math.hypot(a.x - b.x, a.y - b.y) * z < 900 && Math.max(a.z / b.z, b.z / a.z) < 2.3; };
 const settle = () => { if (dir.creep) cam = { ...cam, z: cam.z * (1 + dir.creep) }; if (dir.probe) return; if (dir.from && dir.k < 1) { const a = dir.from, k = ss(dir.k); cam = { x: mix(a.x, cam.x, k), y: mix(a.y, cam.y, k), z: a.z * (cam.z / a.z) ** k, r: mix(a.r, cam.r, k) }; } const q = dir.kick; if (q[0] || q[1]) cam = { x: cam.x + q[0] / cam.z, y: cam.y + q[1] / cam.z, z: cam.z, r: cam.r + q[2] }; };
 export function setCam(lon, lat, z, r = 0) { const p = P(lon, lat); cam = { x: p[0], y: p[1], z, r }; settle(); }
@@ -42,7 +42,7 @@ export function base(t) {
 export function flat(t) {
   const g = G.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#2b9be0'); g.addColorStop(1, '#1667b5'); G.fillStyle = g; G.fillRect(-2 * W, -2 * H, 5 * W, 5 * H);
   G.strokeStyle = 'rgba(255,255,255,.16)'; G.lineWidth = 5; G.lineCap = 'round'; for (let i = 0; i < 46; i++) { const x = ((i * 397 + t * 26 - cam.x * cam.z * .9) % 1240 + 1240) % 1240 - 80, y = ((i * 233 - cam.y * cam.z * .9) % 2000 + 2000) % 2000; G.beginPath(); G.moveTo(x, y); G.quadraticCurveTo(x + 17, y - 13, x + 34, y); G.quadraticCurveTo(x + 51, y + 13, x + 68, y); G.stroke(); }
-  inMap(() => { G.lineJoin = 'round'; G.strokeStyle = 'rgba(255,255,255,.25)'; G.lineWidth = 9; G.stroke(land); G.fillStyle = '#8fbfa6'; G.fill(land); G.strokeStyle = '#74a78c'; G.lineWidth = .8; G.stroke(land); G.fillStyle = '#2f94dc'; G.strokeStyle = 'rgba(235,248,255,.6)'; G.lineWidth = 1.6; G.stroke(lakes); G.fill(lakes, 'evenodd'); });
+  if (dir.sea < 1) inMap(() => { G.globalAlpha = 1 - dir.sea; G.lineJoin = 'round'; G.strokeStyle = 'rgba(255,255,255,.25)'; G.lineWidth = 9; G.stroke(land); G.fillStyle = '#8fbfa6'; G.fill(land); G.strokeStyle = '#74a78c'; G.lineWidth = .8; G.stroke(land); G.fillStyle = '#2f94dc'; G.strokeStyle = 'rgba(235,248,255,.6)'; G.lineWidth = 1.6; G.stroke(lakes); G.fill(lakes, 'evenodd'); G.globalAlpha = 1; });
 }
 // o: {ID: {dx,dy,s,rot,dim,hl}}
 export function states(t, o = {}) {
