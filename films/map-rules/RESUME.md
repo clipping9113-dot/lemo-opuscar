@@ -13,5 +13,6 @@ Nothing here is posted by us; posting needs the user's approval.
 
 ## Next
 1. The user is posting the mountain Short themselves (posting sheet in project files `fable/mountain-post/`). They haven't said whether they like the 3D look.
-2. Next video: pick from project files `researcher/next-videos.md` (top pick: "I Moved Every State to Its State Bird"), in a fresh thread.
+2. Five scripts are written and pass `lint.py` (29 Dec 2026, facts sourced in each file): `ep/snowball.json`, `birds`, `alphabet`, `colors`, `pieces`, each with `_post.md`. Make them in that order (snowball while it's winter). Every line has a `show` field: what the viewer sees. Some have a `note` to read first. **Nothing is made yet: the user said "dont start creating videos". Wait for their go.** New places use new voice settings that nobody has listened to yet; listen before picking takes.
+   - YouTube's daily search limit was used up, so "already made?" was only checked by web search. Run `research.py taken "..."` for each before making it. "Every state at its biggest size ever" was dropped: others have made it.
 3. When the user sends Studio numbers after 48 h, log them in FORMULA.md.

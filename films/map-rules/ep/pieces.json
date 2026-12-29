@@ -1,0 +1,246 @@
+{
+ "id": "pieces",
+ "title": "I Made Every US State Grab Its Lost Pieces",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE GRABS",
+  "ITS LOST PIECES"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "lost pieces"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "KY": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "MN": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": -2
+  },
+  "CN": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.08,
+   "semi": 0
+  },
+  "IA": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 2
+  },
+  "NE": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.12,
+   "semi": 3
+  },
+  "WI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "OK": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 4
+  },
+  "DE": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 5
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just told every US state to grab its lost pieces. And Kentucky can't reach!",
+   "pause": 0.1,
+   "show": "Frame 1: Kentucky stretched across Tennessee's face, fingers just short of a tiny dot."
+  },
+  {
+   "id": "ky",
+   "who": "KY",
+   "text": "Tennessee, move your knee!",
+   "pause": 0.12,
+   "show": "Kentucky strains. Tennessee is not helping."
+  },
+  {
+   "id": "dot",
+   "who": "F",
+   "text": "That dot is Kentucky too. It's cut off from the rest, and at last count, nine people lived there.",
+   "pause": 0.06,
+   "show": "Close on the dot. Number pop-up: 9."
+  },
+  {
+   "id": "ky2",
+   "who": "KY",
+   "text": "Hi, all nine of you!",
+   "pause": 0.12,
+   "show": "Nine tiny hands wave back."
+  },
+  {
+   "id": "mn",
+   "who": "F",
+   "text": "Minnesota's lost piece is across a giant lake. To drive there, you go through Canada!",
+   "pause": 0.06,
+   "show": "A long arm reaches up through Canada."
+  },
+  {
+   "id": "mn2",
+   "who": "MN",
+   "text": "Sorry, Canada. Just reaching. Sorry.",
+   "pause": 0.06,
+   "show": "Minnesota tiptoes its fingers."
+  },
+  {
+   "id": "cn",
+   "who": "CN",
+   "text": "No, no. I'm sorry!",
+   "pause": 0.12,
+   "show": "Canada politely lifts a lake."
+  },
+  {
+   "id": "ia",
+   "who": "F",
+   "text": "Iowa has a town stuck on Nebraska's side of the river. In eighteen seventy-seven, a flood moved the river!",
+   "pause": 0.06,
+   "show": "The river whips to a new path like a garden hose."
+  },
+  {
+   "id": "ia2",
+   "who": "IA",
+   "text": "Can I have my town back?",
+   "pause": 0.06,
+   "show": "Iowa at the river's edge, hand out."
+  },
+  {
+   "id": "ne",
+   "who": "NE",
+   "text": "What town? I don't see a town.",
+   "pause": 0.12,
+   "show": "Nebraska sits on it."
+  },
+  {
+   "id": "mi",
+   "who": "F",
+   "text": "Michigan pulled its two halves together, like a jacket.",
+   "pause": 0.06,
+   "show": "Zip."
+  },
+  {
+   "id": "wi",
+   "who": "WI",
+   "text": "Ow! That half is attached to me!",
+   "pause": 0.12,
+   "show": "Wisconsin gets dragged along by the Upper Peninsula."
+  },
+  {
+   "id": "ak",
+   "who": "F",
+   "text": "And Alaska just stood up, and started walking home.",
+   "pause": 0.06,
+   "show": "Alaska wades across Canada in big steps."
+  },
+  {
+   "id": "cn2",
+   "who": "CN",
+   "text": "Um, could you wipe your feet?",
+   "pause": 0.12,
+   "show": "A trail of snowy footprints."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like fifty people pulling on one blanket.",
+   "pause": 0.12,
+   "show": "Wide shot. The whole map stretches tight."
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "So why does Kentucky have a lost piece at all? Because somebody guessed!",
+   "pause": 0.08,
+   "show": "Golden light. Two surveyors with a very long string."
+  },
+  {
+   "id": "guess",
+   "who": "F",
+   "text": "Surveyors drew the line between Kentucky and Tennessee. But they only estimated where it would hit the river.",
+   "pause": 0.08,
+   "show": "A straight line crawls across the map."
+  },
+  {
+   "id": "loop",
+   "who": "F",
+   "text": "And right there, the Mississippi River makes a giant loop. So the line sliced off the tip!",
+   "pause": 0.06,
+   "show": "The river curls. Snip."
+  },
+  {
+   "id": "ky3",
+   "who": "KY",
+   "text": "You guessed? With my house?",
+   "pause": 0.14,
+   "show": "Kentucky turns to camera, very slowly."
+  },
+  {
+   "id": "pull",
+   "who": "F",
+   "text": "That made Kentucky so mad, it pulled as hard as it could. And so did everybody else!",
+   "pause": 0.1,
+   "show": "Storm light. Every arm yanks at once."
+  },
+  {
+   "id": "ok",
+   "who": "OK",
+   "text": "Why is Ohio in my lap?",
+   "pause": 0.08,
+   "show": "The whole map bunched up like a rug."
+  },
+  {
+   "id": "de",
+   "who": "DE",
+   "text": "I can't feel my Delaware!",
+   "pause": 0.12,
+   "show": "A muffled voice from the bottom of the pile."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Too tight! Everybody, let go!",
+   "pause": 0,
+   "show": "SNAP. The map springs flat and tiny pieces fly everywhere. Kentucky reaches."
+  }
+ ],
+ "question": "Does your state have a lost piece?",
+ "facts": [
+  {
+   "claim": "Kentucky Bend is cut off from the rest of Kentucky because surveyors only estimated where the line would meet the Mississippi; nine people were counted in 2020",
+   "source": "https://en.wikipedia.org/wiki/Kentucky_Bend"
+  },
+  {
+   "claim": "Minnesota's Northwest Angle can be reached only through Canada or over water",
+   "source": "https://science.nasa.gov/earth/earth-observatory/northwest-angle-minnesota-6357/"
+  },
+  {
+   "claim": "Carter Lake, Iowa ended up on the Nebraska side after a flood moved the Missouri River in 1877",
+   "source": "https://flatwaterfreepress.org/flatwater-explains-why-is-carter-lake-in-iowa/"
+  }
+ ],
+ "note": "Voice CN is Canada. The map data has the Bend as its own shape. Minnesota's Northwest Angle and Carter Lake are not separate shapes, so draw them. Also check that the Bend (about 36.55 N, 89.5 W) is big enough to see; enlarge it if not."
+}

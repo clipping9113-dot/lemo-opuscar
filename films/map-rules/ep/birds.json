@@ -1,0 +1,255 @@
+{
+ "id": "birds",
+ "title": "I Moved Every US State to Its State Bird",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE LIVES",
+  "WITH ITS BIRD"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "state bird"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "OH": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "WV": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.12,
+   "semi": 4
+  },
+  "RI": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.14,
+   "semi": 5
+  },
+  "DE": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 5
+  },
+  "NM": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.14,
+   "semi": 3
+  },
+  "LA": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.12,
+   "semi": -2
+  },
+  "FL": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "UT": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "MN": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": -2
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just moved every US state in with its state bird. And seven picked the same nest!",
+   "pause": 0.1,
+   "show": "Frame 1: seven states crash into one small nest. Feathers, one very squashed cardinal."
+  },
+  {
+   "id": "oh",
+   "who": "OH",
+   "text": "Get your elbow out of my Kentucky!",
+   "pause": 0.08,
+   "show": "Ohio, upside down in the pile."
+  },
+  {
+   "id": "wv",
+   "who": "WV",
+   "text": "Who ate my worm?",
+   "pause": 0.12,
+   "show": "West Virginia's head pops up between two others."
+  },
+  {
+   "id": "card",
+   "who": "F",
+   "text": "Seven states share the cardinal. That's the most of any bird!",
+   "pause": 0.1,
+   "show": "Number pop-up: 7. The cardinal holds up a tiny NO VACANCY sign."
+  },
+  {
+   "id": "ri",
+   "who": "F",
+   "text": "Delaware and Rhode Island both picked a chicken. So they moved into a coop.",
+   "pause": 0.06,
+   "show": "A coop door swings open on two tiny states."
+  },
+  {
+   "id": "ri2",
+   "who": "RI",
+   "text": "Finally, a house in my size!",
+   "pause": 0.08,
+   "show": "Rhode Island stretches out in the straw."
+  },
+  {
+   "id": "de",
+   "who": "DE",
+   "text": "There's an egg on my head.",
+   "pause": 0.12,
+   "show": "Delaware, not moving."
+  },
+  {
+   "id": "nm",
+   "who": "F",
+   "text": "New Mexico got the roadrunner.",
+   "pause": 0.06,
+   "show": "A cloud of dust crosses the map."
+  },
+  {
+   "id": "nm2",
+   "who": "NM",
+   "text": "How do you stop this thing?",
+   "pause": 0.12,
+   "show": "New Mexico holding on by one corner."
+  },
+  {
+   "id": "la",
+   "who": "F",
+   "text": "Louisiana moved in with a pelican.",
+   "pause": 0.06,
+   "show": "A pelican with a very full beak."
+  },
+  {
+   "id": "la2",
+   "who": "LA",
+   "text": "It's roomy! It smells like fish, but it's roomy!",
+   "pause": 0.12,
+   "show": "A voice and two eyes inside the beak."
+  },
+  {
+   "id": "fl",
+   "who": "F",
+   "text": "Florida has a mockingbird. But some lawmakers there want to trade it for a flamingo. It's true!",
+   "pause": 0.06,
+   "show": "The mockingbird reads a newspaper with a flamingo on it."
+  },
+  {
+   "id": "fl2",
+   "who": "FL",
+   "text": "I already bought the pink shoes.",
+   "pause": 0.12,
+   "show": "Florida standing on one leg."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like a family reunion, in one tiny tent.",
+   "pause": 0.12,
+   "show": "Wide shot of the whole crowded map."
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "But the strangest one is Utah. Its bird is a gull, and Utah doesn't touch any ocean!",
+   "pause": 0.08,
+   "show": "Golden light. A gull looks around for the sea."
+  },
+  {
+   "id": "ut1",
+   "who": "F",
+   "text": "The story goes that in eighteen forty-eight, crickets were eating the settlers' crops. Then a huge flock of gulls came, and ate the crickets.",
+   "pause": 0.08,
+   "show": "Dark specks over a field. White wings arrive."
+  },
+  {
+   "id": "ut2",
+   "who": "F",
+   "text": "Utah was so thankful, the gulls got their own monument.",
+   "pause": 0.06,
+   "show": "Two golden gulls on a tall column."
+  },
+  {
+   "id": "ut",
+   "who": "UT",
+   "text": "Best dinner guests ever!",
+   "pause": 0.14,
+   "show": "Utah holds up a tiny plate."
+  },
+  {
+   "id": "cold",
+   "who": "F",
+   "text": "So everybody was happy. And then it got cold.",
+   "pause": 0.14,
+   "show": "Leaves blow across. One snowflake. Every bird looks south."
+  },
+  {
+   "id": "mn",
+   "who": "MN",
+   "text": "Um, my bird is leaving. And I'm still on it!",
+   "pause": 0.08,
+   "show": "A loon takes off with Minnesota on its back."
+  },
+  {
+   "id": "loon",
+   "who": "F",
+   "text": "Minnesota's loons really do fly to the coast for winter. As far as Florida!",
+   "pause": 0.08,
+   "show": "Loon, Minnesota, and a line of other birds with states dangling."
+  },
+  {
+   "id": "fl3",
+   "who": "FL",
+   "text": "Why is Minnesota on my beach?",
+   "pause": 0.12,
+   "show": "Florida, buried under states in winter coats."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Okay! Everybody back to your nests!",
+   "pause": 0,
+   "show": "They all dive for the same nest. That dive is frame 1."
+  }
+ ],
+ "question": "What is your state bird, and could you live with it?",
+ "facts": [
+  {
+   "claim": "Seven states share the northern cardinal, more than any other bird. Delaware has the Blue Hen and Rhode Island has the Rhode Island Red",
+   "source": "https://en.wikipedia.org/wiki/List_of_U.S._state_birds"
+  },
+  {
+   "claim": "Bills filed for Florida's 2027 session would replace the mockingbird with the flamingo. Earlier tries failed",
+   "source": "https://www.mysuncoast.com/2026/12/16/florida-bill-would-replace-mockingbird-with-flamingo-state-bird/"
+  },
+  {
+   "claim": "Gulls are credited with eating the crickets that were destroying Utah's crops in 1848. The Seagull Monument was unveiled in 1913",
+   "source": "https://onlinelibrary.utah.gov/utah/symbols/bird/"
+  },
+  {
+   "claim": "Minnesota's loons winter on the Atlantic and Gulf coasts, as far south as Florida",
+   "source": "https://dnr.state.mn.us/birds/commonloon.html"
+  }
+ ],
+ "note": "Check the Florida bill again on the day this is made. If it has passed or failed, change line fl."
+}

@@ -1,0 +1,308 @@
+{
+ "id": "alphabet",
+ "title": "I Put Every US State in Alphabetical Order",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE",
+  "IN ABC ORDER"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "alphabetical order"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "AL": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": -3
+  },
+  "AK": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.05,
+   "semi": -5
+  },
+  "HI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 3
+  },
+  "ID": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "FL": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "GA": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 2
+  },
+  "MO": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "MI": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -4
+  },
+  "NH": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.15,
+   "semi": 5
+  },
+  "ND": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.08,
+   "semi": -1
+  },
+  "SD": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 4
+  },
+  "WY": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.06,
+   "semi": -4
+  },
+  "TX": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.08,
+   "semi": -3
+  },
+  "IA": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 2
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just put every US state in alphabetical order. And Alabama is freezing!",
+   "pause": 0.1,
+   "show": "Frame 1: states slam into a line like dominoes. Alabama lands against a snowy Alaska."
+  },
+  {
+   "id": "al",
+   "who": "AL",
+   "text": "Why am I next to Alaska?",
+   "pause": 0.08,
+   "show": "Alabama shivers, icicles on its edge."
+  },
+  {
+   "id": "ak",
+   "who": "AK",
+   "text": "Come closer. I like company.",
+   "pause": 0.12,
+   "show": "Alaska leans in. Alabama turns blue."
+  },
+  {
+   "id": "hi",
+   "who": "F",
+   "text": "Hawaii ended up beside Idaho.",
+   "pause": 0.06,
+   "show": "Hawaii drops in with a splash next to a potato field."
+  },
+  {
+   "id": "hi2",
+   "who": "HI",
+   "text": "Where's my ocean?",
+   "pause": 0.06,
+   "show": "Hawaii pats the dry ground."
+  },
+  {
+   "id": "id",
+   "who": "ID",
+   "text": "I have potatoes?",
+   "pause": 0.12,
+   "show": "Idaho offers one, hopefully."
+  },
+  {
+   "id": "fg",
+   "who": "F",
+   "text": "Florida and Georgia were already neighbors. They didn't even have to move.",
+   "pause": 0.06,
+   "show": "Two states still side by side while everything flies past."
+  },
+  {
+   "id": "fl",
+   "who": "FL",
+   "text": "We're stuck together forever!",
+   "pause": 0.06,
+   "show": "Florida hugs Georgia."
+  },
+  {
+   "id": "ga",
+   "who": "GA",
+   "text": "Forever?",
+   "pause": 0.12,
+   "show": "Georgia looks at the camera."
+  },
+  {
+   "id": "m",
+   "who": "F",
+   "text": "Eight states start with M. Eight! They keep answering for each other.",
+   "pause": 0.06,
+   "show": "Number pop-up: 8. Fable with a clipboard calls the M's."
+  },
+  {
+   "id": "mo",
+   "who": "MO",
+   "text": "Here!",
+   "pause": 0.05,
+   "show": "Missouri raises a hand."
+  },
+  {
+   "id": "mi",
+   "who": "MI",
+   "text": "No, that was me!",
+   "pause": 0.12,
+   "show": "Michigan raises a mitten."
+  },
+  {
+   "id": "n",
+   "who": "F",
+   "text": "Four states start with New. New Hampshire, New Jersey, New Mexico, New York.",
+   "pause": 0.06,
+   "show": "Four states with price tags still on."
+  },
+  {
+   "id": "nh",
+   "who": "NH",
+   "text": "There is nothing new about me!",
+   "pause": 0.12,
+   "show": "New Hampshire leans on a cane."
+  },
+  {
+   "id": "q",
+   "who": "F",
+   "text": "And there's no Q. It's the only letter that isn't in any state's name. Check!",
+   "pause": 0.12,
+   "show": "A lonely letter Q sits on the curb."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like roll call, on the first day of school. And nobody would sit down.",
+   "pause": 0.12,
+   "show": "Wide shot of the long line, states poking each other."
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "But one time, the alphabet really did decide something. North and South Dakota became states on the very same day.",
+   "pause": 0.08,
+   "show": "Golden light. Two Dakotas in front of a desk. 1889 on the wall."
+  },
+  {
+   "id": "shuf",
+   "who": "F",
+   "text": "President Harrison wanted the order to stay a secret. So he shuffled the papers, covered the names, and signed.",
+   "pause": 0.08,
+   "show": "Hands shuffle two papers like cards."
+  },
+  {
+   "id": "know",
+   "who": "F",
+   "text": "To this day, nobody knows which one was first.",
+   "pause": 0.06,
+   "show": "Both papers flip over: a question mark on each."
+  },
+  {
+   "id": "nd",
+   "who": "ND",
+   "text": "But N comes before S!",
+   "pause": 0.06,
+   "show": "North Dakota puts on a tiny crown."
+  },
+  {
+   "id": "nd2",
+   "who": "F",
+   "text": "So North Dakota gets listed first, just because of the alphabet.",
+   "pause": 0.06,
+   "show": "A list: 39 North Dakota, 40 South Dakota."
+  },
+  {
+   "id": "sd",
+   "who": "SD",
+   "text": "I should have been called Best Dakota.",
+   "pause": 0.14,
+   "show": "South Dakota crosses its arms. Then a slow smile."
+  },
+  {
+   "id": "wy",
+   "who": "WY",
+   "text": "Hold on. You can change your name?",
+   "pause": 0.12,
+   "show": "Storm light. The very end of the line: Wyoming, dead last, raises its head."
+  },
+  {
+   "id": "wy2",
+   "who": "F",
+   "text": "And that's how the last state in line became Aardvark Wyoming.",
+   "pause": 0.08,
+   "show": "Wyoming marches past everyone to the front in a paper aardvark nose."
+  },
+  {
+   "id": "tx",
+   "who": "TX",
+   "text": "Then I'm Aaaaa Texas!",
+   "pause": 0.08,
+   "show": "Texas shoves in front."
+  },
+  {
+   "id": "ia",
+   "who": "IA",
+   "text": "Call me Avocado Iowa!",
+   "pause": 0.08,
+   "show": "Then all of them run."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "No! Stop! Everybody back in line!",
+   "pause": 0,
+   "show": "One big scramble, then the slam of frame 1."
+  }
+ ],
+ "question": "Which two states would your state be stuck between?",
+ "facts": [
+  {
+   "claim": "In alphabetical order Alabama comes before Alaska and Hawaii before Idaho, Wyoming is last, and eight states start with M (counted from the full list)",
+   "source": "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States"
+  },
+  {
+   "claim": "Q is the only letter that appears in no US state name",
+   "source": "https://abc7chicago.com/trivia-letter-that-doesnt-appear-in-any-us-state-name-geography-quiz/2563175"
+  },
+  {
+   "claim": "North and South Dakota both became states on November 2, 1889. President Harrison shuffled the papers and covered the names, so nobody knows which was first",
+   "source": "https://sd4history.sd.gov/Unit8/sdgovlesson2.htm"
+  },
+  {
+   "claim": "North Dakota is usually counted as the 39th state because of the alphabet",
+   "source": "https://www.nd.gov/state-facts/origin-name"
+  }
+ ],
+ "note": "New idea, replaces nothing in next-videos.md."
+}

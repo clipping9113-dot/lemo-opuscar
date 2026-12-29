@@ -1,0 +1,298 @@
+{
+ "id": "colors",
+ "title": "I Let Every US State Pick Its Own Color",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE PICKS",
+  "ITS OWN COLOR"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "color"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "MI": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -4
+  },
+  "WY": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.06,
+   "semi": -4
+  },
+  "CO": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.12,
+   "semi": 2
+  },
+  "NY": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.12,
+   "semi": -1
+  },
+  "NJ": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.14,
+   "semi": 3
+  },
+  "HI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 3
+  },
+  "AK": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.05,
+   "semi": -5
+  },
+  "TX": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.08,
+   "semi": -3
+  },
+  "NV": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "TN": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just let every US state pick its own color. And they all grabbed blue!",
+   "pause": 0.1,
+   "show": "Frame 1: fifty hands on one blue crayon. It snaps."
+  },
+  {
+   "id": "mi",
+   "who": "MI",
+   "text": "I have the lakes! Blue is mine!",
+   "pause": 0.12,
+   "show": "Michigan hugs the broken crayon."
+  },
+  {
+   "id": "rule",
+   "who": "F",
+   "text": "But there's a catch. If two neighbors match, they turn into one state.",
+   "pause": 0.12,
+   "show": "Two blue states touch and pop together like soap bubbles."
+  },
+  {
+   "id": "co",
+   "who": "F",
+   "text": "Colorado and Wyoming both picked orange. Nobody even noticed.",
+   "pause": 0.06,
+   "show": "Two rectangles become one taller rectangle."
+  },
+  {
+   "id": "wy",
+   "who": "WY",
+   "text": "Am I still Wyoming?",
+   "pause": 0.06,
+   "show": "One pair of eyes on the big rectangle."
+  },
+  {
+   "id": "co2",
+   "who": "CO",
+   "text": "Who said that?",
+   "pause": 0.12,
+   "show": "The same rectangle, other eyes open."
+  },
+  {
+   "id": "ny",
+   "who": "F",
+   "text": "New York picked black.",
+   "pause": 0.06,
+   "show": "New York in sunglasses."
+  },
+  {
+   "id": "ny2",
+   "who": "NY",
+   "text": "It goes with everything.",
+   "pause": 0.06,
+   "show": "Slow nod."
+  },
+  {
+   "id": "nj",
+   "who": "NJ",
+   "text": "Ooh! I want black too!",
+   "pause": 0.06,
+   "show": "New Jersey leans over with a black crayon."
+  },
+  {
+   "id": "ny3",
+   "who": "NY",
+   "text": "Don't. You. Dare.",
+   "pause": 0.12,
+   "show": "New York holds New Jersey back by the forehead."
+  },
+  {
+   "id": "hi",
+   "who": "F",
+   "text": "Hawaii doesn't touch anybody. So it picked every color at once.",
+   "pause": 0.06,
+   "show": "Hawaii turns rainbow, ukulele sting."
+  },
+  {
+   "id": "hi2",
+   "who": "HI",
+   "text": "You're all just jealous.",
+   "pause": 0.12,
+   "show": "Hawaii floats by."
+  },
+  {
+   "id": "ak",
+   "who": "F",
+   "text": "Alaska handed its crayon back.",
+   "pause": 0.06,
+   "show": "Alaska, completely white."
+  },
+  {
+   "id": "ak2",
+   "who": "AK",
+   "text": "I'm covered in snow. I'm done.",
+   "pause": 0.12,
+   "show": "It lies down for a nap."
+  },
+  {
+   "id": "tx",
+   "who": "F",
+   "text": "And Texas tried to use three colors. That's cheating!",
+   "pause": 0.06,
+   "show": "Red, white and blue, all at once."
+  },
+  {
+   "id": "tx2",
+   "who": "TX",
+   "text": "No, that's Texas.",
+   "pause": 0.12,
+   "show": "One huge star, one huge wink."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like fifty people, trying to agree on one pizza.",
+   "pause": 0.12,
+   "show": "Wide shot, crayons flying like toppings."
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "So how many colors do you really need? For any flat map, just four. It's true!",
+   "pause": 0.08,
+   "show": "Golden light. Four crayons roll into place."
+  },
+  {
+   "id": "piece",
+   "who": "F",
+   "text": "As long as nobody comes in two pieces.",
+   "pause": 0.05,
+   "show": "Fable glances sideways."
+  },
+  {
+   "id": "mi2",
+   "who": "MI",
+   "text": "Rude.",
+   "pause": 0.1,
+   "show": "Michigan's two halves, offended."
+  },
+  {
+   "id": "nv",
+   "who": "F",
+   "text": "Three won't work, because of Nevada. It's stuck inside a ring of five states.",
+   "pause": 0.06,
+   "show": "Five states light up in a circle around Nevada, taking three colors."
+  },
+  {
+   "id": "nv2",
+   "who": "NV",
+   "text": "What did I do?",
+   "pause": 0.08,
+   "show": "Nevada, still blank."
+  },
+  {
+   "id": "math",
+   "who": "F",
+   "text": "A man noticed it in eighteen fifty-two, coloring a map of England. Proving it took until nineteen seventy-six, and a computer!",
+   "pause": 0.12,
+   "show": "Number pop-up: 124 YEARS. A room-sized computer beeps."
+  },
+  {
+   "id": "nv3",
+   "who": "NV",
+   "text": "So it's not me. It's math!",
+   "pause": 0.1,
+   "show": "Nevada, very relieved."
+  },
+  {
+   "id": "four",
+   "who": "F",
+   "text": "So I handed out four crayons. And it worked!",
+   "pause": 0.1,
+   "show": "The whole map clicks into four clean colors. One second of peace."
+  },
+  {
+   "id": "tn",
+   "who": "TN",
+   "text": "Actually, I look better in green.",
+   "pause": 0.1,
+   "show": "Storm light. Tennessee, crayon in hand."
+  },
+  {
+   "id": "tn2",
+   "who": "F",
+   "text": "No! Virginia, Georgia, Mississippi, and Missouri are green!",
+   "pause": 0.06,
+   "show": "Pop. Pop. Pop. Pop. They join into one huge state."
+  },
+  {
+   "id": "tn3",
+   "who": "TN",
+   "text": "Wow. I can see the ocean from here!",
+   "pause": 0.12,
+   "show": "One giant Tennessee, waving with four extra arms."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Crayons down! Everybody, pick again!",
+   "pause": 0,
+   "show": "Every hand shoots out for the same blue crayon."
+  }
+ ],
+ "question": "What color would your state pick?",
+ "facts": [
+  {
+   "claim": "Four colors are enough for any ordinary flat map; first suggested in 1852, proved in 1976 with a computer",
+   "source": "https://www.scientificamerican.com/blog/roots-of-unity/4-color-map-theorem/"
+  },
+  {
+   "claim": "Francis Guthrie noticed it with a map of England's counties",
+   "source": "https://www.scientificamerican.com/article/how-a-doodlers-problem-sparked-a-controversy-in-math/"
+  },
+  {
+   "claim": "Nevada's neighbors California, Oregon, Idaho, Utah and Arizona each touch the next one, so they form a closed ring of five (checked in our own Census map data)",
+   "source": "https://github.com/topojson/us-atlas"
+  }
+ ],
+ "note": "Checked by program: a four-color US map where Virginia, Georgia, Mississippi and Missouri share green exists, and Tennessee touches all four."
+}

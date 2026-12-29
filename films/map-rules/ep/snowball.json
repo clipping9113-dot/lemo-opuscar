@@ -1,0 +1,269 @@
+{
+ "id": "snowball",
+ "title": "I Let Every US State Join One Snowball Fight",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE",
+  "ONE SNOWBALL FIGHT"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "snowball fight"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "AK": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.05,
+   "semi": -5
+  },
+  "TX": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.08,
+   "semi": -3
+  },
+  "RI": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.14,
+   "semi": 5
+  },
+  "VT": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 1
+  },
+  "WY": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.06,
+   "semi": -4
+  },
+  "FL": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "HI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 3
+  },
+  "CO": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.12,
+   "semi": 2
+  },
+  "NV": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.1,
+   "semi": -2
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just started a snowball fight with every US state. And Alaska brought a glacier!",
+   "pause": 0.1,
+   "show": "Frame 1: a snowball the size of Ohio is already in the air. Alaska winds up with a glacier."
+  },
+  {
+   "id": "ak",
+   "who": "AK",
+   "text": "What? It's a small one.",
+   "pause": 0.12,
+   "show": "Alaska shrugs. The glacier's shadow covers the Midwest."
+  },
+  {
+   "id": "tx",
+   "who": "F",
+   "text": "Texas said its snowballs are bigger.",
+   "pause": 0.06,
+   "show": "Texas rolls a ball taller than itself."
+  },
+  {
+   "id": "tx2",
+   "who": "TX",
+   "text": "They are! Wait. It's rolling back. It's rolling back!",
+   "pause": 0.12,
+   "show": "The ball rolls over Texas and flattens it."
+  },
+  {
+   "id": "ri",
+   "who": "F",
+   "text": "Rhode Island is so tiny, nobody can hit it.",
+   "pause": 0.06,
+   "show": "Twenty snowballs land all around one dot."
+  },
+  {
+   "id": "ri2",
+   "who": "RI",
+   "text": "Missed me! Missed me! Missed me!",
+   "pause": 0.12,
+   "show": "The dot hops left and right."
+  },
+  {
+   "id": "vt",
+   "who": "F",
+   "text": "Vermont poured maple syrup on its snowballs.",
+   "pause": 0.06,
+   "show": "Golden syrup drips over a row of them."
+  },
+  {
+   "id": "vt2",
+   "who": "VT",
+   "text": "I'm not throwing these. I'm eating these.",
+   "pause": 0.12,
+   "show": "Vermont, cheeks full."
+  },
+  {
+   "id": "wall",
+   "who": "F",
+   "text": "Colorado and Wyoming are giant rectangles. So everybody hid behind them.",
+   "pause": 0.06,
+   "show": "The two states stand up like a wall. Ten states duck."
+  },
+  {
+   "id": "wy",
+   "who": "WY",
+   "text": "This is what I was built for!",
+   "pause": 0.12,
+   "show": "Wyoming takes a snowball to the face, delighted."
+  },
+  {
+   "id": "fl",
+   "who": "F",
+   "text": "You'd think Florida would lose. But in twenty twenty-five, one Florida town got almost ten inches of snow. It's true!",
+   "pause": 0.06,
+   "show": "Number pop-up: 9.8 INCHES. Florida in sunglasses and a scarf."
+  },
+  {
+   "id": "fl2",
+   "who": "FL",
+   "text": "I saved some in my freezer!",
+   "pause": 0.12,
+   "show": "Florida opens a freezer: one lumpy snowball with a name tag."
+  },
+  {
+   "id": "hi",
+   "who": "F",
+   "text": "Hawaii threw shaved ice.",
+   "pause": 0.06,
+   "show": "Rainbow ice splats on California."
+  },
+  {
+   "id": "hi2",
+   "who": "HI",
+   "text": "That one's mango!",
+   "pause": 0.1,
+   "show": "Hawaii, proud."
+  },
+  {
+   "id": "hi3",
+   "who": "F",
+   "text": "But Hawaii gets real snow too, almost every year, on top of its volcanoes.",
+   "pause": 0.12,
+   "show": "Camera flies up a volcano to a white peak."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like a playground, right after the teacher walks away.",
+   "pause": 0.12,
+   "show": "Wide shot, snowballs crossing everywhere."
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "And real towns take this very seriously. Severance, Colorado banned throwing snowballs for almost a hundred years.",
+   "pause": 0.08,
+   "show": "Golden light. A tiny town, a NO SNOWBALLS sign."
+  },
+  {
+   "id": "kid",
+   "who": "F",
+   "text": "Then a nine-year-old boy asked the town to change the law. And the whole town board voted yes!",
+   "pause": 0.08,
+   "show": "A small figure at a big desk; hands go up one by one."
+  },
+  {
+   "id": "bro",
+   "who": "F",
+   "text": "He already had a target. His little brother.",
+   "pause": 0.06,
+   "show": "Two kid silhouettes. One slowly turns around."
+  },
+  {
+   "id": "co",
+   "who": "CO",
+   "text": "That's what little brothers are for!",
+   "pause": 0.14,
+   "show": "Colorado wipes away a proud tear."
+  },
+  {
+   "id": "all",
+   "who": "F",
+   "text": "So then every state threw at the same time.",
+   "pause": 0.1,
+   "show": "Storm light. Fifty snowballs rise. A half-second of quiet."
+  },
+  {
+   "id": "nv",
+   "who": "NV",
+   "text": "Why did it all land on me?",
+   "pause": 0.08,
+   "show": "WHUMP. Nevada is one white hill with two eyes."
+  },
+  {
+   "id": "nv2",
+   "who": "F",
+   "text": "Well, Nevada, your name does mean snowy, in Spanish.",
+   "pause": 0.12,
+   "show": "Fable, helpful, backing away."
+  },
+  {
+   "id": "nv3",
+   "who": "NV",
+   "text": "Oh, really? Then this is all mine.",
+   "pause": 0.12,
+   "show": "Nevada rises, holding all the snow in the country as one ball."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Nevada. Put that down. Nevada, no!",
+   "pause": 0,
+   "show": "The ball leaves its hands and becomes the snowball in frame 1."
+  }
+ ],
+ "question": "Would your state win a snowball fight?",
+ "facts": [
+  {
+   "claim": "Milton, Florida got 9.8 inches of snow in January 2025, the state record",
+   "source": "https://www.wusf.org/weather/2025-01-25/the-science-behind-why-florida-has-seen-more-snow-than-alaska-this-winter"
+  },
+  {
+   "claim": "Mauna Kea and Mauna Loa in Hawaii get snow nearly every year",
+   "source": "https://science.nasa.gov/earth/earth-observatory/a-dusting-of-snow-on-hawaiis-tallest-peaks-152170/"
+  },
+  {
+   "claim": "Severance, Colorado ended its nearly 100-year-old snowball ban in 2018 after a 9-year-old asked; the vote was unanimous, and his chosen target was his little brother",
+   "source": "https://www.npr.org/2018/12/04/673282587/snowball-ban-overturned-in-colorado-town-after-request-from-boy-9"
+  },
+  {
+   "claim": "Nevada is a Spanish word for snowy",
+   "source": "https://thenevadaindependent.com/article/fact-brief-is-the-origin-of-the-word-nevada-spanish"
+  }
+ ],
+ "note": "Make this one first, while it is still winter. The boy is not named on purpose."
+}
