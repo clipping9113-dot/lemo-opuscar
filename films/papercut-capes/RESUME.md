@@ -13,3 +13,6 @@
 4. PS2 look: look-ps2/ (make the models posable and animated; render at 448x796, upscale). Voice Kokoro af_heart, original score, subtitles.
 5. Check: one contact sheet, every word heard, 62 s or longer. Then post in the thread and schedule with youtube-scheduler, channel "super", 12 PM and 3 PM ET from Sat 2 Jan.
 6. Commit and push after each episode; finished files in project files hero-what-if/episodes/.
+
+## Update, user 30 Dec 11:12 PM ET: "finish the hero videos then start on fable and finally town"
+Make ONLY the five planned episodes, no extras. When all five are finished and scheduled, say so clearly in the thread AND with message_coordinator: Fable starts on that. Still YouTube only. This overrides "as many as possible" above and in the scheduled start message.
