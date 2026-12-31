@@ -5,3 +5,11 @@
 - PS2-style stills (three.js, look-ps2/, run with LEMO_ANGLE=swiftshader) made 30 Dec at the user's ask; user said "just give me images for now". PS2 CHOSEN by the user 11:03 PM ET, with our own heroes. No videos until they say go.
 - Code: kit.js (paper engine), cast.js (posable characters), look/ (stills: `node films/papercut-capes/look/shot.mjs <dir> [1 2 3]`).
 - Next, once they say yes: smooth out the episode 1 script (no "Day one. Day nine." lists), voice Heart (Kokoro af_heart), animate, mix, check, schedule. Then the other four with our cast, saved as new files.
+
+## GO given 30 Dec, 11:08 PM ET: start Friday 1 Jan, make as many as possible, stop when Saturday starts
+1. Order: ep 1 intern (everyone vanished), 2 strongest hero gets hiccups, 3 villain won and must run the city, 4 man who can't die has life insurance, 5 one second lasts a year for the fastest man. More only if time is left, after `hero.py taken` and the researcher notes.
+2. Heroes are original: own names, shapes, costumes and colours, never a recoloured or renamed Marvel/DC one. Make them feel familiar through the hero type and the power, said in the title and first line. Big Tuesday's PS2 model needs drawing; so do Already, Unkillable Steve and Doctor Regrets.
+3. New scripts are new files in hero-what-if/scripts-original/ (leave scripts/ alone). 200-300 words, 62-100 s, flowing story (because/so/but), our own plots.
+4. PS2 look: look-ps2/ (make the models posable and animated; render at 448x796, upscale). Voice Kokoro af_heart, original score, subtitles.
+5. Check: one contact sheet, every word heard, 62 s or longer. Then post in the thread and schedule with youtube-scheduler, channel "super", 12 PM and 3 PM ET from Sat 2 Jan.
+6. Commit and push after each episode; finished files in project files hero-what-if/episodes/.
