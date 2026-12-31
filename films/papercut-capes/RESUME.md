@@ -20,3 +20,6 @@ Make ONLY the five planned episodes, no extras. When all five are finished and s
 ## PS2 starter kit (30 Dec, at the user's ask)
 - ps2.js = the PS2 engine (person builder, painted faces, picture pass); cast-ps2.js = Nia, Big Tuesday, Already, Unkillable Steve with pose arguments. USE THESE on Friday; look-ps2/ is the first sample and has its own copy of the helpers. Still to draw: Doctor Regrets, Marjorie-type inspector, and the rest.
 - channel-art-ps2/: picture and banner (`LEMO_ANGLE=swiftshader node films/papercut-capes/channel-art-ps2/shot.mjs <dir> [icon banner]`). Finished files: project files hero-what-if/channel-art-ps2/.
+
+## RENAMED by the user, 30 Dec 11:17 PM ET: the channel is now GLITCH CAPES (@glitchcapes)
+Use Glitch Capes in every title card, description and tag. The folder name and upload channel name "super" stay the same. Banner: channel-art-ps2/glitch-capes-banner.jpg in project files.

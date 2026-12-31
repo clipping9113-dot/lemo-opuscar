@@ -15,6 +15,9 @@ if (icon) put(tuesday(null, { look: 3 }), 0, 0, .1, 1.1);
 else { put(already(), -1.58, -.4, .28); put(nia(), -1.06, .15, .2); put(tuesday(), 1.1, -.35, -.16, 1.06); put(steve(), 1.5, .25, -.3); }
 
 const logo = x => { if (icon) return; const txt = (s, X, Y, px, a, b, cc) => { x.font = `400 ${px}px "Bangers"`; x.textAlign = 'center'; x.lineJoin = 'round'; x.strokeStyle = '#1a0f33'; x.lineWidth = px * .2; x.strokeText(s, X + 2, Y + 3); x.strokeStyle = '#6a3aa6'; x.lineWidth = px * .11; x.strokeText(s, X, Y); x.strokeStyle = '#fff4d0'; x.lineWidth = px * .035; x.strokeText(s, X, Y); const q = x.createLinearGradient(0, Y - px * .74, 0, Y); q.addColorStop(0, a); q.addColorStop(.48, b); q.addColorStop(.52, cc); q.addColorStop(1, '#ffe9a0'); x.fillStyle = q; x.fillText(s, X, Y); };
-  txt('PAPERCUT', 640, 338, 96, '#fff6cf', '#ffc23e', '#d8641e'); txt('CAPES', 640, 420, 96, '#fff6cf', '#ffc23e', '#d8641e');
+  txt('GLITCH', 640, 338, 96, '#fff6cf', '#ffc23e', '#d8641e'); txt('CAPES', 640, 420, 96, '#fff6cf', '#ffc23e', '#d8641e');
+  // the glitch: a few strips of the logo slip sideways and split into colours
+  const cp = document.createElement('canvas'); cp.width = LW; cp.height = LH; cp.getContext('2d').drawImage(x.canvas, 0, 0);
+for (const [y, h, d] of [[284, 5, 9], [318, 6, -8], [396, 6, 9]]) { x.drawImage(cp, 526, y, 236, h, 526 + d, y, 236, h); x.globalAlpha = .9; x.fillStyle = '#19e0e8'; x.fillRect(d > 0 ? 768 : 504, y + 1, 14, h - 2); x.fillStyle = '#ff3d7f'; x.fillRect(d > 0 ? 506 : 764, y + 1, 10, h - 2); x.globalAlpha = 1; }
   x.font = 'bold 20px "Liberation Sans", Arial, sans-serif'; x.textAlign = 'center'; x.lineWidth = 5; x.strokeStyle = '#1a0f33'; x.strokeText('What if heroes had real problems?', 640, 453); x.fillStyle = '#fff'; x.fillText('What if heroes had real problems?', 640, 453); };
 window.READY = document.fonts.load('78px "Bangers"').then(() => { rn.render(sc, cam); finish(rn, c, LW, LH, logo); return true; });
