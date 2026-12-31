@@ -16,3 +16,7 @@
 
 ## Update, user 30 Dec 11:12 PM ET: "finish the hero videos then start on fable and finally town"
 Make ONLY the five planned episodes, no extras. When all five are finished and scheduled, say so clearly in the thread AND with message_coordinator: Fable starts on that. Still YouTube only. This overrides "as many as possible" above and in the scheduled start message.
+
+## PS2 starter kit (30 Dec, at the user's ask)
+- ps2.js = the PS2 engine (person builder, painted faces, picture pass); cast-ps2.js = Nia, Big Tuesday, Already, Unkillable Steve with pose arguments. USE THESE on Friday; look-ps2/ is the first sample and has its own copy of the helpers. Still to draw: Doctor Regrets, Marjorie-type inspector, and the rest.
+- channel-art-ps2/: picture and banner (`LEMO_ANGLE=swiftshader node films/papercut-capes/channel-art-ps2/shot.mjs <dir> [icon banner]`). Finished files: project files hero-what-if/channel-art-ps2/.
