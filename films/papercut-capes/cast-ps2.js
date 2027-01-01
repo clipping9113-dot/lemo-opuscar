@@ -1,9 +1,10 @@
 // The cast as PS2-style models. All ours: own names, shapes and colours.
-import { THREE, V, R, TAU, tex, noise, cloth, mat, loft, limb, ball, box, face, person } from './ps2.js';
-const shiny = (c, s = '#fff2c0') => new THREE.MeshPhongMaterial({ color: c, specular: s, shininess: 40 });
-const curls = (a, b) => mat(tex(64, 64, (x, w, h) => { x.fillStyle = a; x.fillRect(0, 0, w, h); for (let i = 0; i < 420; i++) { x.strokeStyle = R() < .5 ? b : 'rgba(0,0,0,.3)'; x.beginPath(); x.arc(R() * w, R() * h, 1 + R() * 2.4, 0, 4); x.stroke(); } }));
-const strands = (a, b) => mat(tex(64, 64, (x, w, h) => { x.fillStyle = a; x.fillRect(0, 0, w, h); for (let i = 0; i < 200; i++) { x.strokeStyle = R() < .5 ? b : 'rgba(0,0,0,.28)'; x.beginPath(); const X = R() * w; x.moveTo(X, R() * h); x.lineTo(X + R() * 6 - 3, R() * h); x.stroke(); } }));
-const front = (base, fn) => tex(128, 128, (x, w, h) => { x.fillStyle = base; x.fillRect(0, 0, w, h); noise(x, w, h, .13, 800, 5); for (let i = 0; i < 10; i++) { x.strokeStyle = 'rgba(0,0,0,.14)'; x.lineWidth = 2; x.beginPath(); const y = R() * h, u = R() * w; x.moveTo(u, y); x.lineTo(u + 18, y + 6); x.stroke(); } fn(x); });
+import { THREE, V, R, TAU, tex, noise, cloth, mat, loft, limb, ball, box, face, person as still } from './ps2.js';
+let person = still; export const useRig = f => { person = f; };   // films swap in the posable body
+export const shiny = (c, s = '#fff2c0') => new THREE.MeshPhongMaterial({ color: c, specular: s, shininess: 40 });
+export const curls = (a, b) => mat(tex(64, 64, (x, w, h) => { x.fillStyle = a; x.fillRect(0, 0, w, h); for (let i = 0; i < 420; i++) { x.strokeStyle = R() < .5 ? b : 'rgba(0,0,0,.3)'; x.beginPath(); x.arc(R() * w, R() * h, 1 + R() * 2.4, 0, 4); x.stroke(); } }));
+export const strands = (a, b) => mat(tex(64, 64, (x, w, h) => { x.fillStyle = a; x.fillRect(0, 0, w, h); for (let i = 0; i < 200; i++) { x.strokeStyle = R() < .5 ? b : 'rgba(0,0,0,.28)'; x.beginPath(); const X = R() * w; x.moveTo(X, R() * h); x.lineTo(X + R() * 6 - 3, R() * h); x.stroke(); } }));
+export const front = (base, fn) => tex(128, 128, (x, w, h) => { x.fillStyle = base; x.fillRect(0, 0, w, h); noise(x, w, h, .13, 800, 5); for (let i = 0; i < 10; i++) { x.strokeStyle = 'rgba(0,0,0,.14)'; x.lineWidth = 2; x.beginPath(); const y = R() * h, u = R() * w; x.moveTo(u, y); x.lineTo(u + 18, y + 6); x.stroke(); } fn(x); });
 const hip = s => [V(s * .33, 1.04, -.03), V(s * .2, .9, .08), V(s * .15, .885, .11), V(-s * .03, -.012, .012)];
 
 export function nia(arms) { const p = person({ skin: '#a8663f', leg: cloth('#33508f'), shoe: '#e9e4da', sleeve: cloth('#dd9f25'), arms: arms || { l: hip(-1), r: hip(1) }, face: face('#a8663f', { mouth: 'smirk', brow: [1, 2] }),
