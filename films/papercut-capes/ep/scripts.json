@@ -14,6 +14,37 @@
    "Then her phone rings. Nia looks at the clock. And she answers it, one last time. \"Hero Headquarters. Help is on the way.\" And she pulls the lever.",
    "It's nine in the morning. Forty heroes are back in their chairs, and as far as they know, they never left. Big Tuesday picks up a coffee, and it's exactly how she likes it. \"Huh,\" she says. \"Who made this?\"",
    "Nobody knows. And then, the red phone starts to ring."
+  ],
+  "mood": [
+   "play",
+   "play",
+   "play",
+   "play",
+   "play",
+   "play",
+   "play",
+   "quiet",
+   "tense",
+   "quiet",
+   "warm",
+   "play"
+  ],
+  "stops": [
+   [
+    1,
+    1.5,
+    "stop"
+   ],
+   [
+    1,
+    3.2,
+    "play"
+   ],
+   [
+    10,
+    6.9,
+    "stop"
+   ]
   ]
  },
  "2": {
@@ -30,6 +61,32 @@
    "And for the first time in her life, Tuesday is terrified. Because the hiccup is coming, and the one person she could hurt is sitting right beside her.",
    "So she shuts her eyes, and she waits. And she waits. And nothing happens. \"Got you,\" says Nia.",
    "Tuesday laughs so hard that she cries, and then she carries Nia all the way home, very, very carefully. And now Nia can't stop laughing either. Until she..."
+  ],
+  "mood": [
+   "play",
+   "play",
+   "play",
+   "play",
+   "play",
+   "tense",
+   "tense",
+   "quiet",
+   "tense",
+   "quiet",
+   "warm"
+  ],
+  "tail": 1.0,
+  "stops": [
+   [
+    9,
+    6.2,
+    "stop"
+   ],
+   [
+    10,
+    3.9,
+    "warm"
+   ]
   ]
  },
  "3": {
@@ -46,6 +103,19 @@
    "\"You're the best mayor we've ever had,\" she tells him. And nothing in his whole life has ever frightened him more.",
    "So he runs straight to Hero Headquarters, and he holds out his hands. \"Arrest me,\" he says. \"Please.\" Big Tuesday looks at him. Then she looks at all those warm windows, shining down the street.",
    "\"Can't,\" she says. \"It's Monday. You've got emails.\""
+  ],
+  "mood": [
+   "play",
+   "play",
+   "play",
+   "play",
+   "play",
+   "quiet",
+   "quiet",
+   "warm",
+   "quiet",
+   "play",
+   "play"
   ]
  },
  "4": {
@@ -62,6 +132,19 @@
    "Nine hundred claims. And nine hundred kids who got to go home.",
    "So when her boss asks, \"Is he a fraud?\", Marjorie takes a while to answer. She knows the truth is going to cost her this job. Then she picks up the stamp. \"Every single one checks out.\"",
    "And that's how she ends up at the bus stop the next morning, with her whole desk in a box. Steve sits down beside her. \"I could use somebody who's good with forms,\" he says. And before she can answer, a shadow falls over them both. Marjorie looks up. \"Nice piano,\" she says."
+  ],
+  "mood": [
+   "play",
+   "play",
+   "play",
+   "play",
+   "play",
+   "play",
+   "tense",
+   "quiet",
+   "warm",
+   "quiet",
+   "play"
   ]
  },
  "5": {
@@ -79,6 +162,20 @@
    "It takes another year to get to \"miss\". By then, he's grown a beard. And it takes one more after that, until his hair's gone gray, and he leans in close, and she says, \"you.\"",
    "And all at once, the tea hits the cup. For her, it's been three seconds. She looks up, and she frowns. \"Were you even listening?\" And he says, \"Every word.\"",
    "So she smiles, and she sits down beside him. \"Good,\" she says. \"Because, you know...\" And the tea stops."
+  ],
+  "mood": [
+   "play",
+   "play",
+   "quiet",
+   "play",
+   "play",
+   "quiet",
+   "quiet",
+   "tense",
+   "quiet",
+   "quiet",
+   "warm",
+   "warm"
   ]
  }
 }

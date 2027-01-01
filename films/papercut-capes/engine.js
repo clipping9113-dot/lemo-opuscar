@@ -28,5 +28,5 @@ function caption(t) { const c = T.caps.find(c => t >= c.t0 && t < c.t1); if (!c)
 window.render = t => { t = Math.min(t, T.dur - .001); let s = LIST[0]; for (const k of LIST) if (t >= k.t0 - 1e-6) s = k; const c = load(s), u = t - s.t0; c.K.shake = c.K.glitch = c.K.fade = c.K.flash = 0; c.K.over = null; c.up(u, t); rn.render(c.S, c.cam); picture(c.K, t); if (q.get('cap') !== '0') caption(t); };
 window.SHOTS = LIST.map(s => [s.t0, s.t1, s.l]);
 // sounds: each shot may list sfx: [[word or seconds, name, gain, line?], …]
-for (const s of LIST) for (const [w, n, g = 1, l] of s.o.sfx || []) EV.push({ t: typeof w === 'number' ? s.t0 + w : said(l || s.l, w), type: n, g });
+for (const s of LIST) for (const [w, n, g = 1, l] of s.o.sfx || []) EV.push({ t: typeof w === 'number' ? (w < 0 ? s.t1 : s.t0) + w : said(l || s.l, w), type: n, g });
 await document.fonts.load('78px "Bangers"'); window.READY = true;

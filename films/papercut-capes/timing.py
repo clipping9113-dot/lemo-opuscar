@@ -26,6 +26,5 @@ for i, text in enumerate(S['lines'], 1):
     t += d + G.get(str(i), .3)
 dur = t + S.get('tail', .6)
 for i, c in enumerate(caps): nx = caps[i + 1]['t0'] if i + 1 < len(caps) else dur; c['t0'] = round(c['t0'] - .04, 3); c['t1'] = round(min(nx - .04, c['e'] + .45), 3)
-if k == '2': caps.append({'t0': t - .3 + .1, 't1': t + .75, 'w': [['*HIC!*', t - .2]]})
 assert all(c['t1'] > c['t0'] for c in caps), 'caption with no time'
 json.dump({'dur': round(dur, 2), 'lines': lines, 'caps': caps}, open(f'{H}/ep/time{k}.json', 'w')); print(k, round(dur, 1), 's', len(caps), 'captions')
