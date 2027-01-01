@@ -1,0 +1,222 @@
+{
+ "id": "prices",
+ "title": "I Put a Price Tag on Every US State",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE GETS",
+  "A PRICE TAG"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "deal",
+ "search": [
+  "us state",
+  "price tag"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "AK": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.05,
+   "semi": -5
+  },
+  "NV": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "NJ": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.14,
+   "semi": 3
+  },
+  "DE": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 5
+  },
+  "CT": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 3
+  },
+  "LA": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.12,
+   "semi": -2
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just put a price tag on every US state. And Alaska is two cents!",
+   "pause": 0.1,
+   "show": "Frame 1: Alaska stares at a tiny tag: 2 CENTS."
+  },
+  {
+   "id": "ak",
+   "who": "AK",
+   "text": "I feel like I'm worth three.",
+   "pause": 0.12,
+   "show": "Alaska, hurt."
+  },
+  {
+   "id": "two",
+   "who": "F",
+   "text": "But that's the real price! In eighteen sixty-seven, America bought Alaska from Russia, for about two cents an acre.",
+   "pause": 0.06,
+   "show": "A very large receipt unrolls. Number pop-up: $7.2 MILLION."
+  },
+  {
+   "id": "ca",
+   "who": "F",
+   "text": "So now everybody checked their own tag. California didn't like its number, so it added some zeros.",
+   "pause": 0.06,
+   "show": "The tag grows and grows."
+  },
+  {
+   "id": "nv",
+   "who": "NV",
+   "text": "Hey! I can't see!",
+   "pause": 0.12,
+   "show": "The tag has wrapped all the way around Nevada."
+  },
+  {
+   "id": "nj",
+   "who": "F",
+   "text": "New Jersey saw that, and had a better idea. On its big bridges, it's free to come in. You pay to leave!",
+   "pause": 0.06,
+   "show": "A toll gate drops in front of Fable."
+  },
+  {
+   "id": "nj2",
+   "who": "NJ",
+   "text": "Cash or card?",
+   "pause": 0.12,
+   "show": "New Jersey in a tiny booth."
+  },
+  {
+   "id": "de",
+   "who": "F",
+   "text": "So everybody ran to Delaware instead, because Delaware has no sales tax.",
+   "pause": 0.06,
+   "show": "A stampede of states with shopping carts."
+  },
+  {
+   "id": "de2",
+   "who": "DE",
+   "text": "One at a time! I'm very small!",
+   "pause": 0.12,
+   "show": "Delaware in the doorway of a very small shop."
+  },
+  {
+   "id": "ri",
+   "who": "F",
+   "text": "That made Rhode Island jealous. So it put up a sign. Buy one, get one free!",
+   "pause": 0.06,
+   "show": "Rhode Island hammers in a sign."
+  },
+  {
+   "id": "ct",
+   "who": "CT",
+   "text": "Wait. Am I the free one?",
+   "pause": 0.14,
+   "show": "Connecticut finds a bow on its head."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like a yard sale, where they sell you the yard.",
+   "pause": 0.12,
+   "show": "Wide shot: tables, tags, states haggling."
+  },
+  {
+   "id": "deal",
+   "who": "F",
+   "text": "But the wildest deal was real. In eighteen oh three, America wanted to buy one city. Just New Orleans.",
+   "pause": 0.08,
+   "show": "Golden light. Two men with one small shopping list."
+  },
+  {
+   "id": "fr",
+   "who": "F",
+   "text": "And France said, why not take all of it? Fifteen million dollars, for the whole middle of the map!",
+   "pause": 0.06,
+   "show": "A giant curtain of land drops behind the one city."
+  },
+  {
+   "id": "la",
+   "who": "LA",
+   "text": "They only came in for one thing!",
+   "pause": 0.1,
+   "show": "Louisiana watches the cart overflow."
+  },
+  {
+   "id": "dbl",
+   "who": "F",
+   "text": "The country doubled in size! But nobody asked the Native nations who already lived there.",
+   "pause": 0.14,
+   "show": "The map grows. Then it goes quiet: fires and homes on the plains at dusk."
+  },
+  {
+   "id": "off",
+   "who": "F",
+   "text": "So, no. You can't really put a price on a place. I told everybody, tags off!",
+   "pause": 0.1,
+   "show": "Tags flutter down like leaves."
+  },
+  {
+   "id": "gun",
+   "who": "F",
+   "text": "Wait. Who has my sticker gun?",
+   "pause": 0.1,
+   "show": "Storm light. Click. Click. Click."
+  },
+  {
+   "id": "ak2",
+   "who": "AK",
+   "text": "Two cents. Two cents. Everybody is two cents!",
+   "pause": 0.06,
+   "show": "Alaska strides over the map, stamping tags on every state."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Alaska! Give me that! Only you are two cents!",
+   "pause": 0,
+   "show": "Fable grabs the gun; the tags fly off. One lands on Alaska: frame 1."
+  }
+ ],
+ "question": "What would your state's price tag say?",
+ "facts": [
+  {
+   "claim": "The United States bought Alaska from Russia in 1867 for $7.2 million, about two cents an acre",
+   "source": "https://archives.gov/milestone-documents/check-for-the-purchase-of-alaska"
+  },
+  {
+   "claim": "Delaware has no state sales tax",
+   "source": "https://en.wikipedia.org/wiki/Sales_taxes_in_the_United_States"
+  },
+  {
+   "claim": "Most big bridges out of New Jersey charge only the drivers who are leaving",
+   "source": "https://en.wikipedia.org/wiki/Delaware_River_Joint_Toll_Bridge_Commission"
+  },
+  {
+   "claim": "In 1803 American envoys sent to buy New Orleans and the Floridas were offered all of Louisiana for $15 million, which doubled the country",
+   "source": "https://www.archives.gov/publications/prologue/2003/spring/louisiana-purchase"
+  },
+  {
+   "claim": "The sale was between France and the United States; the land was already home to many Native nations",
+   "source": "https://www.nationalgeographic.com/history/article/louisiana-purchase-bargain-came-great-human-cost"
+  }
+ ]
+}

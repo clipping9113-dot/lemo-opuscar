@@ -1,0 +1,234 @@
+{
+ "id": "seesaw",
+ "title": "I Put Every US State on One Seesaw",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE",
+  "ON ONE SEESAW"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "math",
+ "search": [
+  "us state",
+  "seesaw"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "UT": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "KS": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -3
+  },
+  "WY": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.06,
+   "semi": -4
+  },
+  "NJ": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.14,
+   "semi": 3
+  },
+  "ME": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "MO": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "FL": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "WA": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.1,
+   "semi": 2
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just put every US state on one seesaw. And the West is flying!",
+   "pause": 0.1,
+   "show": "Frame 1: the East slams down, the whole West shoots into the sky."
+  },
+  {
+   "id": "ut",
+   "who": "UT",
+   "text": "Put me down! My lake is spilling!",
+   "pause": 0.12,
+   "show": "Utah in the air, water sloshing out."
+  },
+  {
+   "id": "mid",
+   "who": "F",
+   "text": "But I put the middle in Kansas! That's the exact center of the map.",
+   "pause": 0.06,
+   "show": "The seesaw rests on Kansas. Fable checks with a ruler."
+  },
+  {
+   "id": "ks",
+   "who": "KS",
+   "text": "I am the middle. I'm always the middle.",
+   "pause": 0.12,
+   "show": "Kansas, squashed flat under the board, proud."
+  },
+  {
+   "id": "heavy",
+   "who": "F",
+   "text": "But a seesaw doesn't care about the map. It cares how many people you're carrying. And most of them live in the East!",
+   "pause": 0.06,
+   "show": "Little people pile up on the eastern side."
+  },
+  {
+   "id": "wy",
+   "who": "F",
+   "text": "Take Wyoming. It's huge! But it has fewer people than any other state.",
+   "pause": 0.06,
+   "show": "Wyoming, enormous and nearly empty."
+  },
+  {
+   "id": "wy2",
+   "who": "WY",
+   "text": "It's mostly me and the cows.",
+   "pause": 0.12,
+   "show": "One cow, chewing."
+  },
+  {
+   "id": "ca",
+   "who": "F",
+   "text": "So the West called in California. It has more people than sixty Wyomings! And it jumped.",
+   "pause": 0.06,
+   "show": "California runs along the board and leaps."
+  },
+  {
+   "id": "nj",
+   "who": "NJ",
+   "text": "Hey! I can see my house from here!",
+   "pause": 0.12,
+   "show": "New Jersey is launched through the clouds."
+  },
+  {
+   "id": "back",
+   "who": "F",
+   "text": "That scared the East. So everybody scooted back, all the way to the end. Maine ran out of board.",
+   "pause": 0.06,
+   "show": "States shuffle backward like a bus seat. Maine dangles."
+  },
+  {
+   "id": "me",
+   "who": "ME",
+   "text": "It's fine. I like it out here.",
+   "pause": 0.12,
+   "show": "Maine hangs by one corner over the sea."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "By now, it was like fifty people on one bathroom scale.",
+   "pause": 0.12,
+   "show": "Needle spinning, states climbing on."
+  },
+  {
+   "id": "math",
+   "who": "F",
+   "text": "So I stopped guessing, and looked it up. Every ten years, the Census finds the spot where the whole country would balance.",
+   "pause": 0.08,
+   "show": "Golden light. A flat map wobbles on one fingertip."
+  },
+  {
+   "id": "hart",
+   "who": "F",
+   "text": "Right now, it's near Hartville, Missouri. About six hundred people live there. And they're holding up everybody!",
+   "pause": 0.06,
+   "show": "A tiny town with one big pin. Number pop-up: 600 PEOPLE."
+  },
+  {
+   "id": "mo",
+   "who": "MO",
+   "text": "No pressure.",
+   "pause": 0.12,
+   "show": "Missouri, sweating, holding the board over its head."
+  },
+  {
+   "id": "old",
+   "who": "F",
+   "text": "But it wasn't always there. In seventeen ninety, the spot was in Maryland. People kept moving, so the middle moved too!",
+   "pause": 0.08,
+   "show": "A dot hops west across the map, decade by decade."
+  },
+  {
+   "id": "bal",
+   "who": "F",
+   "text": "So I slid the board over to Missouri. And it worked! Now, nobody move.",
+   "pause": 0.14,
+   "show": "The board settles. Silence. Fable holds its breath."
+  },
+  {
+   "id": "fl",
+   "who": "FL",
+   "text": "Who wants to come live in Florida? It's sunny!",
+   "pause": 0.06,
+   "show": "Storm light. Florida waves a beach towel."
+  },
+  {
+   "id": "wa",
+   "who": "WA",
+   "text": "Me! It's been raining since October!",
+   "pause": 0.06,
+   "show": "Washington grabs a suitcase and runs east along the board."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Washington, no! Go back! Sit down!",
+   "pause": 0,
+   "show": "The board tips, and slams into frame 1."
+  }
+ ],
+ "question": "Would your state go up or down?",
+ "facts": [
+  {
+   "claim": "The center of the lower 48 states on the map is near Lebanon, Kansas",
+   "source": "https://en.wikipedia.org/wiki/Geographic_center_of_the_United_States"
+  },
+  {
+   "claim": "The Census Bureau's 2020 balance point, where a flat map would balance if every person weighed the same, is near Hartville, Missouri, a town of about 600",
+   "source": "https://census.gov/newsroom/press-releases/2021/center-of-population-hartville-missouri.html"
+  },
+  {
+   "claim": "In 1790 the balance point was in Kent County, Maryland",
+   "source": "https://census.gov/newsroom/press-releases/2021/center-of-population-hartville-missouri.html"
+  },
+  {
+   "claim": "In the 2020 Census California had 39.5 million people and Wyoming, the smallest, about 577,000",
+   "source": "https://en.wikipedia.org/wiki/2020_United_States_census"
+  }
+ ],
+ "dictionary": {
+  "seesaw": "S IY S AO",
+  "hartville": "HH AA R T V IH L",
+  "scooted": "S K UW T IH D",
+  "wyomings": "W AY OW M IH NG Z"
+ }
+}

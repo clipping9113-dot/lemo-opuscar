@@ -1,0 +1,14 @@
+"""What sounds when, for I Put Every US State on One Seesaw."""
+import sys; from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'engine')); import sound as K
+score=K.score(lambda at:[(0,'chase'),(at('mid')-.1,'play'),(at('heavy')-.1,'sneak'),(at('wy')-.1,'play'),(at('ca')-.1,'chase'),(at('back')-.1,'chase'),(at('me')-.1,'play'),(at('like')-.1,'play'),(at('math')-.1,'warm'),(at('mo')-.1,'sneak'),(at('old')-.1,'warm'),(at('bal')-.1,'sneak'),(at('fl')-.1,'play'),(at('wa')-.1,'sneak'),(at('end')-.1,'chase')])
+def plan(k,at,end):
+    P=lambda s,g=.05,p=0.,f=300: k.add(k.pop(f),s,g,p)
+    for i,l in enumerate('ut mid ks heavy wy wy2 ca nj back me like math hart mo old bal fl wa end'.split()): k.add(k.whoosh(.36),at(l)-.24,.035,(-1)**i*.3)
+    k.add(k.rumble(1.),.0,.13); k.add(k.rise(.7,180,620),.05,.07,-.3); [P(.2+i*.09,.05,-.5+.05*i,240+40*(i%4)) for i in range(12)]; k.add(k.boing(),at('ut')-.02,.08); [P(at('ut','lake')+i*.11,.04,.2,560+50*(i%3)) for i in range(6)]
+    k.add(k.pop(200),at('mid','kansas')-.1,.1); [P(at('mid','exact')-.1+i*.14,.05,-.4+.25*i,340+50*i) for i in range(4)]; k.add(k.pop(150),at('ks')+.02,.08); k.add(k.rise(.6,120,240),at('heavy')-.05,.06); [P(at('heavy','people')-.2+i*.07,.035,(-1)**i*.5,320+30*(i%6)) for i in range(18)]; k.add(k.rumble(.9),at('heavy','east')-.15,.11)
+    k.add(k.pop(140),at('wy','huge')-.08,.12); P(at('wy2')+.1,.07,.3,200); P(at('wy2','cows')-.1,.08,.3,170); k.add(k.rumble(.8),at('ca')-.05,.1); [P(at('ca','sixty')-.1+i*.045,.035,-.6+.04*i,420+25*(i%8)) for i in range(28)]; k.add(k.rise(.4,200,560),at('ca','jumped')-.35,.07,-.3); k.add(k.pop(110),at('ca','jumped')+.15,.17); k.add(k.rumble(1.2),at('ca','jumped')+.15,.14)
+    k.add(k.rise(.8,240,900),at('nj')-.1,.07,.3); k.add(k.whoosh(.9),at('nj')+.5,.07,.3); [P(at('back','scooted')-.15+i*.1,.05,.05*i,260+20*(i%5)) for i in range(12)]; k.add(k.boing(),at('back','maine')-.1,.07,.5); k.add(k.chime((67,72)),at('me')+.1,.04); k.add(k.pop(130),at('like')+.05,.1); k.add(k.rise(.9,140,420),at('like')+.3,.05); k.add(k.horn(),at('like','scale')+.05,.03)
+    k.add(k.chime(),at('math')+.1,.05); k.add(k.chime((76,79,84)),at('math','balance')-.1,.05); k.add(k.pop(420),at('hart','hartville')-.1,.1); [P(at('hart','six')+i*.1,.04,-.5+.1*i,360+40*(i%4)) for i in range(10)]; k.add(k.rise(.8,110,190),at('mo')+.05,.06); k.add(k.pop(420),at('old','maryland')-.1,.1); [k.add(k.pop(440+24*i),at('old','people')+i*.16,.05,.4-.07*i) for i in range(12)]
+    k.add(k.whoosh(.9),at('bal','slid')-.1,.09); k.add(k.chime((72,76,79,84)),at('bal','worked')-.05,.06); k.add(k.pop(700),at('bal','move')+.35,.04); k.add(k.boing(),at('fl')+.05,.05); k.add(k.rise(.35,300,700),at('wa')-.05,.08); k.add(k.rumble(1.2),at('wa')-.05,.06); k.add(k.rise(1.,160,520),at('end')-.05,.08); [P(at('end')+i*.1,.05,(-1)**i*.4,200+30*(i%5)) for i in range(20)]
+sfx=K.effects(plan)

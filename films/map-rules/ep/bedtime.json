@@ -1,0 +1,229 @@
+{
+ "id": "bedtime",
+ "title": "I Gave Every US State the Same Bedtime",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE GETS",
+  "THE SAME BEDTIME"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "why",
+ "search": [
+  "us state",
+  "bedtime"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "HI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 3
+  },
+  "ME": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "CA": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "AK": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.05,
+   "semi": -5
+  },
+  "TN": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "TX": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.08,
+   "semi": -3
+  },
+  "IL": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just gave every US state the same bedtime. And Hawaii is still at the beach!",
+   "pause": 0.1,
+   "show": "Frame 1: the whole map in pajamas under one blanket; Hawaii in full sun with a surfboard."
+  },
+  {
+   "id": "hi",
+   "who": "HI",
+   "text": "It's four in the afternoon!",
+   "pause": 0.12,
+   "show": "Hawaii points at the sun."
+  },
+  {
+   "id": "nine",
+   "who": "F",
+   "text": "I said nine o'clock. But I said it in Maine. And when it's nine in Maine, it's only four in Hawaii.",
+   "pause": 0.06,
+   "show": "Two clocks side by side."
+  },
+  {
+   "id": "me",
+   "who": "ME",
+   "text": "Good night! I get up early for the lobsters.",
+   "pause": 0.12,
+   "show": "Maine in a nightcap with a lobster plushie. Click."
+  },
+  {
+   "id": "dark",
+   "who": "F",
+   "text": "So Maine turned off the lights. For everybody.",
+   "pause": 0.06,
+   "show": "The dark rolls across the map from east to west."
+  },
+  {
+   "id": "ca",
+   "who": "CA",
+   "text": "Hey! I'm still making dinner!",
+   "pause": 0.12,
+   "show": "California in the dark, a pan, a splat."
+  },
+  {
+   "id": "ak",
+   "who": "F",
+   "text": "Alaska didn't even notice. In the winter, one town up there doesn't see the sun for about two months!",
+   "pause": 0.06,
+   "show": "Snowy town, stars, a calendar flipping."
+  },
+  {
+   "id": "ak2",
+   "who": "AK",
+   "text": "Is it bedtime, or is it November?",
+   "pause": 0.12,
+   "show": "Alaska, one eye open."
+  },
+  {
+   "id": "tn",
+   "who": "F",
+   "text": "So I tried tucking them in, one by one. But Tennessee is in two time zones. Half of it is an hour ahead!",
+   "pause": 0.06,
+   "show": "A line splits Tennessee: one half sleeps, one half jumps on the bed."
+  },
+  {
+   "id": "tn2",
+   "who": "TN",
+   "text": "Shh! My other half is sleeping!",
+   "pause": 0.12,
+   "show": "Tennessee whispers, then elbows itself."
+  },
+  {
+   "id": "tx",
+   "who": "F",
+   "text": "That woke up Texas. And Texas wanted a story.",
+   "pause": 0.05,
+   "show": "Texas sits up with a giant teddy bear."
+  },
+  {
+   "id": "tx2",
+   "who": "TX",
+   "text": "A big one. About Texas.",
+   "pause": 0.12,
+   "show": "Texas hands over a book taller than Fable."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like the world's biggest sleepover. And nobody was sleepy!",
+   "pause": 0.12,
+   "show": "Pillow fight across the map."
+  },
+  {
+   "id": "why",
+   "who": "F",
+   "text": "So why can't everybody just share one clock? Because of the sun. It can't be noon everywhere at once!",
+   "pause": 0.08,
+   "show": "Golden light. The sun slides over a round town clock."
+  },
+  {
+   "id": "sun",
+   "who": "F",
+   "text": "Towns used to set their own clocks by it. North America had more than a hundred and forty different times!",
+   "pause": 0.06,
+   "show": "Clocks pop up all over the map. Number pop-up: 144 TIMES."
+  },
+  {
+   "id": "rail",
+   "who": "F",
+   "text": "That drove the railroads crazy. So in eighteen eighty-three, they switched to just a few time zones. And some cities got noon twice!",
+   "pause": 0.06,
+   "show": "A train stops. A clock strikes noon, winds back, strikes again."
+  },
+  {
+   "id": "il",
+   "who": "IL",
+   "text": "Two lunches? Best day ever!",
+   "pause": 0.12,
+   "show": "Illinois with two sandwiches."
+  },
+  {
+   "id": "wait",
+   "who": "F",
+   "text": "So this time, I waited. Five hours later, Hawaii yawned too. And finally, everybody was asleep.",
+   "pause": 0.2,
+   "show": "The sun sets on Hawaii. One quiet, snoring map."
+  },
+  {
+   "id": "me2",
+   "who": "ME",
+   "text": "Good morning! Lobster time!",
+   "pause": 0.06,
+   "show": "Storm light, then every lamp at once. Maine in a raincoat with a bell."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Maine! No! Everybody, back to bed!",
+   "pause": 0,
+   "show": "Fable throws the blanket over the map. It lands as frame 1."
+  }
+ ],
+ "question": "What is your state's real bedtime?",
+ "facts": [
+  {
+   "claim": "When it is 9 PM in Maine in winter, it is 4 PM in Hawaii",
+   "source": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs"
+  },
+  {
+   "claim": "Utqiagvik, Alaska goes about 64 days without a sunrise",
+   "source": "https://www.ktvu.com/news/alaska-city-wont-see-sun-next-64-days"
+  },
+  {
+   "claim": "Tennessee is split between the Eastern and Central time zones",
+   "source": "https://www.timeanddate.com/time/zone/usa/tennessee"
+  },
+  {
+   "claim": "North America once had over 144 local times; on November 18, 1883 the railroads switched to standard time and noon struck twice in several cities",
+   "source": "https://blogs.loc.gov/law/2024/11/whose-time-is-it-anyway-a-brief-history-of-standardized-time-zones-in-the-united-states/"
+  }
+ ],
+ "dictionary": {
+  "bedtime": "B EH D T AY M",
+  "sleepover": "S L IY P OW V ER",
+  "tucking": "T AH K IH NG",
+  "lobsters": "L AA B S T ER Z"
+ }
+}

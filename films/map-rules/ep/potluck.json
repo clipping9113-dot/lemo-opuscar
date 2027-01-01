@@ -1,0 +1,239 @@
+{
+ "id": "potluck",
+ "title": "I Invited Every US State to One Potluck",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE",
+  "BRINGS ONE DISH"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "law",
+ "search": [
+  "us state",
+  "potluck"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "ID": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "OK": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 4
+  },
+  "ME": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "AR": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.08,
+   "semi": -2
+  },
+  "LA": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.12,
+   "semi": -2
+  },
+  "WI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "VT": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 1
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just invited every US state to one potluck. And Idaho is under the potatoes!",
+   "pause": 0.1,
+   "show": "Frame 1: a mountain of mashed potatoes crashes over the table and over Idaho."
+  },
+  {
+   "id": "id",
+   "who": "ID",
+   "text": "Worth it.",
+   "pause": 0.12,
+   "show": "Idaho pops up, potato on its head, delighted."
+  },
+  {
+   "id": "meal",
+   "who": "F",
+   "text": "The rule was one dish each. But Oklahoma doesn't have a state dish. It has a whole state meal!",
+   "pause": 0.06,
+   "show": "Dish after dish lands on the table."
+  },
+  {
+   "id": "ok",
+   "who": "OK",
+   "text": "Steak, okra, cornbread, grits, and pie. What?",
+   "pause": 0.12,
+   "show": "Oklahoma behind a wall of plates."
+  },
+  {
+   "id": "lob",
+   "who": "F",
+   "text": "So there was no room for Maine's lobster. Maine put it on the floor. And the lobster left.",
+   "pause": 0.06,
+   "show": "The lobster looks both ways and walks off."
+  },
+  {
+   "id": "me",
+   "who": "ME",
+   "text": "Come back! You're dinner!",
+   "pause": 0.1,
+   "show": "Maine chases it with a bib on."
+  },
+  {
+   "id": "tom",
+   "who": "F",
+   "text": "It ran right into Arkansas, who was carrying one tomato. There, it's the state fruit, and the state vegetable!",
+   "pause": 0.06,
+   "show": "Crash. The tomato flies up and is caught."
+  },
+  {
+   "id": "ar",
+   "who": "AR",
+   "text": "So I brought two dishes.",
+   "pause": 0.12,
+   "show": "Arkansas holds up two fingers."
+  },
+  {
+   "id": "hot",
+   "who": "F",
+   "text": "Louisiana tasted it, and said it needed a little something.",
+   "pause": 0.06,
+   "show": "Louisiana reaches behind its back."
+  },
+  {
+   "id": "la",
+   "who": "LA",
+   "text": "Just one drop.",
+   "pause": 0.14,
+   "show": "A barrel of hot sauce tips over."
+  },
+  {
+   "id": "fire",
+   "who": "F",
+   "text": "Now everybody's mouth was on fire! Quick, Wisconsin, you have cows! Did you bring milk?",
+   "pause": 0.06,
+   "show": "States breathing flames. All turn to Wisconsin."
+  },
+  {
+   "id": "wi",
+   "who": "WI",
+   "text": "I brought cheese.",
+   "pause": 0.14,
+   "show": "Wisconsin, a wheel of cheese bigger than itself."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like Thanksgiving, if every single cousin showed up.",
+   "pause": 0.12,
+   "show": "Wide shot of the long, wild table."
+  },
+  {
+   "id": "law",
+   "who": "F",
+   "text": "But then Vermont walked in with an apple pie. And Vermont takes pie so seriously, there's a law!",
+   "pause": 0.08,
+   "show": "Golden light. Vermont enters with a glowing pie."
+  },
+  {
+   "id": "add",
+   "who": "F",
+   "text": "When you serve it there, you're supposed to try to add something. Cold milk, ice cream, or cheddar cheese. It's true!",
+   "pause": 0.06,
+   "show": "The three choices land one by one."
+  },
+  {
+   "id": "half",
+   "who": "F",
+   "text": "And the cheese has to weigh at least half an ounce. Somebody wrote that down!",
+   "pause": 0.06,
+   "show": "A tiny scale, a tiny slice. Number pop-up: 1/2 OUNCE."
+  },
+  {
+   "id": "vt",
+   "who": "VT",
+   "text": "So, who brought the cheese?",
+   "pause": 0.1,
+   "show": "Vermont, very serious, looks slowly around."
+  },
+  {
+   "id": "fix",
+   "who": "F",
+   "text": "Wisconsin! So they shared one plate, and everybody finally got quiet. There was just one little spot left on the table.",
+   "pause": 0.1,
+   "show": "Pie and cheese on one plate. One empty spot glows."
+  },
+  {
+   "id": "id2",
+   "who": "ID",
+   "text": "Oh, good! I brought the potatoes.",
+   "pause": 0.08,
+   "show": "Storm light. A dump truck backs up, beeping."
+  },
+  {
+   "id": "how",
+   "who": "F",
+   "text": "How many potatoes?",
+   "pause": 0.06,
+   "show": "Fable, very slowly."
+  },
+  {
+   "id": "all",
+   "who": "ID",
+   "text": "All of them.",
+   "pause": 0.06,
+   "show": "The truck bed starts to tip."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "No, no, no! Idaho, watch the table!",
+   "pause": 0,
+   "show": "The whole load slides. It becomes frame 1."
+  }
+ ],
+ "question": "What would your state bring to the potluck?",
+ "facts": [
+  {
+   "claim": "Oklahoma's legislature named an official state meal in 1988, with cornbread, chicken-fried steak, okra, grits, pecan pie and more",
+   "source": "https://en.wikipedia.org/wiki/Oklahoma_state_meal"
+  },
+  {
+   "claim": "Arkansas made its pink tomato both the state fruit and the state vegetable in 1987",
+   "source": "https://encyclopediaofarkansas.net/entries/official-state-fruit-and-vegetable-3156/"
+  },
+  {
+   "claim": "Vermont's 1999 pie law asks for a good faith effort to serve apple pie with cold milk, cheddar of at least half an ounce, or vanilla ice cream",
+   "source": "https://tastingtable.com/1150100/vermonts-official-legislation-on-the-optimal-way-to-eat-apple-pie"
+  }
+ ],
+ "dictionary": {
+  "okra": "OW K R AH",
+  "potluck": "P AA T L AH K",
+  "grits": "G R IH T S",
+  "cornbread": "K AO R N B R EH D"
+ }
+}

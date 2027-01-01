@@ -1,0 +1,241 @@
+{
+ "id": "chairs",
+ "title": "I Made Every US State Play Musical Chairs",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE",
+  "ONE MISSING CHAIR"
+ ],
+ "target_seconds": [
+  61,
+  72
+ ],
+ "lead": 0.1,
+ "tail": 0.65,
+ "explain": "who",
+ "search": [
+  "us state",
+  "musical chairs"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "CT": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 3
+  },
+  "TX": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.08,
+   "semi": -3
+  },
+  "DE": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 5
+  },
+  "MD": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "HI": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.08,
+   "semi": 3
+  },
+  "FR": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.02,
+   "semi": -4
+  },
+  "TN": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "I just made every US state play musical chairs. And there's one chair missing!",
+   "pause": 0.1,
+   "show": "Frame 1: the music stops and everybody dives for the same last chair."
+  },
+  {
+   "id": "ct",
+   "who": "CT",
+   "text": "I'm under New York!",
+   "pause": 0.12,
+   "show": "A tiny muffled state at the bottom of the heap."
+  },
+  {
+   "id": "tx",
+   "who": "F",
+   "text": "They all ran. But Texas got there first, and sat on five chairs.",
+   "pause": 0.06,
+   "show": "Texas lies across five chairs like a couch."
+  },
+  {
+   "id": "tx2",
+   "who": "TX",
+   "text": "I'm allowed!",
+   "pause": 0.1,
+   "show": "Texas holds up an old paper."
+  },
+  {
+   "id": "five",
+   "who": "F",
+   "text": "It kind of is! When Texas joined, the deal said it could be split into as many as five states.",
+   "pause": 0.06,
+   "show": "Texas splits into five little Texases, all smug. Number pop-up: 5."
+  },
+  {
+   "id": "nj",
+   "who": "F",
+   "text": "So now there really weren't enough chairs. New Jersey looked around, and sat on Delaware.",
+   "pause": 0.06,
+   "show": "New Jersey settles in comfortably."
+  },
+  {
+   "id": "de",
+   "who": "DE",
+   "text": "I'm not a chair!",
+   "pause": 0.12,
+   "show": "Delaware, flattened."
+  },
+  {
+   "id": "md",
+   "who": "F",
+   "text": "Delaware wiggled out, and squeezed in with Maryland. But Maryland has one spot that's less than two miles wide!",
+   "pause": 0.06,
+   "show": "Delaware pushes into the skinny part."
+  },
+  {
+   "id": "md2",
+   "who": "MD",
+   "text": "Not there! That's my waist!",
+   "pause": 0.12,
+   "show": "Maryland sucks in its breath."
+  },
+  {
+   "id": "hi",
+   "who": "F",
+   "text": "Everybody was shoving, except Hawaii. Hawaii brought its own chair.",
+   "pause": 0.06,
+   "show": "A beach chair on the sea, far from the fight."
+  },
+  {
+   "id": "hi2",
+   "who": "HI",
+   "text": "I sat down at breakfast.",
+   "pause": 0.12,
+   "show": "Hawaii sips from a coconut."
+  },
+  {
+   "id": "like",
+   "who": "F",
+   "text": "It was like the last seat on the school bus.",
+   "pause": 0.12,
+   "show": "A yellow bus, every window full of states."
+  },
+  {
+   "id": "who",
+   "who": "F",
+   "text": "So I counted everybody again. And I got fifty-one. There was somebody standing in the back.",
+   "pause": 0.1,
+   "show": "Golden light. A dusty little state holds its hat."
+  },
+  {
+   "id": "fr",
+   "who": "FR",
+   "text": "Hello. Is this seat taken?",
+   "pause": 0.12,
+   "show": "Franklin, very polite, covered in cobwebs."
+  },
+  {
+   "id": "frank",
+   "who": "F",
+   "text": "That's Franklin! In the seventeen eighties, it really tried to become a state, in what's now Tennessee.",
+   "pause": 0.06,
+   "show": "A piece lights up on the eastern end of Tennessee."
+  },
+  {
+   "id": "votes",
+   "who": "F",
+   "text": "It needed nine votes in Congress. It got seven. A few years later, Franklin was gone.",
+   "pause": 0.08,
+   "show": "Nine hands needed. Seven go up. Number pop-up: 7 OF 9."
+  },
+  {
+   "id": "fr2",
+   "who": "FR",
+   "text": "I've been standing since seventeen eighty-five.",
+   "pause": 0.12,
+   "show": "Franklin shifts from foot to foot."
+  },
+  {
+   "id": "tn",
+   "who": "F",
+   "text": "Everybody felt terrible. So Tennessee stood up, and gave Franklin its chair.",
+   "pause": 0.06,
+   "show": "Tennessee dusts off the seat."
+  },
+  {
+   "id": "tn2",
+   "who": "TN",
+   "text": "Sit down, Grandpa.",
+   "pause": 0.14,
+   "show": "Franklin sits. A happy tear."
+  },
+  {
+   "id": "turn",
+   "who": "F",
+   "text": "It was the nicest thing I ever saw. And then, the music started again.",
+   "pause": 0.06,
+   "show": "Storm light. A record player drops its needle."
+  },
+  {
+   "id": "fr3",
+   "who": "FR",
+   "text": "Ooh! I love this song!",
+   "pause": 0.06,
+   "show": "Franklin dances away, with the chair stuck to it."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "Franklin, wait! Bring back the chair!",
+   "pause": 0,
+   "show": "Everybody runs for the last one. It becomes frame 1."
+  }
+ ],
+ "question": "Would your state give up its chair?",
+ "facts": [
+  {
+   "claim": "The 1845 resolution that admitted Texas said it could be divided into as many as five states, with Congress's approval",
+   "source": "https://www.tsl.texas.gov/exhibits/annexation/part5/question7.html"
+  },
+  {
+   "claim": "Near Hancock, Maryland is less than two miles wide",
+   "source": "https://en.wikipedia.org/wiki/Hancock,_Maryland"
+  },
+  {
+   "claim": "The State of Franklin, in today's eastern Tennessee, won seven states' votes in Congress in 1785, short of the two-thirds it needed",
+   "source": "https://en.wikipedia.org/wiki/State_of_Franklin"
+  },
+  {
+   "claim": "Nine votes were required",
+   "source": "https://www.ncpedia.org/franklin-state"
+  }
+ ],
+ "dictionary": {
+  "wiggled": "W IH G AH L D",
+  "shoving": "SH AH V IH NG"
+ }
+}
