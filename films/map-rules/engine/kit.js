@@ -2,7 +2,7 @@
 export function kit({ M, at, D, open }) {
   const { cl, sm, pop, wob, mix, W, H, ST, P, scr, text } = M, G = document.getElementById('c').getContext('2d');
   const all = Object.values(ST).filter(s => s.id), at3 = {}, drift = c => M.setCam(...c);
-  const big = (s, x, y, t, a, z = 170, c = '#ffd83d', till = 1e9) => { if (t >= a && t < till) text(s, x, y, Math.min(z, z * 960 / M.tw(s, z)), c, { k: pop((t - a) / .18), rot: -.03 }); };
+  const big = (s, x, y, t, a, z = 170, c = '#ffd83d', till = 1e9) => { if (t >= a && t < till) text(s, x, y, Math.min(z, z * 880 / M.tw(s, z)), c, { k: pop((t - a) / .18), rot: -.03 }); };
   const glance = (id, to, n = 60) => [cl((ST[to].c[0] - ST[id].c[0]) / n, -1, 1), cl((ST[to].c[1] - ST[id].c[1]) / n, -1, 1)];
   const states = (t, o = {}) => { for (const k in at3) delete at3[k]; M.states(t, o); };
   const hills = (t, h, opt = {}) => { for (const id in h) at3[id] = M.mount(id, h[id], opt[id] || opt._ || {}); };   // faces then sit on the mountains
