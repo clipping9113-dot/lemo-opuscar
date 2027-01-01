@@ -1,0 +1,198 @@
+{
+ "id": "official",
+ "title": "Every US State Made Something Weird Official",
+ "format": "short",
+ "look": "3d",
+ "hook": [
+  "YOUR STATE'S",
+  "OFFICIAL THING"
+ ],
+ "target_seconds": [
+  28,
+  42
+ ],
+ "lead": 0.05,
+ "tail": 0.35,
+ "search": [
+  "state",
+  "official"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "OK": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 4
+  },
+  "MD": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "KY": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "NM": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "OR": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 3
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "Every state made something weird official. Oklahoma's official vegetable is a watermelon!",
+   "pause": 0.05,
+   "show": "Frame 1: Oklahoma is a watermelon, real vegetables stare."
+  },
+  {
+   "id": "ok",
+   "who": "OK",
+   "text": "It's a vegetable. We voted.",
+   "pause": 0.2,
+   "show": "Oklahoma, proud."
+  },
+  {
+   "id": "ut",
+   "who": "F",
+   "text": "Utah's official snack is Jell-O.",
+   "pause": 0.04,
+   "show": "Utah turns into wobbling green jelly."
+  },
+  {
+   "id": "md",
+   "who": "F",
+   "text": "And Maryland's official sport is jousting. On a horse!",
+   "pause": 0.03,
+   "show": "Maryland on a horse, lance down."
+  },
+  {
+   "id": "md2",
+   "who": "MD",
+   "text": "Charge!",
+   "pause": 0.2,
+   "show": "The lance hits the jelly. Splat."
+  },
+  {
+   "id": "ky",
+   "who": "F",
+   "text": "Now there's Jell-O on everybody. But Kentucky was ready, because Kentucky has official silverware.",
+   "pause": 0.04,
+   "show": "Kentucky rises with a shining fork and spoon."
+  },
+  {
+   "id": "ky2",
+   "who": "KY",
+   "text": "Finally!",
+   "pause": 0.1,
+   "show": "It eats."
+  },
+  {
+   "id": "wi",
+   "who": "F",
+   "text": "Wisconsin's official dance is the polka, so it danced right through the puddle.",
+   "pause": 0.05,
+   "show": "Wisconsin with an accordion, splashing jelly."
+  },
+  {
+   "id": "nm",
+   "who": "F",
+   "text": "New Mexico doesn't have a snack. It has an official question.",
+   "pause": 0.04,
+   "show": "A huge question mark."
+  },
+  {
+   "id": "nm2",
+   "who": "NM",
+   "text": "Red or green?",
+   "pause": 0.1,
+   "show": "Two chilies, held up."
+  },
+  {
+   "id": "ans",
+   "who": "F",
+   "text": "It means chili peppers. And there's an official answer!",
+   "pause": 0.04,
+   "show": "Everyone leans in."
+  },
+  {
+   "id": "nm3",
+   "who": "NM",
+   "text": "Both! We call it Christmas!",
+   "pause": 0.16,
+   "show": "Red and green at once, in a Santa hat."
+  },
+  {
+   "id": "or",
+   "who": "F",
+   "text": "But Oregon picked something alive. Oregon has an official germ!",
+   "pause": 0.04,
+   "show": "A covered jar. Something blinks inside."
+  },
+  {
+   "id": "or2",
+   "who": "OR",
+   "text": "Don't run! He makes bread!",
+   "pause": 0.06,
+   "show": "The others run. The germ waves."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "So what weird thing did your state make official?",
+   "pause": 0,
+   "show": "The whole map looks at the viewer."
+  }
+ ],
+ "question": "What weird thing did your state make official?",
+ "facts": [
+  {
+   "claim": "Oklahoma's legislature made watermelon the state vegetable in 2007",
+   "source": "https://www.mentalfloss.com/geography/states/15-delightful-official-state-symbols"
+  },
+  {
+   "claim": "Utah's official state snack is Jell-O",
+   "source": "https://www.history.com/news/americas-state-foods"
+  },
+  {
+   "claim": "Jousting has been Maryland's state sport since 1962",
+   "source": "https://www.mentalfloss.com/geography/states/15-delightful-official-state-symbols"
+  },
+  {
+   "claim": "Kentucky law names an official state silverware pattern, Old Kentucky Blue Grass, the Georgetown Pattern",
+   "source": "https://law.justia.com/codes/kentucky/chapter-2/section-2-300/"
+  },
+  {
+   "claim": "Wisconsin law makes the polka the state dance",
+   "source": "https://docs.legis.wisconsin.gov/1993/related/acts/411"
+  },
+  {
+   "claim": "New Mexico's state question is Red or green?, about chile, and its official answer is Red and green or Christmas",
+   "source": "https://en.wikipedia.org/wiki/List_of_New_Mexico_state_symbols"
+  },
+  {
+   "claim": "Oregon named brewer's and baker's yeast its official microbe in 2013",
+   "source": "https://en.wikipedia.org/wiki/State_microbe"
+  }
+ ],
+ "dictionary": {
+  "jell-o": "JH EH L OW",
+  "jello": "JH EH L OW",
+  "jousting": "JH AW S T IH NG",
+  "silverware": "S IH L V ER W EH R",
+  "polka": "P OW L K AH",
+  "watermelon": "W AO T ER M EH L AH N"
+ }
+}
