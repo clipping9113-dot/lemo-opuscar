@@ -24,6 +24,8 @@ Finished Fable Shorts are scheduled without asking (user, 28 Dec 2026); tell the
 - `check.py` still says FIX for four ordinary shot changes and one 0.32 s breath in this video; looked at, harmless. `hear.py` lists "1835" and "pocketknife" only because of spelling.
 - New machine: `sh engine/setup.sh`, then `sh engine/make.sh <ep>` ("check" as second word stops after a contact sheet). Saved voice takes come back by themselves (`engine/restore.py`).
 
+- **Short format, 1 Jan 2027**: "Every US State Made Something Weird Official" (`ep/official.*`, 35.8 s, `fable/fable_official_v1.mp4`, kit `fable/official-post/`). Made after the user asked to replicate TikTok @harlaefay5f; what we learned is in project files `researcher/map-account-format.md`. `"format": "short"` in the script file skips lint's one-minute and true-story rules; `check.py` still says FIX for its length and ordinary shot changes, harmless. NOT uploaded: the user was asked on a card whether to post it Sat 2 Jan 5 PM ET. To send: `engine/kit_post.py official 4.2 2027-01-02T17:00:00-05:00 send`, then TikTok through vidIQ.
+
 ## Next
 1. The user is posting the mountain Short themselves (posting sheet in project files `fable/mountain-post/`). They haven't said whether they like the 3D look.
 2. No script is waiting: batch 3 is made and scheduled. For the next episode: write `ep/x.json` (FORMULA.md, researcher notes), scenes `ep/x.js`, sound `ep/x/music.py`; `engine/voice.py`, `make.sh x check`, look, `make.sh x`, look at `build/x/report.jpg` and `hear.txt`, then `engine/kit_post.py x <cover second> <ISO time> send` (YouTube, posting kit, takes) and TikTok through vidIQ (video_upload localFile, draft, publish).
