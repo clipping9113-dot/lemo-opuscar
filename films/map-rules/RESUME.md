@@ -12,13 +12,21 @@ Finished Fable Shorts are scheduled without asking (user, 28 Dec 2026); tell the
 - "I Put Every US State in Alphabetical Order": finished 29 Dec 2026, 69.8 s (`fable/fable_alphabet_v1.mp4`, kit `fable/alphabet-post/`). Scheduled for Thu 31 Dec 3 PM ET: YouTube OQyEDAfSmDQ, TikTok vidIQ post e8f8518f-8814-4d7f-a791-4960aa59aa6d. Harmless FIX: ordinary shot changes.
 - "I Let Every US State Pick Its Own Color": finished 29 Dec 2026, 72.1 s (`fable/fable_colors_v1.mp4`, kit `fable/colors-post/`). Scheduled for Fri 1 Jan 12 PM ET: YouTube vNZqRGcGWYQ, TikTok vidIQ post 119e0bf6-eed3-43f1-87d6-5b497dfc1d53.
 - "I Made Every US State Grab Its Lost Pieces": finished 30 Dec 2026, 72.0 s (`fable/fable_pieces_v1.mp4`, kit `fable/pieces-post/`). Scheduled for Fri 1 Jan 3 PM ET: YouTube SdtKhQzEBEE, TikTok vidIQ post 7039aa51-e7af-48c5-918a-67ea64ee333a.
+- **Batch 3, made 1 Jan 2027, all scheduled at 12 PM ET on YouTube and TikTok the same day** (`fable/fable_<ep>_v1.mp4`, kits `fable/<ep>-post/`; only ordinary shot changes and potluck's brightness .66 are marked FIX, looked at, harmless):
+  - potluck 67.5 s, Sun 3 Jan: YouTube hhapBZn4fAs, TikTok post 14c7adbf-19b0-4632-b43c-8c998a29630a
+  - seesaw 70.8 s, Mon 4 Jan: YouTube Oe9HFuuVAmI, TikTok post ba3f409a-7ac8-404d-9872-9dbb4b5dc361
+  - bedtime 68.2 s, Tue 5 Jan: YouTube -F6kU7QqrWQ, TikTok post f17e2678-ca47-4d35-92dc-227857de36cd
+  - chairs 64.7 s, Wed 6 Jan: YouTube 7DtA9JDZqzA, TikTok post d50aa5fd-dcb6-4fc3-9599-fc51988f6d73
+  - prices 68.0 s, Thu 7 Jan: YouTube YdOUb17RuoE, TikTok post c616ab2c-69c5-48fc-9e48-8acacf0247f5
+  - New shared helpers: `engine/props.js` room, crowd, house, clock, el, rr; face mood 'sleep' and light 'night' in `engine/map.js`. `ep/chairs.js` shows how to add a state that isn't on the map (Franklin).
+  - Voices take about 15 minutes per episode and 9 GB with two workers; render beside them with `WORKERS=2`, alone with 4 (the default).
 - One-command maker: full run passed on a new machine, about 8 minutes with saved voices, about 10 more when all voices are new.
 - `check.py` still says FIX for four ordinary shot changes and one 0.32 s breath in this video; looked at, harmless. `hear.py` lists "1835" and "pocketknife" only because of spelling.
 - New machine: `sh engine/setup.sh`, then `sh engine/make.sh <ep>` ("check" as second word stops after a contact sheet). Saved voice takes come back by themselves (`engine/restore.py`).
 
 ## Next
 1. The user is posting the mountain Short themselves (posting sheet in project files `fable/mountain-post/`). They haven't said whether they like the 3D look.
-2. No script is waiting: all five are made and scheduled. For the next episode: write `ep/x.json` (FORMULA.md, researcher notes), scenes `ep/x.js`, sound `ep/x/music.py`; `engine/voice.py`, `make.sh x check`, look, `make.sh x`, look at `build/x/report.jpg` and `hear.txt`, then `engine/kit_post.py x <cover second> <ISO time> send` (YouTube, posting kit, takes) and TikTok through vidIQ (video_upload localFile, draft, publish).
+2. No script is waiting: batch 3 is made and scheduled. For the next episode: write `ep/x.json` (FORMULA.md, researcher notes), scenes `ep/x.js`, sound `ep/x/music.py`; `engine/voice.py`, `make.sh x check`, look, `make.sh x`, look at `build/x/report.jpg` and `hear.txt`, then `engine/kit_post.py x <cover second> <ISO time> send` (YouTube, posting kit, takes) and TikTok through vidIQ (video_upload localFile, draft, publish).
    - TikTok through vidIQ: always set `allowDeferral: true`. Without it the neighbor TikTok failed on 29 Dec ("vidIQ's limit for Free plan creators"); with it the post waits and goes out when the limit lifts. Neighbor TikTok is now set for Sat 2 Jan 12 PM ET.
    - User, 29 Dec: scripts must have "a natural flow story telling flow". Each narrator line must follow from the one before (so, but, then, that gave X an idea), never a list of states. All four were rewritten for this.
    - `engine/props.js` has the shared drawing helpers. Paint on the map with `M.inMap` BEFORE `board()`, or it doesn't show. `M.far(lon, lat)` works outside the US.
