@@ -1,0 +1,171 @@
+{
+ "id": "plates",
+ "title": "Every US State's License Plate Has a Secret",
+ "format": "short",
+ "look": "3d",
+ "hook": [
+  "YOUR STATE'S",
+  "PLATE HAS A SECRET"
+ ],
+ "target_seconds": [
+  28,
+  43
+ ],
+ "lead": 0.05,
+ "tail": 0.35,
+ "search": [
+  "state",
+  "license plate"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "IL": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "MA": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": -1
+  },
+  "ID": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "NH": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "DE": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 1
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "Every state's license plate has a secret. Illinois made one that pigs could eat!",
+   "pause": 0.05,
+   "show": "Frame 1: a pig chewing a plate off a car."
+  },
+  {
+   "id": "il",
+   "who": "IL",
+   "text": "Hey! I need that to drive!",
+   "pause": 0.16,
+   "show": "Illinois in a car."
+  },
+  {
+   "id": "il2",
+   "who": "F",
+   "text": "It was World War Two, and metal was scarce. So they made license plates out of soybeans.",
+   "pause": 0.04,
+   "show": "A plate pressed from beans, the pig drools."
+  },
+  {
+   "id": "ma",
+   "who": "F",
+   "text": "Massachusetts tried a fish. But then the fishing went bad, and fishermen blamed the plate!",
+   "pause": 0.04,
+   "show": "A plate with a fat cod, an empty net."
+  },
+  {
+   "id": "ma2",
+   "who": "MA",
+   "text": "It's swimming the wrong way!",
+   "pause": 0.05,
+   "show": "The fish swims away from MASS."
+  },
+  {
+   "id": "ma3",
+   "who": "F",
+   "text": "So the next year, they turned the fish around.",
+   "pause": 0.08,
+   "show": "The fish flips."
+  },
+  {
+   "id": "id",
+   "who": "F",
+   "text": "Idaho didn't want trouble. Idaho just used a giant potato.",
+   "pause": 0.04,
+   "show": "A plate with a potato."
+  },
+  {
+   "id": "id2",
+   "who": "ID",
+   "text": "It's beautiful.",
+   "pause": 0.14,
+   "show": "A happy tear."
+  },
+  {
+   "id": "nh",
+   "who": "F",
+   "text": "New Hampshire's says, Live Free or Die. Guess who makes them? Prisoners.",
+   "pause": 0.04,
+   "show": "Plates stamped behind bars."
+  },
+  {
+   "id": "nh2",
+   "who": "NH",
+   "text": "Yeah. They noticed.",
+   "pause": 0.14,
+   "show": "Awkward."
+  },
+  {
+   "id": "de",
+   "who": "F",
+   "text": "And Delaware's looks boring. But one of them sold for six hundred seventy-five thousand dollars!",
+   "pause": 0.04,
+   "show": "A plate with a 6, gavel, money."
+  },
+  {
+   "id": "de2",
+   "who": "DE",
+   "text": "It's a really nice six!",
+   "pause": 0.1,
+   "show": "Delaware hugs it."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "So what's on your state's plate?",
+   "pause": 0,
+   "show": "Plates on every state."
+  }
+ ],
+ "question": "What's on your state's license plate?",
+ "facts": [
+  {
+   "claim": "In World War Two, Illinois made license plates from soybean material, and newspapers reported dogs, hogs and turkeys eating soy plates",
+   "source": "https://www.greatfallshistorymuseum.org/blog/soy-license-plates"
+  },
+  {
+   "claim": "Massachusetts put a codfish on its 1928 plate, fishermen complained that it swam away from the word Mass, and the 1929 fish faced the other way",
+   "source": "https://www.spokesman.com/stories/1997/feb/23/past-plates-blamed-for-scaring-fish-luring-goats/"
+  },
+  {
+   "claim": "Idaho's 1928 plate was one big potato",
+   "source": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Idaho"
+  },
+  {
+   "claim": "Inmates have stamped New Hampshire's plates since 1932, and they now say Live Free or Die",
+   "source": "https://www.nhpr.org/nh-news/2019-03-08/part-3-an-idle-mind"
+  },
+  {
+   "claim": "Delaware plate number 6 sold for $675,000 in 2008",
+   "source": "https://www.npr.org/2018/08/25/641835446/delaware-license-plate-sells-for-410-000"
+  }
+ ],
+ "dictionary": {
+  "soybeans": "S OY B IY N Z"
+ }
+}

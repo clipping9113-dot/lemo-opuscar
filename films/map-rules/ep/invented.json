@@ -1,0 +1,181 @@
+{
+ "id": "invented",
+ "title": "What If Every US State Took Its Invention Back?",
+ "format": "short",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE TAKES",
+  "ITS INVENTION BACK"
+ ],
+ "target_seconds": [
+  28,
+  43
+ ],
+ "lead": 0.05,
+ "tail": 0.35,
+ "search": [
+  "state",
+  "invent"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "NV": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "ME": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "MN": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "TN": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "ID": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 2
+  },
+  "NY": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": -1
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "What if every state took back what it invented? Nevada took back blue jeans!",
+   "pause": 0.05,
+   "show": "Frame 1: every state in heart underwear."
+  },
+  {
+   "id": "nv",
+   "who": "NV",
+   "text": "Mine! All mine!",
+   "pause": 0.16,
+   "show": "Nevada under a mountain of jeans."
+  },
+  {
+   "id": "me",
+   "who": "F",
+   "text": "Now everybody was freezing. So Maine took back its earmuffs, which a fifteen-year-old came up with.",
+   "pause": 0.04,
+   "show": "Shivering states. Maine in earmuffs."
+  },
+  {
+   "id": "me2",
+   "who": "ME",
+   "text": "Sorry, can't hear you!",
+   "pause": 0.14,
+   "show": "Big earmuffs."
+  },
+  {
+   "id": "mn",
+   "who": "F",
+   "text": "Minnesota took back water skis, right in the middle of somebody's ride.",
+   "pause": 0.04,
+   "show": "A skier, then no skis."
+  },
+  {
+   "id": "mn2",
+   "who": "MN",
+   "text": "Good luck!",
+   "pause": 0.14,
+   "show": "Glub."
+  },
+  {
+   "id": "tn",
+   "who": "F",
+   "text": "Then Tennessee took back cotton candy. And one of the guys who invented it was a dentist!",
+   "pause": 0.04,
+   "show": "A dentist with a giant pink cloud."
+  },
+  {
+   "id": "tn2",
+   "who": "TN",
+   "text": "Business was slow!",
+   "pause": 0.14,
+   "show": "A wink, a drill."
+  },
+  {
+   "id": "id",
+   "who": "F",
+   "text": "Idaho took back TV, because a farm kid there dreamed it up in a potato field.",
+   "pause": 0.04,
+   "show": "All screens go black."
+  },
+  {
+   "id": "id2",
+   "who": "ID",
+   "text": "Go play outside!",
+   "pause": 0.12,
+   "show": "Idaho holds the plug."
+  },
+  {
+   "id": "ny",
+   "who": "F",
+   "text": "But New York won. New York took back toilet paper.",
+   "pause": 0.04,
+   "show": "Silence. New York on a throne of rolls."
+  },
+  {
+   "id": "ny2",
+   "who": "NY",
+   "text": "Now, let's talk.",
+   "pause": 0.12,
+   "show": "A slow smile."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "They got their pants back in four seconds. So what would your state take?",
+   "pause": 0,
+   "show": "Jeans rain down."
+  }
+ ],
+ "question": "What would your state take back?",
+ "facts": [
+  {
+   "claim": "Jacob Davis, a tailor in Reno, Nevada, made the first riveted jeans",
+   "source": "https://en.wikipedia.org/wiki/Jacob_W._Davis"
+  },
+  {
+   "claim": "Chester Greenwood of Farmington, Maine came up with his improved earmuffs at 15",
+   "source": "https://www.smithsonianmag.com/smart-news/chester-greenwood-invented-earmuffs-or-did-he-180962434/"
+  },
+  {
+   "claim": "Ralph Samuelson first water-skied in Lake City, Minnesota in 1922",
+   "source": "https://en.wikipedia.org/wiki/Ralph_Samuelson"
+  },
+  {
+   "claim": "The cotton candy machine was invented in 1897 by Nashville dentist William Morrison and candy maker John Wharton",
+   "source": "https://www.nationalgeographic.com/culture/article/the-sticky-sweet-history-of-cotton-candy"
+  },
+  {
+   "claim": "Philo Farnsworth had his idea for electronic TV as a teenager on an Idaho farm",
+   "source": "https://www.smithsonianmag.com/smart-news/farmboy-who-invented-television-while-plowing-180964607/"
+  },
+  {
+   "claim": "Joseph Gayetty sold the first packaged toilet paper in the US, in New York in 1857",
+   "source": "https://en.wikipedia.org/wiki/Joseph_Gayetty"
+  }
+ ],
+ "dictionary": {
+  "earmuffs": "IH R M AH F S",
+  "tv": "T IY V IY"
+ }
+}

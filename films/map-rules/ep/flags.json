@@ -1,0 +1,204 @@
+{
+ "id": "flags",
+ "title": "What If Every US State Became Its Flag?",
+ "format": "short",
+ "look": "3d",
+ "hook": [
+  "EVERY STATE",
+  "BECOMES ITS FLAG"
+ ],
+ "target_seconds": [
+  28,
+  43
+ ],
+ "lead": 0.05,
+ "tail": 0.35,
+ "search": [
+  "state",
+  "flag"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "CA": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "LA": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 1
+  },
+  "ME": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "WY": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.08,
+   "semi": -4
+  },
+  "HI": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.12,
+   "semi": 1
+  },
+  "WA": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.1,
+   "semi": -2
+  },
+  "OR": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 4
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "What if every state became what's on its flag? California's a bear!",
+   "pause": 0.05,
+   "show": "Frame 1: California is a walking grizzly."
+  },
+  {
+   "id": "ca",
+   "who": "CA",
+   "text": "And I'm hungry!",
+   "pause": 0.16,
+   "show": "Roar."
+  },
+  {
+   "id": "la",
+   "who": "F",
+   "text": "Louisiana's a mother pelican, feeding her babies.",
+   "pause": 0.04,
+   "show": "A pelican on a nest."
+  },
+  {
+   "id": "la2",
+   "who": "LA",
+   "text": "Get your own lunch!",
+   "pause": 0.14,
+   "show": "She smacks the bear with a wing."
+  },
+  {
+   "id": "me",
+   "who": "F",
+   "text": "So the bear tried Maine, because Maine's a moose. But its moose is lying down.",
+   "pause": 0.04,
+   "show": "A moose under a pine."
+  },
+  {
+   "id": "me2",
+   "who": "ME",
+   "text": "Five more minutes.",
+   "pause": 0.14,
+   "show": "One eye opens."
+  },
+  {
+   "id": "wy",
+   "who": "F",
+   "text": "Then it picked a fight with Wyoming. And Wyoming's a giant bison.",
+   "pause": 0.04,
+   "show": "The bison turns around slowly."
+  },
+  {
+   "id": "wy2",
+   "who": "WY",
+   "text": "Bye!",
+   "pause": 0.1,
+   "show": "Headbutt. The bear flies."
+  },
+  {
+   "id": "hi",
+   "who": "F",
+   "text": "The bear landed in Hawaii, where the flag has a British flag inside it.",
+   "pause": 0.04,
+   "show": "Splash, a teacup, a small Union Jack."
+  },
+  {
+   "id": "hi2",
+   "who": "HI",
+   "text": "Cup of tea?",
+   "pause": 0.14,
+   "show": "Hawaii pours."
+  },
+  {
+   "id": "wa",
+   "who": "F",
+   "text": "And Washington's just a picture of George Washington.",
+   "pause": 0.04,
+   "show": "A green state with a portrait."
+  },
+  {
+   "id": "wa2",
+   "who": "WA",
+   "text": "Where's the rest of me?",
+   "pause": 0.14,
+   "show": "Only a head."
+  },
+  {
+   "id": "or",
+   "who": "F",
+   "text": "Oregon looked normal, until it turned around. Its flag has a secret beaver on the back!",
+   "pause": 0.04,
+   "show": "The flag flips."
+  },
+  {
+   "id": "or2",
+   "who": "OR",
+   "text": "Surprise!",
+   "pause": 0.1,
+   "show": "The beaver waves."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "So what would your state turn into?",
+   "pause": 0,
+   "show": "The map full of flag animals."
+  }
+ ],
+ "question": "What would your state turn into?",
+ "facts": [
+  {
+   "claim": "California's flag shows a grizzly bear",
+   "source": "https://en.wikipedia.org/wiki/Flag_of_California"
+  },
+  {
+   "claim": "Louisiana's flag shows a mother pelican feeding her young",
+   "source": "https://en.wikipedia.org/wiki/Flag_of_Louisiana"
+  },
+  {
+   "claim": "Maine's flag shows a moose resting under a pine tree",
+   "source": "https://en.wikipedia.org/wiki/Flag_of_Maine"
+  },
+  {
+   "claim": "Wyoming's flag shows a bison with the state seal on its side",
+   "source": "https://en.wikipedia.org/wiki/Flag_of_Wyoming"
+  },
+  {
+   "claim": "Hawaii's flag has the British Union Jack in its corner",
+   "source": "https://en.wikipedia.org/wiki/Flag_of_Hawaii"
+  },
+  {
+   "claim": "Washington's flag shows George Washington",
+   "source": "https://en.wikipedia.org/wiki/Flag_of_Washington"
+  },
+  {
+   "claim": "Oregon's is the only state flag with a different picture on each side, and the back shows a beaver",
+   "source": "https://en.wikipedia.org/wiki/Flag_of_Oregon"
+  }
+ ],
+ "dictionary": {
+  "bison": "B AY S AH N",
+  "pelican": "P EH L IH K AH N"
+ }
+}

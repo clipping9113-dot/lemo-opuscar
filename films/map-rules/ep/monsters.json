@@ -1,0 +1,171 @@
+{
+ "id": "monsters",
+ "title": "Every US State Has Its Own Monster",
+ "format": "short",
+ "look": "3d",
+ "hook": [
+  "YOUR STATE HAS",
+  "ITS OWN MONSTER"
+ ],
+ "target_seconds": [
+  28,
+  43
+ ],
+ "lead": 0.05,
+ "tail": 0.35,
+ "search": [
+  "state",
+  "monster"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "OH": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.12,
+   "semi": -1
+  },
+  "NJ": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 3
+  },
+  "WY": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "WI": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.12,
+   "semi": 1
+  },
+  "WV": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": -1
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "Every state has its own monster. Ohio's is a frog that stands up like a man!",
+   "pause": 0.05,
+   "show": "Frame 1: a huge frog man standing on Ohio."
+  },
+  {
+   "id": "oh",
+   "who": "OH",
+   "text": "Evening, folks.",
+   "pause": 0.16,
+   "show": "The frog tips his hat."
+  },
+  {
+   "id": "wv",
+   "who": "F",
+   "text": "West Virginia wasn't scared. It has Mothman, and it built him a twelve-foot steel statue.",
+   "pause": 0.04,
+   "show": "Red eyes, wings, then the shiny statue."
+  },
+  {
+   "id": "wv2",
+   "who": "WV",
+   "text": "Look at those muscles!",
+   "pause": 0.14,
+   "show": "The statue glints."
+  },
+  {
+   "id": "nj",
+   "who": "F",
+   "text": "But New Jersey's devil had hooves and wings. In nineteen oh nine, people got so scared that schools closed.",
+   "pause": 0.04,
+   "show": "The Jersey Devil swoops over a school."
+  },
+  {
+   "id": "nj2",
+   "who": "NJ",
+   "text": "No school? I love this guy!",
+   "pause": 0.14,
+   "show": "New Jersey dances."
+  },
+  {
+   "id": "wa",
+   "who": "F",
+   "text": "So everybody grabbed a net. But a county in Washington made it a crime to kill Bigfoot.",
+   "pause": 0.04,
+   "show": "Nets raised. Bigfoot behind a sign."
+  },
+  {
+   "id": "wy",
+   "who": "F",
+   "text": "You can hunt Wyoming's jackalope, though. The license is good for one day. June thirty-first.",
+   "pause": 0.04,
+   "show": "A rabbit with antlers, a license."
+  },
+  {
+   "id": "wy2",
+   "who": "WY",
+   "text": "Wait. June only has thirty days!",
+   "pause": 0.12,
+   "show": "The jackalope laughs."
+  },
+  {
+   "id": "wi",
+   "who": "F",
+   "text": "Then Wisconsin caught the Hodag! And real scientists said they were coming to look.",
+   "pause": 0.04,
+   "show": "A spiky green beast in a cage, a crowd."
+  },
+  {
+   "id": "wi2",
+   "who": "WI",
+   "text": "Okay, okay! It's a puppet!",
+   "pause": 0.1,
+   "show": "Wires are seen."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "So what monster lives in your state?",
+   "pause": 0,
+   "show": "Glowing eyes all over the map."
+  }
+ ],
+ "question": "What monster lives in your state?",
+ "facts": [
+  {
+   "claim": "The Loveland Frog of Ohio is said to be a frog about four feet tall that stands upright, and the city made it its mascot in 2023",
+   "source": "https://en.wikipedia.org/wiki/Loveland_frog"
+  },
+  {
+   "claim": "Point Pleasant, West Virginia has a 12-foot polished steel Mothman statue",
+   "source": "https://atlasobscura.com/places/mothman-statue"
+  },
+  {
+   "claim": "During a week of Jersey Devil reports in January 1909, schools closed",
+   "source": "https://reactormag.com/the-one-and-only-official-state-demon-the-jersey-devil/"
+  },
+  {
+   "claim": "Skamania County, Washington passed a 1969 ordinance that made killing Bigfoot a felony",
+   "source": "https://www.mentalfloss.com/culture/folklore-mythology/county-where-it-is-illegal-to-kill-bigfoot"
+  },
+  {
+   "claim": "Douglas, Wyoming gives out joke jackalope hunting licenses, good only on June 31",
+   "source": "https://cowboystatedaily.com/2023/06/11/jonesing-for-jackalopes-douglas-cant-get-enough-of-these-mythical-antler-rabbits"
+  },
+  {
+   "claim": "The captured Hodag of Rhinelander, Wisconsin was a hoax moved with wires, and it came out when Smithsonian scientists said they would visit",
+   "source": "https://en.wikipedia.org/wiki/Hodag"
+  }
+ ],
+ "dictionary": {
+  "mothman": "M AO TH M AE N",
+  "jackalope": "JH AE K AH L OW P",
+  "hodag": "HH OW D AE G",
+  "bigfoot": "B IH G F UH T"
+ }
+}

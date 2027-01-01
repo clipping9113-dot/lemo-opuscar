@@ -1,0 +1,183 @@
+{
+ "id": "rude",
+ "title": "Almost Every US State Had a Rude Nickname",
+ "format": "short",
+ "look": "3d",
+ "hook": [
+  "YOUR STATE'S",
+  "RUDE OLD NICKNAME"
+ ],
+ "target_seconds": [
+  28,
+  43
+ ],
+ "lead": 0.05,
+ "tail": 0.35,
+ "search": [
+  "state",
+  "nickname"
+ ],
+ "cast": {
+  "F": {
+   "guide": "r4_low.wav",
+   "speed": 1.1,
+   "semi": 0
+  },
+  "MO": {
+   "guide": "r_am_puck.wav",
+   "speed": 1.12,
+   "semi": 2
+  },
+  "IL": {
+   "guide": "r_af_heart.wav",
+   "speed": 1.1,
+   "semi": -1
+  },
+  "NE": {
+   "guide": "r_am_fenrir.wav",
+   "speed": 1.1,
+   "semi": 1
+  },
+  "CT": {
+   "guide": "r_bm_fable.wav",
+   "speed": 1.12,
+   "semi": 0
+  },
+  "FL": {
+   "guide": "r_af_nova.wav",
+   "speed": 1.12,
+   "semi": 2
+  },
+  "IN": {
+   "guide": "r_af_bella.wav",
+   "speed": 1.1,
+   "semi": -1
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "who": "F",
+   "text": "Almost every state had a rude nickname. People from Missouri were called Pukes!",
+   "pause": 0.05,
+   "show": "Frame 1: Missouri, green in the face."
+  },
+  {
+   "id": "mo",
+   "who": "MO",
+   "text": "It was one bad sandwich!",
+   "pause": 0.16,
+   "show": "Missouri holds its belly."
+  },
+  {
+   "id": "il",
+   "who": "F",
+   "text": "That name came from Illinois. And Missouri called Illinois the Suckers.",
+   "pause": 0.04,
+   "show": "Illinois sticks to the glass like a sucker fish."
+  },
+  {
+   "id": "il2",
+   "who": "IL",
+   "text": "It's a kind of fish!",
+   "pause": 0.14,
+   "show": "It points at a fish."
+  },
+  {
+   "id": "ne",
+   "who": "F",
+   "text": "Nebraska laughed too early. Nebraska was the Bug Eaters! Its football team even played as the Bug Eaters.",
+   "pause": 0.04,
+   "show": "Nebraska in a football helmet, a grasshopper leg sticking out."
+  },
+  {
+   "id": "ne2",
+   "who": "NE",
+   "text": "They're crunchy!",
+   "pause": 0.14,
+   "show": "Crunch."
+  },
+  {
+   "id": "ct",
+   "who": "F",
+   "text": "Connecticut got Wooden Nutmegs, because people said its salesmen sold fake nutmegs made of wood.",
+   "pause": 0.04,
+   "show": "A salesman state opens a coat full of wooden nuts."
+  },
+  {
+   "id": "ct2",
+   "who": "CT",
+   "text": "These are very fresh!",
+   "pause": 0.14,
+   "show": "A nutmeg goes knock."
+  },
+  {
+   "id": "fl",
+   "who": "F",
+   "text": "And Florida was called Fly Up the Creek.",
+   "pause": 0.04,
+   "show": "Florida with wings above a creek."
+  },
+  {
+   "id": "fl2",
+   "who": "FL",
+   "text": "Is that my name, or an order?",
+   "pause": 0.14,
+   "show": "It flaps, confused."
+  },
+  {
+   "id": "in",
+   "who": "F",
+   "text": "Most of those names are gone. But Indiana is still the Hoosiers, and nobody's sure what it means.",
+   "pause": 0.04,
+   "show": "A huge dictionary, blank page."
+  },
+  {
+   "id": "in2",
+   "who": "IN",
+   "text": "We were hoping you knew!",
+   "pause": 0.1,
+   "show": "Indiana shrugs."
+  },
+  {
+   "id": "end",
+   "who": "F",
+   "text": "So what did they call your state?",
+   "pause": 0,
+   "show": "The whole map wears name tags."
+  }
+ ],
+ "question": "What did they call your state?",
+ "facts": [
+  {
+   "claim": "Old lists of state nicknames call the people of Missouri Pukes, Illinois Suckers, Nebraska Bug Eaters, Connecticut Wooden Nutmegs and Florida Fly Up the Creeks",
+   "source": "https://bigthink.com/strange-maps/549-missouri-pukes-and-illinois-suckers-a-pignominious-map-of-the-states"
+  },
+  {
+   "claim": "The Puke story, in print by 1845, blames lead miners in Galena, Illinois",
+   "source": "https://barrypopik.com/blog/puke_state_missouri_nickname"
+  },
+  {
+   "claim": "The usual explanation for Suckers is the sucker fish, which swims up the river in spring",
+   "source": "https://barrypopik.com/blog/origin_of_sucker_illinois_nickname"
+  },
+  {
+   "claim": "Nebraska's football team was the Bugeaters from 1892 until about 1900",
+   "source": "https://huskers.com/origin-of-the-cornhusker-nickname"
+  },
+  {
+   "claim": "People joked that Connecticut peddlers sold nutmegs made of wood, though nobody has proved that they did",
+   "source": "https://portal.ct.gov/csl/research/state-nicknames?language=en_US"
+  },
+  {
+   "claim": "Where the word Hoosier comes from is still unsettled",
+   "source": "https://en.wikipedia.org/wiki/Hoosier"
+  }
+ ],
+ "dictionary": {
+  "pukes": "P Y UW K S",
+  "nutmegs": "N AH T M EH G Z",
+  "hoosiers": "HH UW ZH ER Z",
+  "suckers": "S AH K ER Z"
+ }
+}
