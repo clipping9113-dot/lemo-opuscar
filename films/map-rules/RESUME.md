@@ -25,6 +25,16 @@ Finished Fable Shorts are scheduled without asking (user, 28 Dec 2026); tell the
 - New machine: `sh engine/setup.sh`, then `sh engine/make.sh <ep>` ("check" as second word stops after a contact sheet). Saved voice takes come back by themselves (`engine/restore.py`).
 
 - **Short format, 1 Jan 2027**: "Every US State Made Something Weird Official" (`ep/official.*`, 35.8 s, `fable/fable_official_v1.mp4`, kit `fable/official-post/`). Made after the user asked to replicate TikTok @harlaefay5f; what we learned is in project files `researcher/map-account-format.md`. `"format": "short"` in the script file skips lint's one-minute and true-story rules; `check.py` still says FIX for its length and ordinary shot changes, harmless. User approved on a card, 1 Jan 2027, 3:04 PM ET. Scheduled Sat 2 Jan 5 PM ET: YouTube iZdCl1N8Gmc, TikTok vidIQ post efef0dfd-811c-40ac-a041-cdd8a679f166. Never upload it again. They also asked for FIVE MORE short ones.
+  - **Those five, made 1 Jan 2027, all scheduled at 5 PM ET on YouTube and TikTok the same day** (`fable/fable_<ep>_v1.mp4`, kits `fable/<ep>-post/`; length, ordinary shot changes and brightness .66 in rude and invented are marked FIX, looked at, harmless). Never upload again:
+    - monsters 36.8 s, Sun 3 Jan: YouTube EdNnnoJAUk0, TikTok post 8b195a77-9674-4ca1-a958-b6c678b6ec2d
+    - rude 34.0 s, Mon 4 Jan: YouTube AYeX5ZPwxXU, TikTok post d976c776-4d5c-4b86-a1ca-b576c701b29a
+    - flags 30.2 s, Tue 5 Jan: YouTube 3wTN9739k3U, TikTok post c2134c70-258f-48bd-97e4-392b462bd5d2
+    - invented 31.7 s, Wed 6 Jan: YouTube CjnkZtwYt9M, TikTok post c8f525a2-3931-48e6-8f83-68f0b0e0d8e1
+    - plates 34.6 s, Thu 7 Jan: YouTube gNgICdurV50, TikTok post d1b0f59b-9402-4710-b84d-343c6c05f8b9. Read hear.txt in full: Fable's 'six' at the end of a line is heard as a rude word, so that line was changed.
+    - Next free short day: Fri 8 Jan, 5 PM ET. Dropped idea: weird town names (already widely made).
+    - New shared helpers in `engine/props.js`: pa (path), uni (one outline round several shapes), oval, eyes, mouth, glint, inside. Scenes zoom in slowly, so keep words at least 90 px from the frame edge.
+    - Short ones take about 5 min of voice and 6 min of render each.
+    - Writing any TikTok draft: pass `media` in the first call, or it is refused.
   - Pitfall: attaching a video to a chat message adds a small tag to the file in `/mnt/project-files`, so it changes size. `kit_post.py ... send` copies the clean file back and uploads at once, and YouTube then refused it (400, size changed mid-upload). Run `kit_post.py send` BEFORE attaching the video anywhere, or upload from `output/x.mp4` directly.
 
 ## Next
